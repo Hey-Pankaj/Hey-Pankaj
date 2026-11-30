@@ -93,12 +93,35 @@
   <img src="svgs/shadow-divider.svg" width="860" alt=""/>
 </p>
 
-<!-- SECTION 03: ACTIVE QUEST SYSTEM NOTIFICATION -->
-<h2 align="center">[ 03 ] · ACTIVE QUEST — SYSTEM NOTIFICATION</h2>
+<!-- SECTION 03: ACTIVE & NEXT QUESTS — SYSTEM NOTIFICATION -->
+<h2 align="center">[ 03 ] · ACTIVE &amp; NEXT QUESTS — SYSTEM NOTIFICATION</h2>
 
 <p align="center">
-  <img src="svgs/active-quest.svg" width="860" alt="System Notification — The Active Quest"/>
+  <img src="svgs/active-quest.svg" width="860" alt="System Notification — Active Quest Directives"/>
 </p>
+
+<br/>
+
+<div align="center">
+  <h3>NEXT QUEST — PRODUCTION BOOKING PLATFORM</h3>
+  <p>
+    <img src="svgs/rank-badge-a-quest.svg" width="286" alt="A-RANK Upcoming Mission Raid"/>
+  </p>
+</div>
+
+<table align="center" width="100%">
+<tr>
+<td valign="top">
+
+- [ ] **Frontend &amp; Auth**: Responsive booking interface in `Next.js` + `TypeScript` with role-based admin access
+- [ ] **Backend &amp; Data**: `Node.js` + `Express.js` REST API backed by transactional persistence for users, slots, and bookings
+- [ ] **Concurrency Safety**: Prevent double bookings via server-side validation and database transactions
+- [ ] **Reliability &amp; Alerts**: Booking notifications with failure handling, schema validation, and automated tests
+- [ ] **Clear Condition**: Live production deployment, documented API endpoints, and end-to-end verification
+
+</td>
+</tr>
+</table>
 
 <p align="center">
   <img src="svgs/shadow-divider.svg" width="860" alt=""/>
@@ -124,7 +147,7 @@
 <td width="48%" valign="top">
 
 ### `GATE-01` • SANAIRO
-`RANK: A-CLASS · STATUS: ACTIVE PRODUCTION RAID`
+<img src="svgs/rank-badge-a-active.svg" width="286" alt="A-RANK Active Production Raid"/>
 
 A mindful social ecosystem built to combat doom-scrolling. Gives users an intentional space to track habits, log personal reflections, and share milestones with accountable peers.
 
@@ -136,7 +159,7 @@ A mindful social ecosystem built to combat doom-scrolling. Gives users an intent
     <img src="svgs/btn-gate-sanairo.svg" width="240" alt="Live Gate — sanairo.com"/>
   </a>
 </p>
-<sub><i>Active production deployment; source repository currently in private development.</i></sub>
+<sub>Production deployment (private repository).</sub>
 
 </td>
 </tr>
@@ -162,7 +185,7 @@ A mindful social ecosystem built to combat doom-scrolling. Gives users an intent
 <td width="50%" valign="top">
 
 #### `GATE-02` • SAMS
-`RANK: B-CLASS · STATUS: CLEARED`
+<img src="svgs/rank-badge-b-cleared.svg" width="220" alt="B-RANK Gate Cleared"/>
 
 Real-time computer vision attendance system using live webcam streams and deep facial embeddings to automate attendance logging and prevent proxy check-ins.
 
@@ -178,7 +201,7 @@ Real-time computer vision attendance system using live webcam streams and deep f
 <td width="50%" valign="top">
 
 #### `GATE-03` • ParkBay
-`RANK: B-CLASS · STATUS: CLEARED`
+<img src="svgs/rank-badge-b-cleared.svg" width="220" alt="B-RANK Gate Cleared"/>
 
 Automated urban parking &amp; vision IoT platform pairing overhead bay-detection surveillance telemetry with real-time slot booking and analytics.
 
@@ -200,6 +223,10 @@ Automated urban parking &amp; vision IoT platform pairing overhead bay-detection
   <img src="svgs/system-architecture-flow.svg" width="860" alt="Full-Stack and Computer Vision System Architecture Flows"/>
 </p>
 
+<p align="center">
+  <img src="svgs/rank-badge-c-cleared.svg" width="242" alt="C-RANK Archive Cleared"/>
+</p>
+
 <!-- GATE-04 ARCHIVE REPOSITORIES -->
 <table align="center" width="100%">
 <tr>
@@ -209,7 +236,7 @@ Automated urban parking &amp; vision IoT platform pairing overhead bay-detection
 </td>
 <td width="33%" valign="top">
   <b><a href="https://github.com/Hey-Pankaj/DSA-CODES" target="_blank">▸ DSA-CODES</a></b><br/>
-  <sub>Curated algorithms &amp; data structures implementations in C++ and Python.</sub>
+  <sub>Curated algorithms &amp; data structures implementations in Python &amp; JavaScript.</sub>
 </td>
 <td width="33%" valign="top">
   <b><a href="https://github.com/Hey-Pankaj/WEB-DEVELOPMENT-CODES" target="_blank">▸ WEB-DEVELOPMENT-CODES</a></b><br/>
@@ -233,7 +260,7 @@ Automated urban parking &amp; vision IoT platform pairing overhead bay-detection
 <h2 align="center">[ 05 ] · TECHNICAL ARSENAL &amp; SKILL PROGRESSION</h2>
 
 <p align="center">
-  <i>Skills are grouped by hands-on familiarity, not claimed expertise. The goal is to keep building, shipping, and improving.</i>
+  <i>Core stack used in production projects and actively expanding engineering toolkit.</i>
 </p>
 
 <table align="center" width="100%">
@@ -241,7 +268,7 @@ Automated urban parking &amp; vision IoT platform pairing overhead bay-detection
 <td width="50%" valign="top">
   <div align="center">
     <h4>◈ CORE TOOLKIT</h4>
-    <sub><b>Used in projects and development work</b></sub>
+    <sub><b>Production &amp; Project Foundations</b></sub>
   </div>
   <hr/>
   <p><b>Languages:</b> <code>Python</code> <code>JavaScript</code> <code>TypeScript</code> <code>SQL</code></p>
@@ -252,7 +279,7 @@ Automated urban parking &amp; vision IoT platform pairing overhead bay-detection
 <td width="50%" valign="top">
   <div align="center">
     <h4>◈ BUILD &amp; EXPLORE</h4>
-    <sub><b>Expanding the engineering toolkit</b></sub>
+    <sub><b>Expanding Engineering Capabilities</b></sub>
   </div>
   <hr/>
   <p><b>Development:</b> <code>.NET</code> <code>REST APIs</code></p>
@@ -268,45 +295,12 @@ Automated urban parking &amp; vision IoT platform pairing overhead bay-detection
   <img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,nextjs,nodejs,express,dotnet,mongodb,mysql,sqlite,git,github,vscode,postman,vercel,netlify,arduino&perline=10" alt="Shadow Developer Technical Arsenal"/>
 </p>
 
-<h3 align="center">NEXT QUEST — SHIP A PRODUCTION-READY BOOKING PLATFORM</h3>
-
-<p align="center">
-  <i>MISSION RANK: A-CLASS · OBJECTIVE: TURN A REAL-WORLD WORKFLOW INTO A RELIABLE PRODUCT</i>
-</p>
-
-<table align="center" width="100%">
-<tr>
-<td valign="top">
-
-**MISSION CHECKLIST**
-
-- [ ] Build a responsive booking interface with Next.js and TypeScript
-- [ ] Create backend REST APIs with Node.js and Express.js
-- [ ] Store users, services, availability, and bookings in a database
-- [ ] Prevent double bookings with server-side validation and database transactions
-- [ ] Add authentication, role-based admin access, and booking management
-- [ ] Send booking confirmations and reminders; handle notification failures
-- [ ] Add input validation, error handling, and automated tests
-- [ ] Deploy the application and document its architecture in the README
-
-</td>
-</tr>
-</table>
-
-<p align="center">
-  <b>QUEST CLEAR CONDITION:</b> A live deployment, a readable codebase, documented API endpoints, and a working demo tested by real users.
-</p>
-
 <p align="center">
   <img src="svgs/shadow-divider.svg" width="860" alt=""/>
 </p>
 
 <!-- SECTION 06: THE SHADOW ARMY (COMPANION ECOSYSTEM) -->
 <h2 align="center">[ 06 ] · THE SHADOW ARMY — DEVELOPER ECOSYSTEM</h2>
-
-<p align="center">
-  <i>"Companion metaphors mapping the Monarch's commanders to real engineering domains."</i>
-</p>
 
 <table align="center" width="100%">
 <tr>
@@ -348,17 +342,13 @@ Automated urban parking &amp; vision IoT platform pairing overhead bay-detection
 </tr>
 </table>
 
-<!-- DIALOGUE METAPHOR -->
+<!-- DIALOGUE -->
 <table align="center" width="100%">
 <tr>
 <td>
 
 > **Beru:** *"MY LIEGE! Another bug has appeared! Shall I eliminate it?"*  
 > **Shadow Developer:** *"ARISE. Fix the bug."*  
-
-<div align="right">
-  <sub><i>*Metaphors representing continuous unit testing, debugging, and engineering rigor.*</i></sub>
-</div>
 
 </td>
 </tr>

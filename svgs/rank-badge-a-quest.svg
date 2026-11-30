@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="286" height="26" viewBox="0 0 286 26" role="img" aria-label="A-RANK Next Mission Raid">
+  <rect width="286" height="26" fill="#080808"/>
+  <rect x="1" y="1" width="284" height="24" fill="#130a2a" stroke="#C084FC" stroke-width="1.2"/>
+  <rect x="1" y="1" width="70" height="24" fill="#9333EA"/>
+  <polygon points="71,1 79,1 71,25" fill="#9333EA"/>
+  <text x="36" y="17" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#FFFFFF" letter-spacing="1">A-RANK</text>
+  <polygon points="92,8 97,13 92,18 87,13" fill="#38BDF8"/>
+  <text x="104" y="17" font-family="'Consolas', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#DDD6FE" letter-spacing="0.8">UPCOMING MISSION RAID</text>
+</svg>
+
