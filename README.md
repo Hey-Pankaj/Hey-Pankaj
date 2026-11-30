@@ -229,47 +229,72 @@ Automated urban parking &amp; vision IoT platform pairing overhead bay-detection
   <img src="svgs/shadow-divider.svg" width="860" alt=""/>
 </p>
 
-<!-- SECTION 05: TECHNICAL ARSENAL & LEARNING STAGES -->
-<h2 align="center">[ 05 ] · TECHNICAL ARSENAL &amp; MASTERY TIERS</h2>
+<!-- SECTION 05: TECHNICAL ARSENAL & SKILL PROGRESSION -->
+<h2 align="center">[ 05 ] · TECHNICAL ARSENAL &amp; SKILL PROGRESSION</h2>
+
+<p align="center">
+  <i>Skills are grouped by hands-on familiarity, not claimed expertise. The goal is to keep building, shipping, and improving.</i>
+</p>
 
 <table align="center" width="100%">
 <tr>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
   <div align="center">
-    <h4>◈ CONFIDENT</h4>
-    <sub><b>Combat-Ready Runes</b></sub>
+    <h4>◈ CORE TOOLKIT</h4>
+    <sub><b>Used in projects and development work</b></sub>
   </div>
   <hr/>
-  <p><b>Languages:</b> <code>C</code> <code>C++</code> <code>Python</code> <code>JavaScript</code></p>
-  <p><b>Web Core:</b> <code>HTML5</code> <code>CSS3</code></p>
-  <p><b>Tooling:</b> <code>Git</code> <code>GitHub</code> <code>VS Code</code></p>
+  <p><b>Languages:</b> <code>Python</code> <code>JavaScript</code> <code>TypeScript</code> <code>SQL</code></p>
+  <p><b>Frontend:</b> <code>HTML5</code> <code>CSS3</code> <code>React</code> <code>Next.js</code></p>
+  <p><b>Backend:</b> <code>Node.js</code> <code>Express.js</code></p>
+  <p><b>Databases:</b> <code>MongoDB</code> <code>MySQL</code> <code>SQLite</code></p>
 </td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
   <div align="center">
-    <h4>◈ BUILDING</h4>
-    <sub><b>Active Raid Stack</b></sub>
+    <h4>◈ BUILD &amp; EXPLORE</h4>
+    <sub><b>Expanding the engineering toolkit</b></sub>
   </div>
   <hr/>
-  <p><b>Frontend:</b> <code>React</code></p>
-  <p><b>Backend:</b> <code>Node.js</code></p>
-  <p><b>Databases:</b> <code>MySQL</code> <code>MongoDB</code></p>
-  <p><b>Design:</b> <code>Figma</code></p>
-</td>
-<td width="33%" valign="top">
-  <div align="center">
-    <h4>◈ EXPLORING</h4>
-    <sub><b>Skill Awakening</b></sub>
-  </div>
-  <hr/>
-  <p><b>Frameworks:</b> <code>Next.js</code> <code>Java</code></p>
-  <p><b>Vision:</b> <code>OpenCV</code> <code>DeepFace</code></p>
-  <p><b>Focus:</b> <code>Applied AI / ML</code></p>
+  <p><b>Development:</b> <code>.NET</code> <code>REST APIs</code></p>
+  <p><b>AI &amp; Vision:</b> <code>OpenCV</code> <code>DeepFace</code> <code>Applied AI / ML</code></p>
+  <p><b>Tools:</b> <code>Git</code> <code>GitHub</code> <code>VS Code</code> <code>Postman</code></p>
+  <p><b>Deployment:</b> <code>Vercel</code> <code>Netlify</code></p>
+  <p><b>Hardware:</b> <code>Arduino IDE</code></p>
 </td>
 </tr>
 </table>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,java,js,html,css,react,nextjs,nodejs,mysql,mongodb,git,github,vscode,figma&perline=8" alt="Shadow Developer Technical Arsenal"/>
+  <img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,nextjs,nodejs,express,dotnet,mongodb,mysql,sqlite,git,github,vscode,postman,vercel,netlify,arduino&perline=10" alt="Shadow Developer Technical Arsenal"/>
+</p>
+
+<h3 align="center">NEXT QUEST — SHIP A PRODUCTION-READY BOOKING PLATFORM</h3>
+
+<p align="center">
+  <i>MISSION RANK: A-CLASS · OBJECTIVE: TURN A REAL-WORLD WORKFLOW INTO A RELIABLE PRODUCT</i>
+</p>
+
+<table align="center" width="100%">
+<tr>
+<td valign="top">
+
+**MISSION CHECKLIST**
+
+- [ ] Build a responsive booking interface with Next.js and TypeScript
+- [ ] Create backend REST APIs with Node.js and Express.js
+- [ ] Store users, services, availability, and bookings in a database
+- [ ] Prevent double bookings with server-side validation and database transactions
+- [ ] Add authentication, role-based admin access, and booking management
+- [ ] Send booking confirmations and reminders; handle notification failures
+- [ ] Add input validation, error handling, and automated tests
+- [ ] Deploy the application and document its architecture in the README
+
+</td>
+</tr>
+</table>
+
+<p align="center">
+  <b>QUEST CLEAR CONDITION:</b> A live deployment, a readable codebase, documented API endpoints, and a working demo tested by real users.
 </p>
 
 <p align="center">
