@@ -22,25 +22,19 @@
 <!-- SECTION 01: HUNTER STATUS HUD & RANK CLASSIFICATION -->
 <h2 align="center">[ 01 ] · HUNTER SYSTEM STATUS &amp; RANK PROTOCOL</h2>
 
-<p align="center">
-  <a href="https://solo-leveling-live-hunter.vercel.app" target="_blank">
-    <img
-      src="https://solo-leveling-live-hunter.vercel.app/api/hunter"
-      alt="Pankaj Rana — Live Solo Leveling Hunter Status"
-      width="740"
-    />
-  </a>
-</p>
-
-<!-- CLASSIFIED SHADOW CODER ID (HIDDEN UNTIL CLICKED) -->
+<!-- DEVELOPER ID (CLICK TO INITIALIZE ANIMATED SYSTEM STATUS) -->
 <div align="center">
 <details>
   <summary>
-    <img src="svgs/shadow-id-trigger.svg" width="840" alt="Classified Shadow Coder ID — Click to Open Animated Status"/>
+    <img src="assets/developer-id-card.jpg" width="760" alt="Classified Shadow Developer ID — Click to Open System Status"/>
+    <br/>
+    <img src="svgs/shadow-id-trigger.svg" width="760" alt="Developer ID Encrypted — Click to Show Animated System Status"/>
   </summary>
   <br/>
   <p align="center">
-    <img src="svgs/hunter-status.svg" width="640" alt="Shadow Coder ID — Animated Player Status"/>
+    <a href="https://solo-leveling-live-hunter.vercel.app" target="_blank">
+      <img src="svgs/hunter-status.svg" width="640" alt="System Notification — Animated Hunter System Status"/>
+    </a>
   </p>
 </details>
 </div>
