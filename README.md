@@ -260,52 +260,74 @@ Automated urban parking &amp; vision IoT platform pairing overhead bay-detection
 <h2 align="center">[ 05 ] · TECHNICAL ARSENAL &amp; SKILL PROGRESSION</h2>
 
 <p align="center">
-  <i>Full-stack web, database, API, cloud, and applied computer vision stack — grouped by real project usage and engineering depth.</i>
+  <i>Full-stack web, database, API, cloud, and applied computer vision stack — mapped directly from shipped Dungeon Gates and active build progression.</i>
 </p>
 
 <p align="center">
   <img src="svgs/technical-arsenal.svg" width="860" alt="System Interface — Technical Arsenal &amp; Skill Inventory"/>
 </p>
 
-<h3 align="center">SKILL PROGRESSION — TIER EVOLUTION MATRIX</h3>
-
-<p align="center">
-  <img src="svgs/skill-progression.svg" width="860" alt="System Interface — Skill Progression &amp; Mastery Tiers"/>
-</p>
-
 <table align="center" width="100%">
 <tr>
-<td width="50%" valign="top">
+<td width="33%" align="center" valign="middle">
+  <img src="assets/arsenal-fullstack.jpg" width="100%" alt="Full-Stack Core — Languages, Web &amp; Databases"/>
+</td>
+<td width="33%" align="center" valign="middle">
+  <img src="assets/arsenal-vision-ai.jpg" width="100%" alt="Applied AI &amp; Computer Vision — OpenCV &amp; DeepFace"/>
+</td>
+<td width="33%" align="center" valign="middle">
+  <img src="assets/arsenal-cloud-iot.jpg" width="100%" alt="Platform, Cloud &amp; IoT — DevOps &amp; Deployments"/>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
   <div align="center">
-    <h4>◈ LANGUAGES, WEB &amp; DATABASES</h4>
-    <sub><b>Full-Stack Application Layer</b></sub>
+    <h4>◈ FULL-STACK CORE</h4>
+    <sub><b>Languages, Web &amp; Databases</b></sub>
   </div>
   <hr/>
   <p><b>Languages:</b> <code>Python</code> <code>JavaScript</code> <code>TypeScript</code> <code>SQL</code></p>
-  <p><b>Frontend:</b> <code>HTML5</code> <code>CSS3</code> <code>React</code> <code>Next.js</code> <code>Streamlit</code></p>
-  <p><b>Backend &amp; APIs:</b> <code>Node.js</code> <code>Express.js</code> <code>.NET</code> <code>REST APIs</code></p>
+  <p><b>Frontend:</b> <code>React</code> <code>Next.js</code> <code>HTML5</code> <code>CSS3</code></p>
+  <p><b>Backend:</b> <code>Node.js</code> <code>Express.js</code> <code>REST APIs</code></p>
   <p><b>Databases:</b> <code>MongoDB</code> <code>MySQL</code> <code>SQLite</code></p>
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
   <div align="center">
-    <h4>◈ AI VISION, DEVOPS &amp; IOT</h4>
-    <sub><b>Intelligence, Cloud &amp; Hardware Layer</b></sub>
+    <h4>◈ APPLIED AI &amp; VISION</h4>
+    <sub><b>Computer Vision &amp; ML Apps</b></sub>
   </div>
   <hr/>
-  <p><b>AI &amp; Vision:</b> <code>OpenCV</code> <code>DeepFace</code> <code>Applied AI / ML</code></p>
-  <p><b>DevOps &amp; Tooling:</b> <code>Git</code> <code>GitHub</code> <code>GitHub Actions</code> <code>VS Code</code> <code>Postman</code></p>
-  <p><b>Cloud Deployment:</b> <code>Vercel</code> <code>Netlify</code></p>
-  <p><b>Hardware &amp; IoT:</b> <code>Arduino IDE</code></p>
+  <p><b>Vision:</b> <code>OpenCV</code></p>
+  <p><b>Biometrics:</b> <code>DeepFace</code></p>
+  <p><b>AI Apps:</b> <code>Streamlit</code></p>
+  <p><b>Research:</b> <code>Applied AI / ML</code></p>
+</td>
+<td width="33%" valign="top">
+  <div align="center">
+    <h4>◈ PLATFORM, CLOUD &amp; IOT</h4>
+    <sub><b>DevOps, Tooling &amp; Edge</b></sub>
+  </div>
+  <hr/>
+  <p><b>Platform:</b> <code>.NET</code> <code>VS Code</code> <code>Postman</code></p>
+  <p><b>CI / Git:</b> <code>Git</code> <code>GitHub</code> <code>GitHub Actions</code></p>
+  <p><b>Hosting:</b> <code>Vercel</code> <code>Netlify</code></p>
+  <p><b>Hardware:</b> <code>Arduino IDE</code></p>
 </td>
 </tr>
 </table>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,nextjs,nodejs,express,mongodb,mysql,sqlite&theme=dark" alt="Core Languages, Web Frameworks &amp; Databases"/>
+  <img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,nextjs,nodejs,express,mongodb,mysql&theme=dark" alt="Languages, Frontend, Backend &amp; SQL Databases"/>
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=dotnet,opencv,streamlit,git,github,githubactions,vscode,postman,vercel,netlify,arduino&theme=dark" alt=".NET, AI Vision, DevOps, Cloud &amp; IoT Stack"/>
+  <img src="https://skillicons.dev/icons?i=sqlite,dotnet,opencv,git,github,githubactions,vscode,postman,vercel,netlify,arduino&theme=dark" alt="SQLite, .NET, OpenCV, DevOps, Cloud &amp; Hardware Stack"/>
+</p>
+
+<h3 align="center">SKILL PROGRESSION — TIER EVOLUTION MATRIX</h3>
+
+<p align="center">
+  <img src="svgs/skill-progression.svg" width="860" alt="System Interface — Skill Progression &amp; Mastery Tiers"/>
 </p>
 
 <p align="center">
@@ -315,13 +337,17 @@ Automated urban parking &amp; vision IoT platform pairing overhead bay-detection
 <!-- SECTION 06: THE SHADOW ARMY (COMPANION ECOSYSTEM) -->
 <h2 align="center">[ 06 ] · THE SHADOW ARMY — DEVELOPER ECOSYSTEM</h2>
 
+<p align="center">
+  <i>Six summoned Shadow Commanders orchestrating backend services, arcane frontend UI, database persistence, DevOps, AI vision, and cloud delivery.</i>
+</p>
+
 <table align="center" width="100%">
 <tr>
 <td width="33%" align="center" valign="middle">
   <img src="assets/igris-backend.jpg" width="100%" alt="Igris — Backend Engineering"/>
 </td>
 <td width="33%" align="center" valign="middle">
-  <img src="assets/iron-infra.jpg" width="100%" alt="Iron — Infrastructure &amp; Tools"/>
+  <img src="assets/iron-infra.jpg" width="100%" alt="Iron — Infrastructure &amp; DevOps"/>
 </td>
 <td width="33%" align="center" valign="middle">
   <img src="assets/beru-glow.jpg" width="100%" alt="Beru — AI &amp; Computer Vision"/>
@@ -330,26 +356,63 @@ Automated urban parking &amp; vision IoT platform pairing overhead bay-detection
 <tr>
 <td width="33%" valign="top">
   <div align="center">
-    <h4>IGRIS • Backend Engineering</h4>
+    <h4>IGRIS • Backend Commander</h4>
   </div>
   <p>
-    Disciplined and precise. Executes resilient server logic, REST APIs, database queries, and core data architecture.
+    Disciplined and precise. Executes resilient server logic, <b>Node.js / Express</b> REST APIs, <b>.NET</b> services, and core backend architecture.
   </p>
 </td>
 <td width="33%" valign="top">
   <div align="center">
-    <h4>IRON • Infrastructure &amp; Tools</h4>
+    <h4>IRON • Infrastructure Vanguard</h4>
   </div>
   <p>
-    Indestructible vanguard. Protects Git workflows, environment stability, dependencies, and clean build setups.
+    Indestructible shield. Guards <b>Git &amp; GitHub Actions</b> workflows, <b>Postman</b> API checks, dependency hygiene, and <b>Arduino IoT</b> setups.
   </p>
 </td>
 <td width="33%" valign="top">
   <div align="center">
-    <h4>BERU • AI &amp; Computer Vision</h4>
+    <h4>BERU • AI &amp; Vision Marshal</h4>
   </div>
   <p>
-    Unrivaled speed and razor-sharp vision. Drives real-time image pipelines, detection models, and bug extermination.
+    Unrivaled speed and razor-sharp vision. Drives <b>Python</b>, <b>OpenCV</b>, <b>DeepFace</b>, and <b>Streamlit</b> inference pipelines—and eliminates bugs.
+  </p>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="middle">
+  <img src="assets/tusk-frontend.jpg" width="100%" alt="Tusk — Frontend &amp; Arcane UI"/>
+</td>
+<td width="33%" align="center" valign="middle">
+  <img src="assets/tank-database.jpg" width="100%" alt="Tank — Databases &amp; Data Integrity"/>
+</td>
+<td width="33%" align="center" valign="middle">
+  <img src="assets/kaisel-cloud.jpg" width="100%" alt="Kaisel — Cloud Delivery &amp; Edge Scale"/>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+  <div align="center">
+    <h4>TUSK • Frontend Archmage</h4>
+  </div>
+  <p>
+    Channels the Orb of Avarice to weave <b>React</b>, <b>Next.js</b>, <b>TypeScript</b>, and <b>HTML5/CSS3</b> runes into fluid, responsive interfaces.
+  </p>
+</td>
+<td width="33%" valign="top">
+  <div align="center">
+    <h4>TANK • Persistence Guardian</h4>
+  </div>
+  <p>
+    Immovable shadow beast anchoring state across <b>MongoDB</b>, <b>MySQL</b>, and <b>SQLite</b> schemas with safe validation and transactional locks.
+  </p>
+</td>
+<td width="33%" valign="top">
+  <div align="center">
+    <h4>KAISEL • Cloud &amp; Sky Delivery</h4>
+  </div>
+  <p>
+    Supersonic shadow wyvern launching cleared dungeons across <b>Vercel</b>, <b>Netlify</b>, and automated deployment pipelines into live production.
   </p>
 </td>
 </tr>
@@ -361,7 +424,8 @@ Automated urban parking &amp; vision IoT platform pairing overhead bay-detection
 <td>
 
 > **Beru:** *"MY LIEGE! Another bug has appeared! Shall I eliminate it?"*  
-> **Shadow Developer:** *"ARISE. Fix the bug."*  
+> **Tusk:** *"Orb of Avarice aligned — UI components and SSR routes are locked at peak speed."*  
+> **Shadow Developer:** *"ARISE. Ship the build."*  
 
 </td>
 </tr>
