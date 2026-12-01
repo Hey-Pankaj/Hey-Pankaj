@@ -87,42 +87,8 @@
   <img src="svgs/shadow-divider.svg" width="860" alt=""/>
 </p>
 
-<!-- SECTION 03: ACTIVE & NEXT QUESTS — SYSTEM NOTIFICATION -->
-<h2 align="center">[ 03 ] · ACTIVE &amp; NEXT QUESTS — SYSTEM NOTIFICATION</h2>
-
-<p align="center">
-  <img src="svgs/active-quest.svg" width="860" alt="System Notification — Active Quest Directives"/>
-</p>
-
-<br/>
-
-<div align="center">
-  <h3>NEXT QUEST — PRODUCTION BOOKING PLATFORM</h3>
-  <p>
-    <img src="svgs/rank-badge-a-quest.svg" width="286" alt="A-RANK Upcoming Mission Raid"/>
-  </p>
-</div>
-
-<table align="center" width="100%">
-<tr>
-<td valign="top">
-
-- [ ] **Frontend &amp; Auth**: Responsive booking interface in `Next.js` + `TypeScript` with role-based admin access
-- [ ] **Backend &amp; Data**: `Node.js` + `Express.js` REST API backed by transactional persistence for users, slots, and bookings
-- [ ] **Concurrency Safety**: Prevent double bookings via server-side validation and database transactions
-- [ ] **Reliability &amp; Alerts**: Booking notifications with failure handling, schema validation, and automated tests
-- [ ] **Clear Condition**: Live production deployment, documented API endpoints, and end-to-end verification
-
-</td>
-</tr>
-</table>
-
-<p align="center">
-  <img src="svgs/shadow-divider.svg" width="860" alt=""/>
-</p>
-
-<!-- SECTION 04: DUNGEON GATE REGISTRY & CLEARED REALMS -->
-<h2 align="center">[ 04 ] · DUNGEON GATE REGISTRY &amp; CLEARED REALMS</h2>
+<!-- SECTION 03: DUNGEON GATE REGISTRY & CLEARED REALMS -->
+<h2 align="center">[ 03 ] · DUNGEON GATE REGISTRY &amp; CLEARED REALMS</h2>
 
 <p align="center">
   <img src="svgs/dungeon-gate-registry.svg" width="860" alt="Dungeon Gate Registry — Cleared &amp; Upcoming Gates"/>
@@ -242,6 +208,93 @@ Automated urban parking &amp; vision IoT platform pairing overhead bay-detection
   <a href="https://github.com/Hey-Pankaj?tab=repositories" target="_blank">
     <b>[ EXPLORE ALL REGISTERED REPOSITORIES ON GITHUB &rarr; ]</b>
   </a>
+</td>
+</tr>
+</table>
+
+<p align="center">
+  <img src="svgs/shadow-divider.svg" width="860" alt=""/>
+</p>
+
+<!-- SECTION 04: NEXT QUESTS & UPCOMING DUNGEON GATES -->
+<h2 align="center">[ 04 ] · NEXT QUESTS — UPCOMING DUNGEON GATES</h2>
+
+<p align="center">
+  <i>Active quest directives and upcoming dimensional dungeon gates queued on the build roadmap.</i>
+</p>
+
+<p align="center">
+  <img src="svgs/active-quest.svg" width="860" alt="System Notification — Active &amp; Next Quest Directives"/>
+</p>
+
+<br/>
+
+<!-- UPCOMING DUNGEONS PORTAL GALLERY: GATE-05, GATE-06, GATE-07 -->
+<table align="center" width="100%">
+<tr>
+<td width="33%" align="center" valign="middle">
+  <img src="svgs/gate-05-portal.svg" width="100%" alt="GATE-05 — Opening A-Rank Dimensional Portal"/>
+</td>
+<td width="33%" align="center" valign="middle">
+  <img src="svgs/gate-06-portal.svg" width="100%" alt="GATE-06 — Preparing A-Rank Edge Vision Portal"/>
+</td>
+<td width="33%" align="center" valign="middle">
+  <img src="svgs/gate-07-portal.svg" width="100%" alt="GATE-07 — Sealed S-Rank Crimson Red Gate"/>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+#### `GATE-05` • Booking Platform
+<img src="svgs/rank-badge-a-opening.svg" width="220" alt="A-RANK Gate Opening"/>
+
+Production booking system preventing double bookings with server-side validation, role-based admin controls, and transactional state locks.
+
+- **Stack**: `Next.js` • `TypeScript` • `Node.js` • `Express.js` • `SQL`
+
+</td>
+<td width="33%" valign="top">
+
+#### `GATE-06` • Edge Vision Lab
+<img src="svgs/rank-badge-a-preparing.svg" width="220" alt="A-RANK Preparing Gate"/>
+
+Multi-stream computer vision tracking and lightweight edge inference architecture evolving directly from `SAMS` &amp; `ParkBay`.
+
+- **Stack**: `Python` • `OpenCV` • `DeepFace` • `Streamlit`
+
+</td>
+<td width="33%" valign="top">
+
+#### `GATE-07` • Distributed Systems
+<img src="svgs/rank-badge-s-sealed.svg" width="220" alt="S-RANK Sealed Target Realm"/>
+
+Target S-Rank architecture dungeon focused on high-concurrency REST APIs, distributed caching, fault-tolerant queues, and scalability.
+
+- **Target**: `Microservices` • `Caching` • `Message Queues`
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<div align="center">
+  <h3>PRIMARY NEXT DUNGEON — GATE-05 CHECKLIST (BOOKING PLATFORM)</h3>
+  <p>
+    <img src="svgs/rank-badge-a-quest.svg" width="286" alt="A-RANK Upcoming Mission Raid"/>
+  </p>
+</div>
+
+<table align="center" width="100%">
+<tr>
+<td valign="top">
+
+- [ ] **Frontend &amp; Auth**: Responsive booking interface in `Next.js` + `TypeScript` with role-based admin access
+- [ ] **Backend &amp; Data**: `Node.js` + `Express.js` REST API backed by transactional persistence for users, slots, and bookings
+- [ ] **Concurrency Safety**: Prevent double bookings via server-side validation and database transactions
+- [ ] **Reliability &amp; Alerts**: Booking notifications with failure handling, schema validation, and automated tests
+- [ ] **Clear Condition**: Live production deployment, documented API endpoints, and end-to-end verification
+
 </td>
 </tr>
 </table>
@@ -445,13 +498,15 @@ Automated urban parking &amp; vision IoT platform pairing overhead bay-detection
 </p>
 
 <!-- SECTION 08: COLLABORATION & MONARCH'S CLOSING DIRECTIVE -->
+<h2 align="center">[ 08 ] · COLLABORATION — ENTER THE MONARCH'S GATE</h2>
+
 <div align="center">
 
 <p align="center">
   <img src="assets/monarch-gate.jpg" width="860" alt="Shadow Developer at the Dimensional Gate"/>
 </p>
 
-<h2>Have an interesting idea? Let's build something meaningful.</h2>
+<h3>Have an interesting idea? Let's build something meaningful.</h3>
 
 <p align="center">
   Whether you want to discuss full-stack software, collaborate on an applied AI project, talk physics,<br/>
@@ -482,8 +537,8 @@ Automated urban parking &amp; vision IoT platform pairing overhead bay-detection
   <img src="svgs/shadow-divider.svg" width="860" alt=""/>
 </p>
 
-<!-- SHADOW CONTRIBUTION GRID (AUTO-GENERATED BY GITHUB WORKFLOW) -->
-<h2 align="center">[ 08 ] · SHADOW MONARCH CONTRIBUTION GRID</h2>
+<!-- SECTION 09: SHADOW CONTRIBUTION GRID (AUTO-GENERATED BY GITHUB WORKFLOW) -->
+<h2 align="center">[ 09 ] · SHADOW MONARCH CONTRIBUTION GRID</h2>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Hey-Pankaj/Hey-Pankaj/output/github-snake-solo.svg" width="860" alt="Solo Leveling Shadow Snake Contribution Graph"/>
