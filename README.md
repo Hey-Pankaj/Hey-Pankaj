@@ -260,39 +260,52 @@ Automated urban parking &amp; vision IoT platform pairing overhead bay-detection
 <h2 align="center">[ 05 ] · TECHNICAL ARSENAL &amp; SKILL PROGRESSION</h2>
 
 <p align="center">
-  <i>Core stack used in production projects and actively expanding engineering toolkit.</i>
+  <i>Full-stack web, database, API, cloud, and applied computer vision stack — grouped by real project usage and engineering depth.</i>
+</p>
+
+<p align="center">
+  <img src="svgs/technical-arsenal.svg" width="860" alt="System Interface — Technical Arsenal &amp; Skill Inventory"/>
+</p>
+
+<h3 align="center">SKILL PROGRESSION — TIER EVOLUTION MATRIX</h3>
+
+<p align="center">
+  <img src="svgs/skill-progression.svg" width="860" alt="System Interface — Skill Progression &amp; Mastery Tiers"/>
 </p>
 
 <table align="center" width="100%">
 <tr>
 <td width="50%" valign="top">
   <div align="center">
-    <h4>◈ CORE TOOLKIT</h4>
-    <sub><b>Production &amp; Project Foundations</b></sub>
+    <h4>◈ LANGUAGES, WEB &amp; DATABASES</h4>
+    <sub><b>Full-Stack Application Layer</b></sub>
   </div>
   <hr/>
   <p><b>Languages:</b> <code>Python</code> <code>JavaScript</code> <code>TypeScript</code> <code>SQL</code></p>
-  <p><b>Frontend:</b> <code>HTML5</code> <code>CSS3</code> <code>React</code> <code>Next.js</code></p>
-  <p><b>Backend:</b> <code>Node.js</code> <code>Express.js</code></p>
+  <p><b>Frontend:</b> <code>HTML5</code> <code>CSS3</code> <code>React</code> <code>Next.js</code> <code>Streamlit</code></p>
+  <p><b>Backend &amp; APIs:</b> <code>Node.js</code> <code>Express.js</code> <code>.NET</code> <code>REST APIs</code></p>
   <p><b>Databases:</b> <code>MongoDB</code> <code>MySQL</code> <code>SQLite</code></p>
 </td>
 <td width="50%" valign="top">
   <div align="center">
-    <h4>◈ BUILD &amp; EXPLORE</h4>
-    <sub><b>Expanding Engineering Capabilities</b></sub>
+    <h4>◈ AI VISION, DEVOPS &amp; IOT</h4>
+    <sub><b>Intelligence, Cloud &amp; Hardware Layer</b></sub>
   </div>
   <hr/>
-  <p><b>Development:</b> <code>.NET</code> <code>REST APIs</code></p>
   <p><b>AI &amp; Vision:</b> <code>OpenCV</code> <code>DeepFace</code> <code>Applied AI / ML</code></p>
-  <p><b>Tools:</b> <code>Git</code> <code>GitHub</code> <code>VS Code</code> <code>Postman</code></p>
-  <p><b>Deployment:</b> <code>Vercel</code> <code>Netlify</code></p>
-  <p><b>Hardware:</b> <code>Arduino IDE</code></p>
+  <p><b>DevOps &amp; Tooling:</b> <code>Git</code> <code>GitHub</code> <code>GitHub Actions</code> <code>VS Code</code> <code>Postman</code></p>
+  <p><b>Cloud Deployment:</b> <code>Vercel</code> <code>Netlify</code></p>
+  <p><b>Hardware &amp; IoT:</b> <code>Arduino IDE</code></p>
 </td>
 </tr>
 </table>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,nextjs,nodejs,express,dotnet,mongodb,mysql,sqlite,git,github,vscode,postman,vercel,netlify,arduino&perline=10" alt="Shadow Developer Technical Arsenal"/>
+  <img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,nextjs,nodejs,express,mongodb,mysql,sqlite&theme=dark" alt="Core Languages, Web Frameworks &amp; Databases"/>
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=dotnet,opencv,streamlit,git,github,githubactions,vscode,postman,vercel,netlify,arduino&theme=dark" alt=".NET, AI Vision, DevOps, Cloud &amp; IoT Stack"/>
 </p>
 
 <p align="center">

@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="252" viewBox="0 0 860 252" role="img" aria-labelledby="progTitle progDesc">
+  <title id="progTitle">System Interface — Skill Progression &amp; Mastery Tiers</title>
+  <desc id="progDesc">Solo Leveling three-tier engineering skill progression from Core Toolkit to Active Build Stack and Awakening Architecture.</desc>
+  <defs>
+    <linearGradient id="progBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050b18"/>
+      <stop offset="50%" stop-color="#080a18"/>
+      <stop offset="100%" stop-color="#0a0616"/>
+    </linearGradient>
+    <linearGradient id="progBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00D4FF" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#00D4FF" stop-opacity="0.85"/>
+      <stop offset="70%" stop-color="#A855F7" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="barCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#00E5FF"/>
+    </linearGradient>
+    <linearGradient id="barViolet" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="barAwaken" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6D28D9"/>
+      <stop offset="100%" stop-color="#C084FC"/>
+    </linearGradient>
+    <marker id="tierArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38BDF8"/>
+    </marker>
+    <filter id="progGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="860" height="252" rx="8" fill="#080808"/>
+  <rect x="8" y="8" width="844" height="236" rx="4" fill="url(#progBg)" stroke="#00B4FF" stroke-width="1.2" stroke-opacity="0.55"/>
+  <rect x="13" y="13" width="834" height="226" rx="2" fill="none" stroke="#38BDF8" stroke-width="0.6" stroke-opacity="0.22"/>
+
+  <!-- Corner Brackets -->
+  <path d="M 8 28 V 8 H 28" fill="none" stroke="#00E5FF" stroke-width="2.2" filter="url(#progGlow)"/>
+  <path d="M 832 8 H 852 V 28" fill="none" stroke="#00E5FF" stroke-width="2.2" filter="url(#progGlow)"/>
+  <path d="M 8 224 V 244 H 28" fill="none" stroke="#A855F7" stroke-width="2.2"/>
+  <path d="M 832 244 H 852 V 224" fill="none" stroke="#A855F7" stroke-width="2.2"/>
+
+  <!-- Header -->
+  <text x="26" y="34" font-family="'Consolas', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#38BDF8" letter-spacing="1.8">[ SKILL PROGRESSION · EXPANSION ROADMAP ]</text>
+  <text x="834" y="34" text-anchor="end" font-family="'Consolas', 'Courier New', monospace" font-size="10.5" fill="#A78BFA" letter-spacing="1.2">HANDS-ON PROJECT FAMILIARITY</text>
+  <line x1="18" y1="45" x2="842" y2="45" stroke="url(#progBeam)" stroke-width="1"/>
+
+  <!-- TIER I: CORE TOOLKIT -->
+  <rect x="24" y="58" width="252" height="148" rx="3" fill="#061933" stroke="#00E5FF" stroke-width="1.3"/>
+  <rect x="24" y="58" width="252" height="3" fill="#00E5FF"/>
+  <rect x="36" y="68" width="60" height="16" rx="2" fill="#0284C7"/>
+  <text x="66" y="79" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#FFFFFF">TIER 01</text>
+  <text x="264" y="79" text-anchor="end" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#10B981">[ CORE TOOLKIT ]</text>
+  <text x="36" y="102" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">Production Foundations</text>
+
+  <!-- Bar -->
+  <rect x="36" y="110" width="228" height="7" rx="2" fill="#030c1a" stroke="#0C4A6E" stroke-width="0.8"/>
+  <rect x="36" y="110" width="194" height="7" rx="2" fill="url(#barCyan)"/>
+
+  <text x="36" y="135" font-family="'Consolas', 'Courier New', monospace" font-size="10" fill="#E0F2FE">Python · JavaScript · SQL</text>
+  <text x="36" y="151" font-family="'Consolas', 'Courier New', monospace" font-size="10" fill="#BAE6FD">HTML5 · CSS3 · React · Next.js</text>
+  <text x="36" y="167" font-family="'Consolas', 'Courier New', monospace" font-size="10" fill="#BAE6FD">Node · Express · MongoDB · MySQL</text>
+  <text x="36" y="183" font-family="'Consolas', 'Courier New', monospace" font-size="10" fill="#7DD3FC">Git · GitHub · VS Code</text>
+  <text x="36" y="198" font-family="'Consolas', 'Courier New', monospace" font-size="9" font-weight="700" fill="#38BDF8">PROVEN IN: SANAIRO · SAMS · PARKBAY</text>
+
+  <!-- Connector 1 -->
+  <line x1="278" y1="132" x2="301" y2="132" stroke="#38BDF8" stroke-width="1.6" marker-end="url(#tierArrow)"/>
+
+  <!-- TIER II: ACTIVE RAID STACK -->
+  <rect x="304" y="58" width="252" height="148" rx="3" fill="#110b28" stroke="#A855F7" stroke-width="1.3"/>
+  <rect x="304" y="58" width="252" height="3" fill="#A855F7"/>
+  <rect x="316" y="68" width="60" height="16" rx="2" fill="#7C3AED"/>
+  <text x="346" y="79" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#FFFFFF">TIER 02</text>
+  <text x="544" y="79" text-anchor="end" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#38BDF8">[ ACTIVE RAID ]</text>
+  <text x="316" y="102" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">Build &amp; Vision Stack</text>
+
+  <!-- Bar -->
+  <rect x="316" y="110" width="228" height="7" rx="2" fill="#070414" stroke="#4C1D95" stroke-width="0.8"/>
+  <rect x="316" y="110" width="152" height="7" rx="2" fill="url(#barViolet)"/>
+
+  <text x="316" y="135" font-family="'Consolas', 'Courier New', monospace" font-size="10" fill="#EDE9FE">TypeScript · REST APIs · SQLite</text>
+  <text x="316" y="151" font-family="'Consolas', 'Courier New', monospace" font-size="10" fill="#DDD6FE">OpenCV · DeepFace · Streamlit</text>
+  <text x="316" y="167" font-family="'Consolas', 'Courier New', monospace" font-size="10" fill="#DDD6FE">Postman · Vercel · Netlify</text>
+  <text x="316" y="183" font-family="'Consolas', 'Courier New', monospace" font-size="10" fill="#C4B5FD">GitHub Actions Workflows</text>
+  <text x="316" y="198" font-family="'Consolas', 'Courier New', monospace" font-size="9" font-weight="700" fill="#C084FC">FOCUS: BOOKING PLATFORM &amp; VISION</text>
+
+  <!-- Connector 2 -->
+  <line x1="558" y1="132" x2="581" y2="132" stroke="#38BDF8" stroke-width="1.6" marker-end="url(#tierArrow)"/>
+
+  <!-- TIER III: AWAKENING -->
+  <rect x="584" y="58" width="252" height="148" rx="3" fill="#0b0817" stroke="#6D28D9" stroke-width="1.1" stroke-dasharray="5 3"/>
+  <rect x="584" y="58" width="252" height="3" fill="#6D28D9"/>
+  <rect x="596" y="68" width="60" height="16" rx="2" fill="#4C1D95"/>
+  <text x="626" y="79" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#EDE9FE">TIER 03</text>
+  <text x="824" y="79" text-anchor="end" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#C084FC">[ AWAKENING ]</text>
+  <text x="596" y="102" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#E2E8F0">Expanding &amp; Scale</text>
+
+  <!-- Bar -->
+  <rect x="596" y="110" width="228" height="7" rx="2" fill="#060410" stroke="#3B0764" stroke-width="0.8"/>
+  <rect x="596" y="110" width="102" height="7" rx="2" fill="url(#barAwaken)"/>
+
+  <text x="596" y="135" font-family="'Consolas', 'Courier New', monospace" font-size="10" fill="#CBD5E1">.NET · Applied AI / ML</text>
+  <text x="596" y="151" font-family="'Consolas', 'Courier New', monospace" font-size="10" fill="#94A3B8">Transactional Locks &amp; Auth</text>
+  <text x="596" y="167" font-family="'Consolas', 'Courier New', monospace" font-size="10" fill="#94A3B8">Arduino IoT &amp; Sensor Matrix</text>
+  <text x="596" y="183" font-family="'Consolas', 'Courier New', monospace" font-size="10" fill="#94A3B8">Testing &amp; Fault-Tolerant APIs</text>
+  <text x="596" y="198" font-family="'Consolas', 'Courier New', monospace" font-size="9" font-weight="700" fill="#A78BFA">TARGET: S-RANK DISTRIBUTED SYSTEMS</text>
+
+  <!-- Bottom Strip -->
+  <text x="26" y="229" font-family="'Consolas', 'Courier New', monospace" font-size="10" fill="#64748B">PROGRESSION RULE : EVERY SHIPPED PROJECT UPGRADES SKILL RANK &amp; UNLOCKS HIGHER-RANK DUNGEONS</text>
+  <text x="834" y="229" text-anchor="end" font-family="'Consolas', 'Courier New', monospace" font-size="10" font-weight="700" fill="#38BDF8">LEVELING: CONTINUOUS</text>
+</svg>
+

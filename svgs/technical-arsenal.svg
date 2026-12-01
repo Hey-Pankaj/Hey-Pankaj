@@ -1,0 +1,219 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="456" viewBox="0 0 860 456" role="img" aria-labelledby="arsenalTitle arsenalDesc">
+  <title id="arsenalTitle">System Interface — Technical Arsenal &amp; Skill Inventory</title>
+  <desc id="arsenalDesc">Solo Leveling System holographic inventory displaying Pankaj Rana's categorized software engineering, full-stack web, database, AI/computer vision, cloud, and hardware tech stack.</desc>
+  <defs>
+    <linearGradient id="arsenalBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#041126" stop-opacity="0.96"/>
+      <stop offset="50%" stop-color="#060918" stop-opacity="0.98"/>
+      <stop offset="100%" stop-color="#0b0618" stop-opacity="0.98"/>
+    </linearGradient>
+    <linearGradient id="hdrBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0"/>
+      <stop offset="28%" stop-color="#00E5FF" stop-opacity="0.88"/>
+      <stop offset="72%" stop-color="#A855F7" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="cardCyan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#04152b"/>
+      <stop offset="100%" stop-color="#030b19"/>
+    </linearGradient>
+    <linearGradient id="cardViolet" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#110926"/>
+      <stop offset="100%" stop-color="#080614"/>
+    </linearGradient>
+    <filter id="hudGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Outer Frame -->
+  <rect width="860" height="456" rx="8" fill="#080808"/>
+  <rect x="8" y="8" width="844" height="440" rx="4" fill="url(#arsenalBg)" stroke="#00B4FF" stroke-width="1.3" stroke-opacity="0.62"/>
+  <rect x="13" y="13" width="834" height="430" rx="2" fill="none" stroke="#38BDF8" stroke-width="0.6" stroke-opacity="0.22"/>
+
+  <!-- Corner Targeting Brackets -->
+  <path d="M 8 28 V 8 H 30" fill="none" stroke="#00E5FF" stroke-width="2.4" filter="url(#hudGlow)"/>
+  <path d="M 830 8 H 852 V 28" fill="none" stroke="#00E5FF" stroke-width="2.4" filter="url(#hudGlow)"/>
+  <path d="M 8 428 V 448 H 30" fill="none" stroke="#A855F7" stroke-width="2.4" filter="url(#hudGlow)"/>
+  <path d="M 830 448 H 852 V 428" fill="none" stroke="#A855F7" stroke-width="2.4" filter="url(#hudGlow)"/>
+
+  <!-- Ambient Particles -->
+  <circle cx="424" cy="24" r="1.5" fill="#38BDF8" opacity="0.55"/>
+  <circle cx="842" cy="172" r="1.6" fill="#A855F7" opacity="0.55"/>
+  <circle cx="18" cy="296" r="1.6" fill="#38BDF8" opacity="0.55"/>
+
+  <!-- Header Bar -->
+  <polygon points="28,20 35,28 28,36 21,28" fill="#00D4FF" filter="url(#hudGlow)"/>
+  <text x="45" y="32" font-family="'Consolas', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#E0F7FF" letter-spacing="1.2">[ SYSTEM INTERFACE · TECHNICAL ARSENAL &amp; SKILL INVENTORY ]</text>
+  <text x="832" y="32" text-anchor="end" font-family="'Consolas', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#A78BFA" letter-spacing="1">CLASS: FULL-STACK &amp; APPLIED AI</text>
+  <line x1="18" y1="45" x2="842" y2="45" stroke="url(#hdrBeam)" stroke-width="1"/>
+
+  <!-- ==================== ROW 1 ==================== -->
+  <!-- CARD 1: CORE LANGUAGES (Top-Left) -->
+  <rect x="22" y="56" width="400" height="112" rx="3" fill="url(#cardCyan)" stroke="#0284C7" stroke-width="1.1"/>
+  <rect x="22" y="56" width="4" height="112" fill="#00E5FF"/>
+  <rect x="34" y="64" width="60" height="16" rx="2" fill="#0284C7"/>
+  <text x="64" y="75" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#FFFFFF">PASSIVE</text>
+  <text x="102" y="76" font-family="'Consolas', 'Courier New', monospace" font-size="11" font-weight="700" fill="#E0F7FF" letter-spacing="1">CORE LANGUAGES</text>
+  <text x="410" y="75" text-anchor="end" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#38BDF8">[ FOUNDATION ]</text>
+  <line x1="34" y1="86" x2="412" y2="86" stroke="#0C4A6E" stroke-width="0.9"/>
+
+  <!-- Chips Row 1 -->
+  <rect x="34" y="95" width="184" height="27" rx="3" fill="#061933" stroke="#0284C7" stroke-width="0.9"/>
+  <circle cx="46" cy="108.5" r="3" fill="#38BDF8"/>
+  <text x="56" y="113" font-family="'Segoe UI', Arial, sans-serif" font-size="12"><tspan font-weight="700" fill="#FFFFFF">Python</tspan><tspan font-family="'Consolas', 'Courier New', monospace" font-size="9.5" fill="#7DD3FC"> · AI &amp; Web</tspan></text>
+
+  <rect x="226" y="95" width="184" height="27" rx="3" fill="#061933" stroke="#0284C7" stroke-width="0.9"/>
+  <circle cx="238" cy="108.5" r="3" fill="#38BDF8"/>
+  <text x="248" y="113" font-family="'Segoe UI', Arial, sans-serif" font-size="12"><tspan font-weight="700" fill="#FFFFFF">JavaScript</tspan><tspan font-family="'Consolas', 'Courier New', monospace" font-size="9.5" fill="#7DD3FC"> · ES6+</tspan></text>
+
+  <!-- Chips Row 2 -->
+  <rect x="34" y="129" width="184" height="27" rx="3" fill="#061933" stroke="#0284C7" stroke-width="0.9"/>
+  <circle cx="46" cy="142.5" r="3" fill="#38BDF8"/>
+  <text x="56" y="147" font-family="'Segoe UI', Arial, sans-serif" font-size="12"><tspan font-weight="700" fill="#FFFFFF">TypeScript</tspan><tspan font-family="'Consolas', 'Courier New', monospace" font-size="9.5" fill="#7DD3FC"> · Typed</tspan></text>
+
+  <rect x="226" y="129" width="184" height="27" rx="3" fill="#061933" stroke="#0284C7" stroke-width="0.9"/>
+  <circle cx="238" cy="142.5" r="3" fill="#38BDF8"/>
+  <text x="248" y="147" font-family="'Segoe UI', Arial, sans-serif" font-size="12"><tspan font-weight="700" fill="#FFFFFF">SQL</tspan><tspan font-family="'Consolas', 'Courier New', monospace" font-size="9.5" fill="#7DD3FC"> · Queries</tspan></text>
+
+  <!-- CARD 2: FRONTEND & UI (Top-Right) -->
+  <rect x="438" y="56" width="400" height="112" rx="3" fill="url(#cardCyan)" stroke="#0284C7" stroke-width="1.1"/>
+  <rect x="438" y="56" width="4" height="112" fill="#00E5FF"/>
+  <rect x="450" y="64" width="56" height="16" rx="2" fill="#0284C7"/>
+  <text x="478" y="75" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#FFFFFF">ACTIVE</text>
+  <text x="514" y="76" font-family="'Consolas', 'Courier New', monospace" font-size="11" font-weight="700" fill="#E0F7FF" letter-spacing="1">FRONTEND &amp; INTERFACE</text>
+  <text x="826" y="75" text-anchor="end" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#38BDF8">[ CLIENT UI ]</text>
+  <line x1="450" y1="86" x2="828" y2="86" stroke="#0C4A6E" stroke-width="0.9"/>
+
+  <!-- Chips Row 1 -->
+  <rect x="450" y="95" width="184" height="27" rx="3" fill="#061933" stroke="#0284C7" stroke-width="0.9"/>
+  <circle cx="462" cy="108.5" r="3" fill="#38BDF8"/>
+  <text x="472" y="113" font-family="'Segoe UI', Arial, sans-serif" font-size="12"><tspan font-weight="700" fill="#FFFFFF">React</tspan><tspan font-family="'Consolas', 'Courier New', monospace" font-size="9.5" fill="#7DD3FC"> · UI Layer</tspan></text>
+
+  <rect x="642" y="95" width="184" height="27" rx="3" fill="#061933" stroke="#0284C7" stroke-width="0.9"/>
+  <circle cx="654" cy="108.5" r="3" fill="#38BDF8"/>
+  <text x="664" y="113" font-family="'Segoe UI', Arial, sans-serif" font-size="12"><tspan font-weight="700" fill="#FFFFFF">Next.js</tspan><tspan font-family="'Consolas', 'Courier New', monospace" font-size="9.5" fill="#7DD3FC"> · App &amp; SSR</tspan></text>
+
+  <!-- Chips Row 2 -->
+  <rect x="450" y="129" width="184" height="27" rx="3" fill="#061933" stroke="#0284C7" stroke-width="0.9"/>
+  <circle cx="462" cy="142.5" r="3" fill="#38BDF8"/>
+  <text x="472" y="147" font-family="'Segoe UI', Arial, sans-serif" font-size="12"><tspan font-weight="700" fill="#FFFFFF">HTML5 / CSS3</tspan><tspan font-family="'Consolas', 'Courier New', monospace" font-size="9.5" fill="#7DD3FC"> · Core</tspan></text>
+
+  <rect x="642" y="129" width="184" height="27" rx="3" fill="#061933" stroke="#0284C7" stroke-width="0.9"/>
+  <circle cx="654" cy="142.5" r="3" fill="#38BDF8"/>
+  <text x="664" y="147" font-family="'Segoe UI', Arial, sans-serif" font-size="12"><tspan font-weight="700" fill="#FFFFFF">Streamlit</tspan><tspan font-family="'Consolas', 'Courier New', monospace" font-size="9.5" fill="#7DD3FC"> · AI Apps</tspan></text>
+
+  <!-- ==================== ROW 2 ==================== -->
+  <!-- CARD 3: BACKEND & APIS (Mid-Left) -->
+  <rect x="22" y="179" width="400" height="112" rx="3" fill="url(#cardViolet)" stroke="#7C3AED" stroke-width="1.1"/>
+  <rect x="22" y="179" width="4" height="112" fill="#A855F7"/>
+  <rect x="34" y="187" width="56" height="16" rx="2" fill="#7C3AED"/>
+  <text x="62" y="198" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#FFFFFF">ENGINE</text>
+  <text x="98" y="199" font-family="'Consolas', 'Courier New', monospace" font-size="11" font-weight="700" fill="#EDE9FE" letter-spacing="1">BACKEND &amp; API SERVICES</text>
+  <text x="410" y="198" text-anchor="end" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#C084FC">[ SERVER CORE ]</text>
+  <line x1="34" y1="209" x2="412" y2="209" stroke="#4C1D95" stroke-width="0.9"/>
+
+  <!-- Chips Row 1 -->
+  <rect x="34" y="218" width="184" height="27" rx="3" fill="#130b2b" stroke="#7C3AED" stroke-width="0.9"/>
+  <circle cx="46" cy="231.5" r="3" fill="#A855F7"/>
+  <text x="56" y="236" font-family="'Segoe UI', Arial, sans-serif" font-size="12"><tspan font-weight="700" fill="#FFFFFF">Node.js</tspan><tspan font-family="'Consolas', 'Courier New', monospace" font-size="9.5" fill="#DDD6FE">  · JS Runtime</tspan></text>
+
+  <rect x="226" y="218" width="184" height="27" rx="3" fill="#130b2b" stroke="#7C3AED" stroke-width="0.9"/>
+  <circle cx="238" cy="231.5" r="3" fill="#A855F7"/>
+  <text x="248" y="236" font-family="'Segoe UI', Arial, sans-serif" font-size="12"><tspan font-weight="700" fill="#FFFFFF">Express.js</tspan><tspan font-family="'Consolas', 'Courier New', monospace" font-size="9.5" fill="#DDD6FE">  · Routing</tspan></text>
+
+  <!-- Chips Row 2 -->
+  <rect x="34" y="252" width="184" height="27" rx="3" fill="#130b2b" stroke="#7C3AED" stroke-width="0.9"/>
+  <circle cx="46" cy="265.5" r="3" fill="#A855F7"/>
+  <text x="56" y="270" font-family="'Segoe UI', Arial, sans-serif" font-size="12"><tspan font-weight="700" fill="#FFFFFF">.NET</tspan><tspan font-family="'Consolas', 'Courier New', monospace" font-size="9.5" fill="#DDD6FE">  · Platform</tspan></text>
+
+  <rect x="226" y="252" width="184" height="27" rx="3" fill="#130b2b" stroke="#7C3AED" stroke-width="0.9"/>
+  <circle cx="238" cy="265.5" r="3" fill="#A855F7"/>
+  <text x="248" y="270" font-family="'Segoe UI', Arial, sans-serif" font-size="12"><tspan font-weight="700" fill="#FFFFFF">REST APIs</tspan><tspan font-family="'Consolas', 'Courier New', monospace" font-size="9.5" fill="#DDD6FE">  · Endpoints</tspan></text>
+
+  <!-- CARD 4: DATABASES & PERSISTENCE (Mid-Right) -->
+  <rect x="438" y="179" width="400" height="112" rx="3" fill="url(#cardViolet)" stroke="#7C3AED" stroke-width="1.1"/>
+  <rect x="438" y="179" width="4" height="112" fill="#A855F7"/>
+  <rect x="450" y="187" width="60" height="16" rx="2" fill="#7C3AED"/>
+  <text x="480" y="198" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#FFFFFF">ARCHIVE</text>
+  <text x="518" y="199" font-family="'Consolas', 'Courier New', monospace" font-size="11" font-weight="700" fill="#EDE9FE" letter-spacing="1">DATABASES &amp; PERSISTENCE</text>
+  <text x="826" y="198" text-anchor="end" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#C084FC">[ STORAGE ]</text>
+  <line x1="450" y1="209" x2="828" y2="209" stroke="#4C1D95" stroke-width="0.9"/>
+
+  <!-- 3 Tall Dedicated DB Rune Cards -->
+  <rect x="450" y="218" width="119" height="62" rx="3" fill="#130b2b" stroke="#7C3AED" stroke-width="0.95"/>
+  <text x="509.5" y="237" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">MongoDB</text>
+  <text x="509.5" y="253" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" fill="#DDD6FE">NoSQL Documents</text>
+  <text x="509.5" y="270" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="9" font-weight="700" fill="#38BDF8">[ SANAIRO ]</text>
+
+  <rect x="578.5" y="218" width="119" height="62" rx="3" fill="#130b2b" stroke="#7C3AED" stroke-width="0.95"/>
+  <text x="638" y="237" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">MySQL</text>
+  <text x="638" y="253" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" fill="#DDD6FE">Relational SQL</text>
+  <text x="638" y="270" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="9" font-weight="700" fill="#38BDF8">[ PARKBAY ]</text>
+
+  <rect x="707" y="218" width="119" height="62" rx="3" fill="#130b2b" stroke="#7C3AED" stroke-width="0.95"/>
+  <text x="766.5" y="237" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">SQLite</text>
+  <text x="766.5" y="253" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" fill="#DDD6FE">Embedded Engine</text>
+  <text x="766.5" y="270" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="9" font-weight="700" fill="#C084FC">[ LOCAL DB ]</text>
+
+  <!-- ==================== ROW 3 ==================== -->
+  <!-- CARD 5: AI & COMPUTER VISION (Bottom-Left) -->
+  <rect x="22" y="302" width="400" height="112" rx="3" fill="url(#cardCyan)" stroke="#0891B2" stroke-width="1.1"/>
+  <rect x="22" y="302" width="4" height="112" fill="#38BDF8"/>
+  <rect x="34" y="310" width="56" height="16" rx="2" fill="#0E7490"/>
+  <text x="62" y="321" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#FFFFFF">VISION</text>
+  <text x="98" y="322" font-family="'Consolas', 'Courier New', monospace" font-size="11" font-weight="700" fill="#E0F7FF" letter-spacing="1">AI &amp; COMPUTER VISION</text>
+  <text x="410" y="321" text-anchor="end" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#38BDF8">[ PERCEPTION ]</text>
+  <line x1="34" y1="332" x2="412" y2="332" stroke="#155E75" stroke-width="0.9"/>
+
+  <!-- 3 Tall Dedicated AI Rune Cards -->
+  <rect x="34" y="341" width="119" height="62" rx="3" fill="#061933" stroke="#0891B2" stroke-width="0.95"/>
+  <text x="93.5" y="360" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">OpenCV</text>
+  <text x="93.5" y="376" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" fill="#BAE6FD">Vision Pipelines</text>
+  <text x="93.5" y="393" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="9" font-weight="700" fill="#10B981">[ SAMS · PARKBAY ]</text>
+
+  <rect x="162.5" y="341" width="119" height="62" rx="3" fill="#061933" stroke="#0891B2" stroke-width="0.95"/>
+  <text x="222" y="360" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">DeepFace</text>
+  <text x="222" y="376" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" fill="#BAE6FD">Face Embeddings</text>
+  <text x="222" y="393" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="9" font-weight="700" fill="#10B981">[ SAMS VISION ]</text>
+
+  <rect x="291" y="341" width="119" height="62" rx="3" fill="#061933" stroke="#0891B2" stroke-width="0.95"/>
+  <text x="350.5" y="360" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF">Applied AI / ML</text>
+  <text x="350.5" y="376" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" fill="#BAE6FD">Detection Models</text>
+  <text x="350.5" y="393" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="9" font-weight="700" fill="#38BDF8">[ EDGE INFERENCE ]</text>
+
+  <!-- CARD 6: TOOLS, CLOUD & HARDWARE (Bottom-Right) -->
+  <rect x="438" y="302" width="400" height="112" rx="3" fill="url(#cardViolet)" stroke="#6D28D9" stroke-width="1.1"/>
+  <rect x="438" y="302" width="4" height="112" fill="#8B5CF6"/>
+  <rect x="450" y="310" width="70" height="16" rx="2" fill="#6D28D9"/>
+  <text x="485" y="321" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#FFFFFF">ARTIFACTS</text>
+  <text x="528" y="322" font-family="'Consolas', 'Courier New', monospace" font-size="11" font-weight="700" fill="#EDE9FE" letter-spacing="1">DEVOPS, DEPLOY &amp; IOT</text>
+  <text x="826" y="321" text-anchor="end" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#C084FC">[ VANGUARD ]</text>
+  <line x1="450" y1="332" x2="828" y2="332" stroke="#4C1D95" stroke-width="0.9"/>
+
+  <!-- Chips Row 1 -->
+  <rect x="450" y="341" width="184" height="27" rx="3" fill="#130b2b" stroke="#6D28D9" stroke-width="0.9"/>
+  <circle cx="462" cy="354.5" r="3" fill="#C084FC"/>
+  <text x="472" y="359" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5"><tspan font-weight="700" fill="#FFFFFF">Git &amp; GitHub</tspan><tspan font-family="'Consolas', 'Courier New', monospace" font-size="9.5" fill="#DDD6FE"> · CI/CD</tspan></text>
+
+  <rect x="642" y="341" width="184" height="27" rx="3" fill="#130b2b" stroke="#6D28D9" stroke-width="0.9"/>
+  <circle cx="654" cy="354.5" r="3" fill="#C084FC"/>
+  <text x="664" y="359" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5"><tspan font-weight="700" fill="#FFFFFF">VS Code · Postman</tspan></text>
+
+  <!-- Chips Row 2 -->
+  <rect x="450" y="375" width="184" height="27" rx="3" fill="#130b2b" stroke="#6D28D9" stroke-width="0.9"/>
+  <circle cx="462" cy="388.5" r="3" fill="#38BDF8"/>
+  <text x="472" y="393" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5"><tspan font-weight="700" fill="#FFFFFF">Vercel · Netlify</tspan><tspan font-family="'Consolas', 'Courier New', monospace" font-size="9.5" fill="#DDD6FE"> · Host</tspan></text>
+
+  <rect x="642" y="375" width="184" height="27" rx="3" fill="#130b2b" stroke="#6D28D9" stroke-width="0.9"/>
+  <circle cx="654" cy="388.5" r="3" fill="#38BDF8"/>
+  <text x="664" y="393" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5"><tspan font-weight="700" fill="#FFFFFF">Arduino IDE</tspan><tspan font-family="'Consolas', 'Courier New', monospace" font-size="9.5" fill="#DDD6FE"> · IoT Gate</tspan></text>
+
+  <!-- Bottom Telemetry Strip -->
+  <text x="26" y="434" font-family="'Consolas', 'Courier New', monospace" font-size="10" fill="#64748B">SYSTEM VERIFICATION : STACK GROUNDED IN SHIPPED GATES (SANAIRO · SAMS · PARKBAY · IOT VAULT)</text>
+  <text x="834" y="434" text-anchor="end" font-family="'Consolas', 'Courier New', monospace" font-size="10" font-weight="700" fill="#10B981">ARSENAL: EQUIPPED</text>
+</svg>
