@@ -58,17 +58,17 @@
   <rect x="36" y="68" width="60" height="16" rx="2" fill="#0284C7"/>
   <text x="66" y="79" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#FFFFFF">TIER 01</text>
   <text x="264" y="79" text-anchor="end" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#10B981">[ CORE TOOLKIT ]</text>
-  <text x="36" y="102" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">Production Foundations</text>
+  <text x="36" y="102" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">Shipped Web &amp; API Core</text>
 
   <!-- Bar -->
   <rect x="36" y="110" width="228" height="7" rx="2" fill="#030c1a" stroke="#0C4A6E" stroke-width="0.8"/>
   <rect x="36" y="110" width="194" height="7" rx="2" fill="url(#barCyan)"/>
 
-  <text x="36" y="135" font-family="'Consolas', 'Courier New', monospace" font-size="10" fill="#E0F2FE">Python · JavaScript · SQL</text>
-  <text x="36" y="151" font-family="'Consolas', 'Courier New', monospace" font-size="10" fill="#BAE6FD">HTML5 · CSS3 · React · Next.js</text>
-  <text x="36" y="167" font-family="'Consolas', 'Courier New', monospace" font-size="10" fill="#BAE6FD">Node · Express · MongoDB · MySQL</text>
+  <text x="36" y="135" font-family="'Consolas', 'Courier New', monospace" font-size="10" fill="#E0F2FE">Python · JS · TS · C · C++ · SQL</text>
+  <text x="36" y="151" font-family="'Consolas', 'Courier New', monospace" font-size="10" fill="#BAE6FD">React · Vite · Tailwind CSS</text>
+  <text x="36" y="167" font-family="'Consolas', 'Courier New', monospace" font-size="10" fill="#BAE6FD">Express · Flask · SQLite · MySQL</text>
   <text x="36" y="183" font-family="'Consolas', 'Courier New', monospace" font-size="10" fill="#7DD3FC">Git · GitHub · VS Code</text>
-  <text x="36" y="198" font-family="'Consolas', 'Courier New', monospace" font-size="9" font-weight="700" fill="#38BDF8">PROVEN IN: SANAIRO · SAMS · PARKBAY</text>
+  <text x="36" y="198" font-family="'Consolas', 'Courier New', monospace" font-size="9" font-weight="700" fill="#38BDF8">PROVEN: SANAIRO · PARKBAY · SAMS</text>
 
   <!-- Connector 1 -->
   <line x1="278" y1="132" x2="301" y2="132" stroke="#38BDF8" stroke-width="1.6" marker-end="url(#tierArrow)"/>
@@ -79,17 +79,17 @@
   <rect x="316" y="68" width="60" height="16" rx="2" fill="#7C3AED"/>
   <text x="346" y="79" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#FFFFFF">TIER 02</text>
   <text x="544" y="79" text-anchor="end" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#38BDF8">[ ACTIVE RAID ]</text>
-  <text x="316" y="102" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">Build &amp; Vision Stack</text>
+  <text x="316" y="102" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">AI, Vision &amp; Deployment</text>
 
   <!-- Bar -->
   <rect x="316" y="110" width="228" height="7" rx="2" fill="#070414" stroke="#4C1D95" stroke-width="0.8"/>
   <rect x="316" y="110" width="152" height="7" rx="2" fill="url(#barViolet)"/>
 
-  <text x="316" y="135" font-family="'Consolas', 'Courier New', monospace" font-size="10" fill="#EDE9FE">TypeScript · REST APIs · SQLite</text>
-  <text x="316" y="151" font-family="'Consolas', 'Courier New', monospace" font-size="10" fill="#DDD6FE">OpenCV · DeepFace · Streamlit</text>
-  <text x="316" y="167" font-family="'Consolas', 'Courier New', monospace" font-size="10" fill="#DDD6FE">Postman · Vercel · Netlify</text>
-  <text x="316" y="183" font-family="'Consolas', 'Courier New', monospace" font-size="10" fill="#C4B5FD">GitHub Actions Workflows</text>
-  <text x="316" y="198" font-family="'Consolas', 'Courier New', monospace" font-size="9" font-weight="700" fill="#C084FC">FOCUS: BOOKING PLATFORM &amp; VISION</text>
+  <text x="316" y="135" font-family="'Consolas', 'Courier New', monospace" font-size="10" fill="#EDE9FE">FastAPI · SQLAlchemy · Alembic</text>
+  <text x="316" y="151" font-family="'Consolas', 'Courier New', monospace" font-size="10" fill="#DDD6FE">PostgreSQL · pgvector · MongoDB</text>
+  <text x="316" y="167" font-family="'Consolas', 'Courier New', monospace" font-size="10" fill="#DDD6FE">OpenCV · InsightFace · ONNX</text>
+  <text x="316" y="183" font-family="'Consolas', 'Courier New', monospace" font-size="10" fill="#C4B5FD">Docker · Actions · Vercel · Figma</text>
+  <text x="316" y="198" font-family="'Consolas', 'Courier New', monospace" font-size="9" font-weight="700" fill="#C084FC">PROVEN: VAJRASENSE · SALESAHARA</text>
 
   <!-- Connector 2 -->
   <line x1="558" y1="132" x2="581" y2="132" stroke="#38BDF8" stroke-width="1.6" marker-end="url(#tierArrow)"/>
@@ -99,21 +99,20 @@
   <rect x="584" y="58" width="252" height="3" fill="#6D28D9"/>
   <rect x="596" y="68" width="60" height="16" rx="2" fill="#4C1D95"/>
   <text x="626" y="79" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#EDE9FE">TIER 03</text>
-  <text x="824" y="79" text-anchor="end" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#C084FC">[ AWAKENING ]</text>
-  <text x="596" y="102" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#E2E8F0">Expanding &amp; Scale</text>
+  <text x="824" y="79" text-anchor="end" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#C084FC">[ EXPLORING ]</text>
+  <text x="596" y="102" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#E2E8F0">Scale &amp; Target Realms</text>
 
   <!-- Bar -->
   <rect x="596" y="110" width="228" height="7" rx="2" fill="#060410" stroke="#3B0764" stroke-width="0.8"/>
   <rect x="596" y="110" width="102" height="7" rx="2" fill="url(#barAwaken)"/>
 
-  <text x="596" y="135" font-family="'Consolas', 'Courier New', monospace" font-size="10" fill="#CBD5E1">.NET · Applied AI / ML</text>
-  <text x="596" y="151" font-family="'Consolas', 'Courier New', monospace" font-size="10" fill="#94A3B8">Transactional Locks &amp; Auth</text>
-  <text x="596" y="167" font-family="'Consolas', 'Courier New', monospace" font-size="10" fill="#94A3B8">Arduino IoT &amp; Sensor Matrix</text>
-  <text x="596" y="183" font-family="'Consolas', 'Courier New', monospace" font-size="10" fill="#94A3B8">Testing &amp; Fault-Tolerant APIs</text>
-  <text x="596" y="198" font-family="'Consolas', 'Courier New', monospace" font-size="9" font-weight="700" fill="#A78BFA">TARGET: S-RANK DISTRIBUTED SYSTEMS</text>
+  <text x="596" y="135" font-family="'Consolas', 'Courier New', monospace" font-size="10" fill="#CBD5E1">Next.js · SSR Patterns</text>
+  <text x="596" y="151" font-family="'Consolas', 'Courier New', monospace" font-size="10" fill="#94A3B8">YOLOv11 · Edge Vision Models</text>
+  <text x="596" y="167" font-family="'Consolas', 'Courier New', monospace" font-size="10" fill="#94A3B8">Distributed Caching &amp; Queues</text>
+  <text x="596" y="183" font-family="'Consolas', 'Courier New', monospace" font-size="10" fill="#94A3B8">.NET · Solidity Exploration</text>
+  <text x="596" y="198" font-family="'Consolas', 'Courier New', monospace" font-size="9" font-weight="700" fill="#A78BFA">TARGET: S-RANK ARCHITECTURES</text>
 
   <!-- Bottom Strip -->
-  <text x="26" y="229" font-family="'Consolas', 'Courier New', monospace" font-size="10" fill="#64748B">PROGRESSION RULE : EVERY SHIPPED PROJECT UPGRADES SKILL RANK &amp; UNLOCKS HIGHER-RANK DUNGEONS</text>
+  <text x="26" y="229" font-family="'Consolas', 'Courier New', monospace" font-size="10" fill="#64748B">PROGRESSION RULE : SKILLS LISTED REFLECT REAL CODEBASES, ACTIVE BUILDS &amp; TARGET EXPLORATION</text>
   <text x="834" y="229" text-anchor="end" font-family="'Consolas', 'Courier New', monospace" font-size="10" font-weight="700" fill="#38BDF8">LEVELING: CONTINUOUS</text>
 </svg>
-

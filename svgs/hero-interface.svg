@@ -63,15 +63,15 @@
   <text x="122" y="76" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="21" font-weight="800" fill="#FFFFFF" letter-spacing="1.5" filter="url(#softGlow)">SHADOW DEVELOPER</text>
 
   <text x="32" y="105" font-family="'Consolas', 'Courier New', monospace" font-size="11" fill="#94A3B8" letter-spacing="1.8">HUNTER</text>
-  <text x="122" y="105" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="14.5"><tspan font-weight="600" fill="#E2E8F0">Pankaj Rana</tspan><tspan font-family="'Consolas', 'Courier New', monospace" font-size="11.5" fill="#A78BFA">  •  Full-Stack &amp; Applied AI</tspan></text>
+  <text x="122" y="105" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="14"><tspan font-weight="600" fill="#E2E8F0">Pankaj Rana</tspan><tspan font-family="'Consolas', 'Courier New', monospace" font-size="10.5" fill="#A78BFA">  •  Computer Engineering Student</tspan></text>
 
   <text x="32" y="133" font-family="'Consolas', 'Courier New', monospace" font-size="11" fill="#94A3B8" letter-spacing="1.8">CLASS</text>
-  <text x="122" y="133" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#C4B5FD">Developer / Builder / Explorer</text>
+  <text x="122" y="133" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="13" font-weight="600" fill="#C4B5FD">Full-Stack Developer · Builder · Tech Explorer</text>
 
   <text x="32" y="161" font-family="'Consolas', 'Courier New', monospace" font-size="11" fill="#94A3B8" letter-spacing="1.8">RANK</text>
   <rect x="122" y="147" width="96" height="20" rx="4" fill="#7C3AED" fill-opacity="0.24" stroke="#A855F7" stroke-width="1"/>
   <text x="170" y="161" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="11" font-weight="700" fill="#E9D5FF" letter-spacing="1.2">DEVELOPER</text>
-  <text x="228" y="161" font-family="'Consolas', 'Courier New', monospace" font-size="11" fill="#38BDF8" letter-spacing="0.8">• Evolving daily</text>
+  <text x="228" y="161" font-family="'Consolas', 'Courier New', monospace" font-size="11" fill="#38BDF8" letter-spacing="0.8">• Aspiring Entrepreneur</text>
 
   <!-- Vertical Divider -->
   <line x1="482" y1="58" x2="482" y2="174" stroke="#7C3AED" stroke-width="1" stroke-dasharray="3 4" stroke-opacity="0.45"/>

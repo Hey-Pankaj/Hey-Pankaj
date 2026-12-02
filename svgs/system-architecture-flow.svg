@@ -34,52 +34,52 @@
 
   <rect x="24" y="70" width="174" height="58" rx="4" fill="#110d24" stroke="#7C3AED" stroke-width="1.1"/>
   <text x="36" y="92" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Client Interface</text>
-  <text x="36" y="112" font-family="'Consolas', 'Courier New', monospace" font-size="10.5" fill="#A78BFA">React / Next.js UI</text>
+  <text x="36" y="112" font-family="'Consolas', 'Courier New', monospace" font-size="10.5" fill="#A78BFA">React / Vite / TS UI</text>
 
   <line x1="198" y1="99" x2="225" y2="99" stroke="#A855F7" stroke-width="1.5" marker-end="url(#arrV)"/>
 
   <rect x="228" y="70" width="174" height="58" rx="4" fill="#110d24" stroke="#7C3AED" stroke-width="1.1"/>
   <text x="240" y="92" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">API &amp; Validation</text>
-  <text x="240" y="112" font-family="'Consolas', 'Courier New', monospace" font-size="10.5" fill="#A78BFA">Node.js REST Endpoints</text>
+  <text x="240" y="112" font-family="'Consolas', 'Courier New', monospace" font-size="10.5" fill="#A78BFA">Express / Flask REST</text>
 
   <line x1="402" y1="99" x2="429" y2="99" stroke="#A855F7" stroke-width="1.5" marker-end="url(#arrV)"/>
 
   <rect x="432" y="70" width="174" height="58" rx="4" fill="#110d24" stroke="#7C3AED" stroke-width="1.1"/>
   <text x="444" y="92" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Data Persistence</text>
-  <text x="444" y="112" font-family="'Consolas', 'Courier New', monospace" font-size="10.5" fill="#A78BFA">MongoDB / MySQL Schema</text>
+  <text x="444" y="112" font-family="'Consolas', 'Courier New', monospace" font-size="10.5" fill="#A78BFA">SQLite / MySQL ORM</text>
 
   <line x1="606" y1="99" x2="633" y2="99" stroke="#A855F7" stroke-width="1.5" marker-end="url(#arrV)"/>
 
   <rect x="636" y="70" width="200" height="58" rx="4" fill="#15102d" stroke="#A855F7" stroke-width="1.2"/>
   <text x="648" y="92" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">State Synchronization</text>
-  <text x="648" y="112" font-family="'Consolas', 'Courier New', monospace" font-size="10.5" fill="#E9D5FF">Habit Feed &amp; Slot Booking</text>
+  <text x="648" y="112" font-family="'Consolas', 'Courier New', monospace" font-size="10.5" fill="#E9D5FF">Learning Feed &amp; Parking</text>
 
   <!-- Subtle Horizontal Divider -->
   <line x1="24" y1="146" x2="836" y2="146" stroke="#1E293B" stroke-width="1" stroke-dasharray="4 4"/>
 
   <!-- TRACK B: COMPUTER VISION PIPELINE -->
-  <text x="24" y="166" font-family="'Consolas', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#7DD3FC" letter-spacing="1.2">TRACK B · COMPUTER VISION PIPELINE (SAMS &amp; PARKBAY VISION)</text>
+  <text x="24" y="166" font-family="'Consolas', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#7DD3FC" letter-spacing="1.2">TRACK B · COMPUTER VISION &amp; BIOMETRIC PIPELINE (SAMS / ATTEDDEL)</text>
 
   <rect x="24" y="176" width="174" height="58" rx="4" fill="#071324" stroke="#0284C7" stroke-width="1.1"/>
-  <text x="36" y="198" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Video Ingestion</text>
-  <text x="36" y="218" font-family="'Consolas', 'Courier New', monospace" font-size="10.5" fill="#7DD3FC">Webcam / Overhead Feed</text>
+  <text x="36" y="198" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Media Ingestion</text>
+  <text x="36" y="218" font-family="'Consolas', 'Courier New', monospace" font-size="10.5" fill="#7DD3FC">Camera / Photo Stream</text>
 
   <line x1="198" y1="205" x2="225" y2="205" stroke="#38BDF8" stroke-width="1.5" marker-end="url(#arrC)"/>
 
   <rect x="228" y="176" width="174" height="58" rx="4" fill="#071324" stroke="#0284C7" stroke-width="1.1"/>
-  <text x="240" y="198" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Frame Processing</text>
-  <text x="240" y="218" font-family="'Consolas', 'Courier New', monospace" font-size="10.5" fill="#7DD3FC">OpenCV Crop &amp; Normalize</text>
+  <text x="240" y="198" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">FastAPI &amp; Prep</text>
+  <text x="240" y="218" font-family="'Consolas', 'Courier New', monospace" font-size="10.5" fill="#7DD3FC">OpenCV &amp; Pose Checks</text>
 
   <line x1="402" y1="205" x2="429" y2="205" stroke="#38BDF8" stroke-width="1.5" marker-end="url(#arrC)"/>
 
   <rect x="432" y="176" width="174" height="58" rx="4" fill="#071324" stroke="#0284C7" stroke-width="1.1"/>
-  <text x="444" y="198" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Feature &amp; Match</text>
-  <text x="444" y="218" font-family="'Consolas', 'Courier New', monospace" font-size="10.5" fill="#7DD3FC">DeepFace / Bay Bounds</text>
+  <text x="444" y="198" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">ONNX Embeddings</text>
+  <text x="444" y="218" font-family="'Consolas', 'Courier New', monospace" font-size="10.5" fill="#7DD3FC">SCRFD + ArcFace (512d)</text>
 
   <line x1="606" y1="205" x2="633" y2="205" stroke="#38BDF8" stroke-width="1.5" marker-end="url(#arrC)"/>
 
   <rect x="636" y="176" width="200" height="58" rx="4" fill="#081a30" stroke="#38BDF8" stroke-width="1.2"/>
-  <text x="648" y="198" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Verified Output</text>
-  <text x="648" y="218" font-family="'Consolas', 'Courier New', monospace" font-size="10.5" fill="#BAE6FD">Attendance Log / Bay Matrix</text>
+  <text x="648" y="198" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Verified Audit DB</text>
+  <text x="648" y="218" font-family="'Consolas', 'Courier New', monospace" font-size="10.5" fill="#BAE6FD">SQLite / PostgreSQL Log</text>
 </svg>
 

@@ -49,37 +49,37 @@
   <text x="71" y="105" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#FFFFFF">A-RANK</text>
   <text x="106" y="105" font-family="'Consolas', 'Courier New', monospace" font-size="10" font-weight="700" fill="#DDD6FE">GATE-01 · PRODUCTION</text>
   <text x="402" y="105" text-anchor="end" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#38BDF8">[ ACTIVE RAID ]</text>
-  <text x="44" y="125" font-family="'Segoe UI', Arial, sans-serif" font-size="13"><tspan font-weight="700" fill="#FFFFFF">SANAIRO</tspan><tspan font-size="11.5" fill="#94A3B8">  &#8226;  Mindful Self-Growth Platform (sanairo.com)</tspan></text>
-  <text x="44" y="139" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" fill="#64748B">STACK: React &#8226; Next.js &#8226; Node.js &#8226; MongoDB</text>
+  <text x="44" y="125" font-family="'Segoe UI', Arial, sans-serif" font-size="13"><tspan font-weight="700" fill="#FFFFFF">SANAIRO</tspan><tspan font-size="11" fill="#94A3B8">  &#8226;  Productive Social Platform (sanairo.com)</tspan></text>
+  <text x="44" y="139" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" fill="#64748B">STACK: React &#8226; TypeScript &#8226; Vite &#8226; Express &#8226; SQLite</text>
 
-  <!-- Gate 02: SAMS (B-RANK Highlighted) -->
+  <!-- Gate 02: ParkBay (B-RANK Highlighted) -->
   <rect x="32" y="151" width="380" height="56" fill="#061224" stroke="#00B4FF" stroke-width="1"/>
   <rect x="32" y="151" width="4" height="56" fill="#00D4FF"/>
   <rect x="44" y="156" width="54" height="16" fill="#0284C7"/>
   <text x="71" y="168" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#FFFFFF">B-RANK</text>
-  <text x="106" y="168" font-family="'Consolas', 'Courier New', monospace" font-size="10" font-weight="700" fill="#BAE6FD">GATE-02 · VISION GATE</text>
+  <text x="106" y="168" font-family="'Consolas', 'Courier New', monospace" font-size="10" font-weight="700" fill="#BAE6FD">GATE-02 · BOOKING GATE</text>
   <text x="402" y="168" text-anchor="end" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#10B981">[ CLEARED ]</text>
-  <text x="44" y="188" font-family="'Segoe UI', Arial, sans-serif" font-size="13"><tspan font-weight="700" fill="#FFFFFF">SAMS</tspan><tspan font-size="11.5" fill="#94A3B8">  &#8226;  Face Recognition Attendance (sams-PL)</tspan></text>
-  <text x="44" y="202" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" fill="#64748B">STACK: Python &#8226; OpenCV &#8226; DeepFace &#8226; Streamlit</text>
+  <text x="44" y="188" font-family="'Segoe UI', Arial, sans-serif" font-size="13"><tspan font-weight="700" fill="#FFFFFF">ParkBay</tspan><tspan font-size="11" fill="#94A3B8">  &#8226;  Smart Parking Platform (Vercel Live)</tspan></text>
+  <text x="44" y="202" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" fill="#64748B">STACK: React &#8226; Vite &#8226; Flask &#8226; SQLAlchemy &#8226; MySQL</text>
 
-  <!-- Gate 03: ParkBay (B-RANK Highlighted) -->
+  <!-- Gate 03: SAMS (B-RANK Highlighted) -->
   <rect x="32" y="214" width="380" height="56" fill="#061224" stroke="#00B4FF" stroke-width="1"/>
   <rect x="32" y="214" width="4" height="56" fill="#00D4FF"/>
   <rect x="44" y="219" width="54" height="16" fill="#0284C7"/>
   <text x="71" y="231" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#FFFFFF">B-RANK</text>
-  <text x="106" y="231" font-family="'Consolas', 'Courier New', monospace" font-size="10" font-weight="700" fill="#BAE6FD">GATE-03 · IOT GATE</text>
+  <text x="106" y="231" font-family="'Consolas', 'Courier New', monospace" font-size="10" font-weight="700" fill="#BAE6FD">GATE-03 · VISION GATE</text>
   <text x="402" y="231" text-anchor="end" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#10B981">[ CLEARED ]</text>
-  <text x="44" y="251" font-family="'Segoe UI', Arial, sans-serif" font-size="13"><tspan font-weight="700" fill="#FFFFFF">ParkBay</tspan><tspan font-size="11.5" fill="#94A3B8">  &#8226;  Automated Parking &amp; Vision Matrix (parkbay)</tspan></text>
-  <text x="44" y="265" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" fill="#64748B">STACK: JavaScript &#8226; Node.js &#8226; Python &#8226; MySQL</text>
+  <text x="44" y="251" font-family="'Segoe UI', Arial, sans-serif" font-size="13"><tspan font-weight="700" fill="#FFFFFF">SAMS</tspan><tspan font-size="11" fill="#94A3B8">  &#8226;  AttedDEL Attendance System (sams-PL)</tspan></text>
+  <text x="44" y="265" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" fill="#64748B">STACK: React &#8226; FastAPI &#8226; InsightFace &#8226; PostgreSQL</text>
 
-  <!-- Gate 04: Code Vault (C-RANK Highlighted) -->
+  <!-- Gate 04: VajraSense & Code Vault (B/C-RANK Highlighted) -->
   <rect x="32" y="277" width="380" height="53" fill="#050e1c" stroke="#475569" stroke-width="0.9"/>
   <rect x="32" y="277" width="4" height="53" fill="#64748B"/>
   <rect x="44" y="282" width="54" height="16" fill="#334155"/>
-  <text x="71" y="294" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#F1F5F9">C-RANK</text>
-  <text x="106" y="294" font-family="'Consolas', 'Courier New', monospace" font-size="10" font-weight="700" fill="#CBD5E1">GATE-04 · CODE VAULT</text>
+  <text x="71" y="294" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#F1F5F9">B/C-RANK</text>
+  <text x="106" y="294" font-family="'Consolas', 'Courier New', monospace" font-size="10" font-weight="700" fill="#CBD5E1">GATE-04 · CAPSTONE &amp; LABS</text>
   <text x="402" y="294" text-anchor="end" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#10B981">[ CLEARED ]</text>
-  <text x="44" y="315" font-family="'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#E2E8F0">Dustbin Overflow IoT &#8226; DSA-CODES &#8226; Web Prototypes</text>
+  <text x="44" y="315" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#E2E8F0">VajraSense ML &#8226; SaleSahara &#8226; YOLOvx &#8226; DSA (C)</text>
 
   <!-- RIGHT PANEL: UPCOMING DUNGEON GATES -->
   <rect x="438" y="56" width="400" height="284" fill="#060816" stroke="#7C3AED" stroke-width="0.9" stroke-opacity="0.45"/>
@@ -93,7 +93,7 @@
   <text x="522" y="106" font-family="'Consolas', 'Courier New', monospace" font-size="10" font-weight="700" fill="#DDD6FE">GATE-05 · NEXT BUILD RAID</text>
   <text x="818" y="106" text-anchor="end" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#38BDF8">[ OPENING ]</text>
   <text x="460" y="125" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Production Booking Platform</text>
-  <text x="460" y="140" font-family="'Segoe UI', Arial, sans-serif" font-size="11" fill="#CBD5E1">Next.js, TypeScript, transactional locks &amp; admin console</text>
+  <text x="460" y="140" font-family="'Segoe UI', Arial, sans-serif" font-size="11" fill="#CBD5E1">React, TypeScript, Express REST APIs &amp; DB locks</text>
 
   <!-- Gate 06: Edge Vision (A-RANK Highlighted) -->
   <rect x="448" y="155" width="380" height="58" fill="#080d1e" stroke="#38BDF8" stroke-width="1" stroke-dasharray="5 3"/>

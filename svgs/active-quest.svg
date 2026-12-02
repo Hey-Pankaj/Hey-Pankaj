@@ -71,25 +71,25 @@
   <rect x="104" y="199" width="56" height="17" fill="#7C3AED"/>
   <text x="132" y="211" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="10" font-weight="700" fill="#FFFFFF">A-RANK</text>
   <text x="172" y="212" font-family="'Consolas', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#DDD6FE">MAIN RAID</text>
-  <text x="278" y="212" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#E2E8F0">Scale SANAIRO habit analytics &amp; production UX (sanairo.com)</text>
+  <text x="278" y="212" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#E2E8F0">Scale SANAIRO learning feeds &amp; product UX (sanairo.com)</text>
 
   <!-- Row 2: A-RANK -->
   <rect x="104" y="226" width="56" height="17" fill="#9333EA"/>
   <text x="132" y="238" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="10" font-weight="700" fill="#FFFFFF">A-RANK</text>
   <text x="172" y="239" font-family="'Consolas', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#DDD6FE">NEXT QUEST</text>
-  <text x="278" y="239" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#E2E8F0">Ship transactional Booking Platform (Next.js &amp; TypeScript)</text>
+  <text x="278" y="239" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#E2E8F0">Ship transactional Booking Platform (React, TS &amp; SQL)</text>
 
   <!-- Row 3: B-RANK -->
   <rect x="104" y="253" width="56" height="17" fill="#0284C7"/>
   <text x="132" y="265" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="10" font-weight="700" fill="#FFFFFF">B-RANK</text>
   <text x="172" y="266" font-family="'Consolas', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#7DD3FC">VISION LAB</text>
-  <text x="278" y="266" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#E2E8F0">Advance OpenCV &amp; DeepFace inference speed (sams-PL)</text>
+  <text x="278" y="266" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#E2E8F0">Optimize SAMS FastAPI + ONNX vision pipelines (sams-PL)</text>
 
   <!-- Row 4: C-RANK -->
   <rect x="104" y="280" width="56" height="17" fill="#0F766E"/>
   <text x="132" y="292" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="10" font-weight="700" fill="#FFFFFF">C-RANK</text>
   <text x="172" y="293" font-family="'Consolas', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#6EE7B7">DAILY GRIND</text>
-  <text x="278" y="293" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#CBD5E1">Solve DSA problems in Python &amp; JS (DSA-CODES)</text>
+  <text x="278" y="293" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#CBD5E1">Solve core DSA &amp; systems problems in C &amp; Python</text>
 
   <!-- BOTTOM ACCEPT BUTTON -->
   <rect x="355" y="324" width="150" height="36" rx="2" fill="#031226" fill-opacity="0.9" stroke="#00D4FF" stroke-width="1.4" filter="url(#neonCyan)"/>

@@ -1,16 +1,34 @@
 <!-- ========================================================================= -->
-<!-- SHADOW DEVELOPER • SOLO LEVELING HUNTER SYSTEM (PANKAJ RANA)              -->
+<!-- HEY-PANKAJ · SHADOW MONARCH GITHUB PROFILE (PANKAJ RANA)                 -->
 <!-- ========================================================================= -->
 
 <div align="center">
 
-<!-- HERO BANNER & SYSTEM INTERFACE -->
+<!-- SECTION 01: SHADOW MONARCH INTRODUCTION -->
 <p align="center">
-  <img src="assets/hero-shadow-developer.jpg" width="860" alt="Shadow Developer — Sung Jin-Woo (Pankaj Rana)"/>
+  <img src="assets/hero/hero-shadow-developer.jpg" width="860" alt="Shadow Monarch Developer — Pankaj Rana"/>
 </p>
 
 <p align="center">
-  <img src="svgs/hero-interface.svg" width="860" alt="System Interface — Shadow Developer"/>
+  <img src="svgs/hero-interface.svg" width="860" alt="System Interface — Shadow Developer (Pankaj Rana)"/>
+</p>
+
+<p align="center">
+  <b>Computer Engineering Student &nbsp;·&nbsp; Full-Stack Developer &nbsp;·&nbsp; Builder &nbsp;·&nbsp; Tech Explorer &nbsp;·&nbsp; Aspiring Entrepreneur</b>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Hey-Pankaj" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-Hey--Pankaj-7C3AED?style=for-the-badge&logo=github&logoColor=white&labelColor=080808" alt="GitHub — Hey-Pankaj"/>
+  </a>
+  &nbsp;
+  <a href="https://linkedin.com/in/pankajrana-heypankaj" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0284C7?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=080808" alt="LinkedIn — Pankaj Rana"/>
+  </a>
+  &nbsp;
+  <a href="https://sanairo.com" target="_blank">
+    <img src="https://img.shields.io/badge/Building-SANAIRO-A855F7?style=for-the-badge&logo=rocket&logoColor=white&labelColor=080808" alt="Live Build — SANAIRO"/>
+  </a>
 </p>
 
 </div>
@@ -19,14 +37,14 @@
   <img src="svgs/shadow-divider.svg" width="860" alt=""/>
 </p>
 
-<!-- SECTION 01: HUNTER STATUS HUD & RANK CLASSIFICATION -->
-<h2 align="center">[ 01 ] · HUNTER SYSTEM STATUS &amp; RANK PROTOCOL</h2>
+<!-- SECTION 02: HUNTER STATUS & RANK PROTOCOL -->
+<h2 align="center">[ 02 ] · HUNTER STATUS &amp; RANK PROTOCOL</h2>
 
-<!-- DEVELOPER ID (CLICK TO INITIALIZE ANIMATED SYSTEM STATUS) -->
+<!-- ENCRYPTED DEVELOPER ID (CLICK TO REVEAL ANIMATED SYSTEM STATUS) -->
 <div align="center">
 <details>
   <summary>
-    <img src="assets/developer-id-card.jpg" width="760" alt="Classified Shadow Developer ID — Click to Open System Status"/>
+    <img src="assets/hunter-system/developer-id-card.jpg" width="760" alt="Classified Shadow Developer ID — Click to Open System Status"/>
     <br/>
     <img src="svgs/shadow-id-trigger.svg" width="760" alt="Developer ID Encrypted — Click to Show Animated System Status"/>
   </summary>
@@ -49,8 +67,8 @@
   <img src="svgs/shadow-divider.svg" width="860" alt=""/>
 </p>
 
-<!-- SECTION 02: BEYOND THE CODE & ENGINEERING WORKFLOW -->
-<h2 align="center">[ 02 ] · BEYOND THE CODE — THE HUMAN BEHIND THE SYSTEM</h2>
+<!-- SECTION 03: ABOUT THE DEVELOPER & ENGINEERING WORKFLOW -->
+<h2 align="center">[ 03 ] · ABOUT THE DEVELOPER — THE HUMAN BEHIND THE SYSTEM</h2>
 
 <p align="center">
   <i>"Code is the tool; curiosity and first-principles thinking are the engine."</i>
@@ -61,17 +79,17 @@
 <td width="50%" valign="top">
 
 #### `01` · Engineering &amp; Product Building
-- **Computer Engineering Student**: Focused on computer science fundamentals, scalable web systems, and applied artificial intelligence.
-- **Builder of SANAIRO**: Architecting a mindful social platform designed to replace mindless scrolling with intentional daily habits, reflection, and peer accountability.
-- **Product &amp; Startup Minded**: Passionate about turning raw code into practical software people value daily.
+- **Computer Engineering Student**: Focused on software architecture, full-stack web applications, and applied machine learning.
+- **Builder of SANAIRO**: Developing a productive social learning platform designed to replace mindless doomscrolling with high-signal learning feeds and collaboration.
+- **Startup &amp; Systems Mindset**: Driven by shipping reliable software—from database schemas and REST APIs to clean user interfaces.
 
 </td>
 <td width="50%" valign="top">
 
-#### `02` · Physics Educator &amp; Community
-- **Physics Educator (Class 11 &amp; 12)**: Mentoring senior secondary students in physics—distilling mechanics, electromagnetism, and calculus into intuitive first-principles models.
-- **First-Principles Thinking**: Teaching physics sharpens engineering clarity; both require deconstructing complex problems into simple, verifiable laws.
-- **Tech Community**: Active participant in student developer circles, campus hackathons, and open-source builds.
+#### `02` · Physics Educator &amp; Exploration
+- **Physics Educator (Class 11 &amp; 12)**: Mentoring senior secondary students in mechanics, electromagnetism, and calculus through intuitive first-principles models.
+- **Cross-Domain Modeling**: Combining physics intuition with engineering—applied directly in atmospheric storm nowcasting (`VajraSense`).
+- **Continuous Leveling**: Exploring distributed systems, edge computer vision, and practical AI tooling.
 
 </td>
 </tr>
@@ -87,8 +105,8 @@
   <img src="svgs/shadow-divider.svg" width="860" alt=""/>
 </p>
 
-<!-- SECTION 03: DUNGEON GATE REGISTRY & CLEARED REALMS -->
-<h2 align="center">[ 03 ] · DUNGEON GATE REGISTRY &amp; CLEARED REALMS</h2>
+<!-- SECTION 04: CLEARED DUNGEONS & GATE REGISTRY -->
+<h2 align="center">[ 04 ] · CLEARED DUNGEONS &amp; GATE REGISTRY</h2>
 
 <p align="center">
   <img src="svgs/dungeon-gate-registry.svg" width="860" alt="Dungeon Gate Registry — Cleared &amp; Upcoming Gates"/>
@@ -101,7 +119,7 @@
 <tr>
 <td width="52%" align="center" valign="middle">
   <a href="https://sanairo.com" target="_blank">
-    <img src="assets/quest-sanairo.png" width="100%" alt="SANAIRO Self-Growth Social Platform Screenshot"/>
+    <img src="assets/projects/quest-sanairo.png" width="100%" alt="SANAIRO Productive Social Platform"/>
   </a>
 </td>
 <td width="48%" valign="top">
@@ -109,17 +127,16 @@
 ### `GATE-01` • SANAIRO
 <img src="svgs/rank-badge-a-active.svg" width="286" alt="A-RANK Active Production Raid"/>
 
-A mindful social ecosystem built to combat doom-scrolling. Gives users an intentional space to track habits, log personal reflections, and share milestones with accountable peers.
+**Social Media Where People Learn** — a productive social ecosystem built to replace mindless doomscrolling with high-signal learning feeds, bite-sized conceptual breakdowns, and peer collaboration.
 
-- **Scope**: Authentication, habit streaks, reflective journal feeds, and community circles.
-- **Stack**: `React` • `Next.js` • `Node.js` • `MongoDB`
+- **Stack**: `React` • `TypeScript` • `Vite` • `Express / Node.js` • `SQLite`
 
 <p align="left">
   <a href="https://sanairo.com" target="_blank">
     <img src="svgs/btn-gate-sanairo.svg" width="240" alt="Live Gate — sanairo.com"/>
   </a>
 </p>
-<sub>Production deployment (private repository).</sub>
+<sub>Live production platform (source repository is private).</sub>
 
 </td>
 </tr>
@@ -127,29 +144,49 @@ A mindful social ecosystem built to combat doom-scrolling. Gives users an intent
 
 <br/>
 
-<!-- GATE-02 & GATE-03 GALLERY: SAMS & PARKBAY -->
+<!-- GATE-02 & GATE-03: PARKBAY & SAMS -->
 <table align="center" width="100%">
 <tr>
 <td width="50%" align="center" valign="middle">
-  <a href="https://github.com/Hey-Pankaj/sams-PL" target="_blank">
-    <img src="assets/quest-sams.jpg" width="100%" alt="SAMS Attendance System Showcase"/>
+  <a href="https://github.com/Hey-Pankaj/parkbay" target="_blank">
+    <img src="assets/projects/quest-parkbay.jpg" width="100%" alt="ParkBay Smart Parking Management System"/>
   </a>
 </td>
 <td width="50%" align="center" valign="middle">
-  <a href="https://github.com/Hey-Pankaj/parkbay" target="_blank">
-    <img src="assets/quest-parkbay.jpg" width="100%" alt="ParkBay Automated Parking &amp; Vision IoT Screenshot"/>
+  <a href="https://github.com/Hey-Pankaj/sams-PL" target="_blank">
+    <img src="assets/projects/quest-sams.jpg" width="100%" alt="SAMS Computer Vision Attendance Workspace"/>
   </a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-#### `GATE-02` • SAMS
+#### `GATE-02` • ParkBay
 <img src="svgs/rank-badge-b-cleared.svg" width="220" alt="B-RANK Gate Cleared"/>
 
-Real-time computer vision attendance system using live webcam streams and deep facial embeddings to automate attendance logging and prevent proxy check-ins.
+Smart urban parking &amp; reservation platform featuring block-level bay availability maps, timed bookings, automated billing, ANPR barrier workflows, and driver/admin panels.
 
-- **Stack**: `Python` • `OpenCV` • `DeepFace` • `Streamlit`
+- **Stack**: `React 18` • `Vite` • `Tailwind CSS` • `Python` • `Flask` • `SQLAlchemy` • `MySQL / SQLite` • `Docker`
+
+<p align="left">
+  <a href="https://github.com/Hey-Pankaj/parkbay" target="_blank">
+    <img src="svgs/btn-gate-parkbay.svg" width="196" alt="Inspect Repo — parkbay"/>
+  </a>
+  &nbsp;
+  <a href="https://parkbay-brown.vercel.app" target="_blank">
+    <img src="svgs/btn-gate-parkbay-live.svg" width="196" alt="Live Demo — ParkBay"/>
+  </a>
+</p>
+
+</td>
+<td width="50%" valign="top">
+
+#### `GATE-03` • SAMS (`AttedDEL`)
+<img src="svgs/rank-badge-b-cleared.svg" width="220" alt="B-RANK Gate Cleared"/>
+
+Attendance workspace for faculty &amp; admins integrating class schedules, roster management, anonymized face detection, and live camera/photo recognition (`joyson` branch, co-built with `Joyson01`).
+
+- **Stack**: `React 18` • `TypeScript` • `Vite` • `Tailwind CSS` • `FastAPI` • `SQLAlchemy` • `SQLite / PostgreSQL` • `InsightFace (SCRFD + ArcFace)` • `ONNX Runtime` • `OpenCV`
 
 <p align="left">
   <a href="https://github.com/Hey-Pankaj/sams-PL" target="_blank">
@@ -158,18 +195,35 @@ Real-time computer vision attendance system using live webcam streams and deep f
 </p>
 
 </td>
-<td width="50%" valign="top">
+</tr>
+</table>
 
-#### `GATE-03` • ParkBay
+<br/>
+
+<!-- GATE-04 FEATURED CAPSTONE: VAJRASENSE -->
+<table align="center" width="100%">
+<tr>
+<td width="52%" align="center" valign="middle">
+  <a href="https://vajrasense-five.vercel.app/" target="_blank">
+    <img src="assets/projects/quest-vajrasense.jpg" width="100%" alt="VajraSense Thunderstorm &amp; Lightning Nowcasting Pipeline"/>
+  </a>
+</td>
+<td width="48%" valign="top">
+
+### `GATE-04` • वज्रSense (`VajraSense`)
 <img src="svgs/rank-badge-b-cleared.svg" width="220" alt="B-RANK Gate Cleared"/>
 
-Automated urban parking &amp; vision IoT platform pairing overhead bay-detection surveillance telemetry with real-time slot booking and analytics.
+Domain-specific meteorological nowcasting and atmospheric diagnostic pipeline predicting thunderstorm &amp; lightning risk for Mumbai using ERA5 + GFS atmospheric feeds (`SEMV-Capstone`).
 
-- **Stack**: `JavaScript` • `Node.js` • `Python` • `MySQL` • `HTML/CSS`
+- **Stack**: `Python` • `Random Forest` • `HistGradientBoosting` • `Fuzzy Logic` • `Open-Meteo` • `Docker` • `Vercel`
 
 <p align="left">
-  <a href="https://github.com/Hey-Pankaj/parkbay" target="_blank">
-    <img src="svgs/btn-gate-parkbay.svg" width="220" alt="Inspect Repo — parkbay"/>
+  <a href="https://github.com/Hey-Pankaj/SEMV-Capstone" target="_blank">
+    <img src="svgs/btn-gate-vajrasense.svg" width="196" alt="Inspect Repo — SEMV-Capstone"/>
+  </a>
+  &nbsp;
+  <a href="https://vajrasense-five.vercel.app/" target="_blank">
+    <img src="svgs/btn-gate-vajrasense-live.svg" width="196" alt="Live Demo — VajraSense"/>
   </a>
 </p>
 
@@ -180,33 +234,39 @@ Automated urban parking &amp; vision IoT platform pairing overhead bay-detection
 <h3 align="center">AS-BUILT SYSTEM PIPELINES — ARCHITECTURE FLOW</h3>
 
 <p align="center">
-  <img src="svgs/system-architecture-flow.svg" width="860" alt="Full-Stack and Computer Vision System Architecture Flows"/>
+  <img src="svgs/system-architecture-flow.svg" width="860" alt="Verified Full-Stack and Computer Vision System Architecture Flows"/>
 </p>
 
 <p align="center">
   <img src="svgs/rank-badge-c-cleared.svg" width="242" alt="C-RANK Archive Cleared"/>
 </p>
 
-<!-- GATE-04 ARCHIVE REPOSITORIES -->
+<!-- ARCHIVE & COLLABORATIVE BUILDS -->
 <table align="center" width="100%">
 <tr>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
+  <b><a href="https://github.com/Hey-Pankaj/SaleSahara" target="_blank">▸ SaleSahara (Team Capstone)</a></b><br/>
+  <sub>AI sales &amp; lead conversion CRM platform co-built with contributors using <code>React 19</code>, <code>TypeScript</code>, <code>Express</code>, <code>MongoDB</code>, <code>FastAPI</code>, and <code>CatBoost</code>.</sub>
+</td>
+<td width="50%" valign="top">
   <b><a href="https://github.com/Hey-Pankaj/DUSTBIN-OVERFLOW-DETECTOR-" target="_blank">▸ Dustbin Overflow Detector</a></b><br/>
-  <sub>Hardware &amp; IoT waste-level monitoring system with automated overflow alerts.</sub>
-</td>
-<td width="33%" valign="top">
-  <b><a href="https://github.com/Hey-Pankaj/DSA-CODES" target="_blank">▸ DSA-CODES</a></b><br/>
-  <sub>Curated algorithms &amp; data structures implementations in Python &amp; JavaScript.</sub>
-</td>
-<td width="33%" valign="top">
-  <b><a href="https://github.com/Hey-Pankaj/WEB-DEVELOPMENT-CODES" target="_blank">▸ WEB-DEVELOPMENT-CODES</a></b><br/>
-  <sub>Full-stack prototypes, UI experiments, and backend API scripts.</sub>
+  <sub>Computer vision overflow detection training notebook (<code>ModelTraining.ipynb</code>) built with a <code>YOLOvx</code> model.</sub>
 </td>
 </tr>
 <tr>
-<td colspan="3" align="center">
+<td width="50%" valign="top">
+  <b><a href="https://github.com/Hey-Pankaj/DSA-CODES" target="_blank">▸ DSA-CODES</a></b><br/>
+  <sub>Foundational data structures &amp; sorting algorithm implementations written in <code>C</code> (ADTs, Insertion, Selection, Quick Sort).</sub>
+</td>
+<td width="50%" valign="top">
+  <b><a href="https://github.com/Hey-Pankaj/message-board" target="_blank">▸ Message Board &amp; Lab Vault</a></b><br/>
+  <sub>Exploration builds including <code>Solidity</code> smart contracts (<code>message-board</code>), <code>Docker-</code> containers, and foundational <code>HTML</code> labs (<code>WEB-DEVELOPMENT-CODES</code>).</sub>
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center">
   <a href="https://github.com/Hey-Pankaj?tab=repositories" target="_blank">
-    <b>[ EXPLORE ALL REGISTERED REPOSITORIES ON GITHUB &rarr; ]</b>
+    <b>[ EXPLORE ALL 26 REPOSITORIES ON GITHUB &rarr; ]</b>
   </a>
 </td>
 </tr>
@@ -216,11 +276,220 @@ Automated urban parking &amp; vision IoT platform pairing overhead bay-detection
   <img src="svgs/shadow-divider.svg" width="860" alt=""/>
 </p>
 
-<!-- SECTION 04: NEXT QUESTS & UPCOMING DUNGEON GATES -->
-<h2 align="center">[ 04 ] · NEXT QUESTS — UPCOMING DUNGEON GATES</h2>
+<!-- SECTION 05: TECHNICAL ARSENAL -->
+<h2 align="center">[ 05 ] · TECHNICAL ARSENAL &amp; SKILL PROGRESSION</h2>
 
 <p align="center">
-  <i>Active quest directives and upcoming dimensional dungeon gates queued on the build roadmap.</i>
+  <i>Technologies grouped strictly by verified project implementations and active exploration.</i>
+</p>
+
+<p align="center">
+  <img src="svgs/technical-arsenal.svg" width="860" alt="System Interface — Technical Arsenal &amp; Skill Inventory"/>
+</p>
+
+<table align="center" width="100%">
+<tr>
+<td width="33%" align="center" valign="middle">
+  <img src="assets/arsenal/arsenal-fullstack.jpg" width="100%" alt="Full-Stack Runestones"/>
+</td>
+<td width="33%" align="center" valign="middle">
+  <img src="assets/arsenal/arsenal-vision-ai.jpg" width="100%" alt="Applied AI &amp; Vision Matrix"/>
+</td>
+<td width="33%" align="center" valign="middle">
+  <img src="assets/arsenal/arsenal-cloud-iot.jpg" width="100%" alt="Cloud, DevOps &amp; Tooling Forge"/>
+</td>
+</tr>
+</table>
+
+<table align="center" width="100%">
+<tr>
+<td width="50%" valign="top">
+  <div align="center">
+    <h4>◈ LANGUAGES, FRONTEND &amp; BACKEND</h4>
+    <sub><b>Application Stack</b></sub>
+  </div>
+  <hr/>
+  <p><b>Programming Languages:</b> <code>Python</code> <code>TypeScript</code> <code>JavaScript</code> <code>C</code> <code>C++</code> <code>SQL</code></p>
+  <p><b>Frontend:</b> <code>React</code> <code>Vite</code> <code>Tailwind CSS</code> <code>HTML5</code> <code>CSS3</code></p>
+  <p><b>Backend:</b> <code>Node.js</code> <code>Express.js</code> <code>FastAPI</code> <code>Flask</code> <code>REST APIs</code></p>
+</td>
+<td width="50%" valign="top">
+  <div align="center">
+    <h4>◈ DATABASES, TOOLS &amp; EXPLORING</h4>
+    <sub><b>Data, Vision, Platforms &amp; Growth</b></sub>
+  </div>
+  <hr/>
+  <p><b>Databases:</b> <code>SQLite</code> <code>MySQL</code> <code>PostgreSQL</code> <code>MongoDB</code> <code>SQLAlchemy</code></p>
+  <p><b>AI, Vision &amp; Tools:</b> <code>OpenCV</code> <code>InsightFace</code> <code>ONNX Runtime</code> <code>YOLOvx</code> <code>Docker</code> <code>Git</code> <code>GitHub Actions</code> <code>Postman</code> <code>Figma</code> <code>Vercel</code></p>
+  <p><b>Currently Exploring:</b> <code>Next.js</code> <code>YOLOv11</code> <code>Distributed Systems</code> <code>.NET</code> <code>Solidity</code></p>
+</td>
+</tr>
+</table>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,js,ts,html,css,react,vite,nextjs,tailwind&theme=dark" alt="Languages &amp; Frontend Icons"/>
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,flask,sqlite,mysql,postgres,mongodb,opencv,docker,git&theme=dark" alt="Backend, Databases, OpenCV, Docker &amp; Git Icons"/>
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=github,githubactions,vscode,postman,figma,vercel,netlify,dotnet,solidity&theme=dark" alt="Platforms, Design &amp; Exploring Icons"/>
+</p>
+
+<h3 align="center">SKILL PROGRESSION — TIER EVOLUTION MATRIX</h3>
+
+<p align="center">
+  <img src="svgs/skill-progression.svg" width="860" alt="System Interface — Skill Progression &amp; Mastery Tiers"/>
+</p>
+
+<p align="center">
+  <img src="svgs/shadow-divider.svg" width="860" alt=""/>
+</p>
+
+<!-- SECTION 06: THE SHADOW ARMY (DEVELOPER ECOSYSTEM) -->
+<h2 align="center">[ 06 ] · THE SHADOW ARMY — DEVELOPER ECOSYSTEM</h2>
+
+<p align="center">
+  <i>Six summoned Shadow Commanders symbolizing specialized engineering roles across shipped systems.</i>
+</p>
+
+<table align="center" width="100%">
+<tr>
+<td width="33%" align="center" valign="middle">
+  <img src="assets/shadow-army/igris-backend.jpg" width="100%" alt="Igris — Backend Engineering"/>
+</td>
+<td width="33%" align="center" valign="middle">
+  <img src="assets/shadow-army/iron-infra.jpg" width="100%" alt="Iron — Infrastructure &amp; DevOps"/>
+</td>
+<td width="33%" align="center" valign="middle">
+  <img src="assets/shadow-army/beru-glow.jpg" width="100%" alt="Beru — AI &amp; Computer Vision"/>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+  <div align="center">
+    <h4>IGRIS • Backend Commander</h4>
+  </div>
+  <p>
+    Disciplined and precise. Executes REST APIs, auth flows, and service logic across <b>Express.js</b>, <b>FastAPI</b>, and <b>Flask</b>.
+  </p>
+</td>
+<td width="33%" valign="top">
+  <div align="center">
+    <h4>IRON • Infrastructure Vanguard</h4>
+  </div>
+  <p>
+    Indestructible shield. Guards <b>Git &amp; GitHub Actions</b> pipelines, <b>Docker</b> builds, dependency hygiene, and <b>Postman</b> API checks.
+  </p>
+</td>
+<td width="33%" valign="top">
+  <div align="center">
+    <h4>BERU • AI &amp; Vision Marshal</h4>
+  </div>
+  <p>
+    Unrivaled speed and perception. Powers <b>OpenCV</b>, <b>InsightFace</b>, <b>ONNX Runtime</b>, and <b>VajraSense</b> ML pipelines—and hunts every bug.
+  </p>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="middle">
+  <img src="assets/shadow-army/tusk-frontend.jpg" width="100%" alt="Tusk — Frontend &amp; Arcane UI"/>
+</td>
+<td width="33%" align="center" valign="middle">
+  <img src="assets/shadow-army/tank-database.jpg" width="100%" alt="Tank — Databases &amp; Data Integrity"/>
+</td>
+<td width="33%" align="center" valign="middle">
+  <img src="assets/shadow-army/kaisel-cloud.jpg" width="100%" alt="Kaisel — Cloud Delivery &amp; Edge Scale"/>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+  <div align="center">
+    <h4>TUSK • Frontend Archmage</h4>
+  </div>
+  <p>
+    Channels the Orb of Avarice to craft responsive interfaces with <b>React</b>, <b>TypeScript</b>, <b>Vite</b>, and <b>Tailwind CSS</b>.
+  </p>
+</td>
+<td width="33%" valign="top">
+  <div align="center">
+    <h4>TANK • Persistence Guardian</h4>
+  </div>
+  <p>
+    Immovable shadow beast securing schemas and state integrity across <b>SQLite</b>, <b>MySQL</b>, <b>PostgreSQL</b>, <b>MongoDB</b>, and <b>SQLAlchemy</b>.
+  </p>
+</td>
+<td width="33%" valign="top">
+  <div align="center">
+    <h4>KAISEL • Cloud &amp; Sky Delivery</h4>
+  </div>
+  <p>
+    Supersonic shadow wyvern launching cleared builds onto <b>Vercel</b> and live production gateways (<b>sanairo.com</b>, <b>ParkBay</b>, <b>VajraSense</b>).
+  </p>
+</td>
+</tr>
+</table>
+
+<!-- DIALOGUE -->
+<table align="center" width="100%">
+<tr>
+<td>
+
+> **Beru:** *"MY LIEGE! Another bug has appeared! Shall I eliminate it?"*  
+> **Tusk:** *"Orb of Avarice aligned — Vite bundles and TypeScript builds are clean."*  
+> **Shadow Developer:** *"ARISE. Ship the build."*  
+
+</td>
+</tr>
+</table>
+
+<p align="center">
+  <img src="svgs/shadow-divider.svg" width="860" alt=""/>
+</p>
+
+<!-- SECTION 07: GITHUB PROGRESSION & TELEMETRY -->
+<h2 align="center">[ 07 ] · GITHUB PROGRESSION &amp; ACTIVITY TELEMETRY</h2>
+
+<p align="center">
+  <a href="https://github.com/Hey-Pankaj" target="_blank">
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=Hey-Pankaj&theme=tokyonight&hide_border=true&background=080808&ring=A855F7&fire=3B82F6&currStreakLabel=A855F7" alt="Hey-Pankaj GitHub Streak Stats"/>
+  </a>
+</p>
+
+<table align="center" width="100%">
+<tr>
+<td width="54%" align="center" valign="middle">
+  <a href="https://github.com/Hey-Pankaj" target="_blank">
+    <img src="https://github-stats-extended.vercel.app/api?username=Hey-Pankaj&show_icons=true&theme=tokyonight&hide_border=true&bg_color=080808&title_color=A855F7&icon_color=38BDF8&text_color=E2E8F0" width="100%" alt="Hey-Pankaj GitHub Statistics"/>
+  </a>
+</td>
+<td width="46%" align="center" valign="middle">
+  <a href="https://github.com/Hey-Pankaj?tab=repositories" target="_blank">
+    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Hey-Pankaj&layout=compact&theme=tokyonight&hide_border=true&bg_color=080808&title_color=A855F7&text_color=E2E8F0" width="100%" alt="Hey-Pankaj Top Languages"/>
+  </a>
+</td>
+</tr>
+</table>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Hey-Pankaj/Hey-Pankaj/output/github-snake-solo.svg" width="860" alt="Solo Leveling Shadow Snake Contribution Graph"/>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Hey-Pankaj/Hey-Pankaj/output/pacman-solo.svg" width="860" alt="Solo Leveling Shadow Pacman Contribution Graph"/>
+</p>
+
+<p align="center">
+  <img src="svgs/shadow-divider.svg" width="860" alt=""/>
+</p>
+
+<!-- SECTION 08: CURRENT & UPCOMING QUESTS -->
+<h2 align="center">[ 08 ] · CURRENT &amp; UPCOMING QUESTS</h2>
+
+<p align="center">
+  <i>Active quest directives and upcoming dungeon gates queued next on the build roadmap.</i>
 </p>
 
 <p align="center">
@@ -229,7 +498,6 @@ Automated urban parking &amp; vision IoT platform pairing overhead bay-detection
 
 <br/>
 
-<!-- UPCOMING DUNGEONS PORTAL GALLERY: GATE-05, GATE-06, GATE-07 -->
 <table align="center" width="100%">
 <tr>
 <td width="33%" align="center" valign="middle">
@@ -248,9 +516,9 @@ Automated urban parking &amp; vision IoT platform pairing overhead bay-detection
 #### `GATE-05` • Booking Platform
 <img src="svgs/rank-badge-a-opening.svg" width="220" alt="A-RANK Gate Opening"/>
 
-Production booking system preventing double bookings with server-side validation, role-based admin controls, and transactional state locks.
+Transactional booking platform preventing double bookings via server-side validation, role-based access, and database locks.
 
-- **Stack**: `Next.js` • `TypeScript` • `Node.js` • `Express.js` • `SQL`
+- **Target Stack**: `React` • `TypeScript` • `Express` • `SQL`
 
 </td>
 <td width="33%" valign="top">
@@ -258,9 +526,9 @@ Production booking system preventing double bookings with server-side validation
 #### `GATE-06` • Edge Vision Lab
 <img src="svgs/rank-badge-a-preparing.svg" width="220" alt="A-RANK Preparing Gate"/>
 
-Multi-stream computer vision tracking and lightweight edge inference architecture evolving directly from `SAMS` &amp; `ParkBay`.
+Advancing real-time multi-stream detection &amp; lightweight inference pipelines building on `SAMS` &amp; `YOLOvx` experience.
 
-- **Stack**: `Python` • `OpenCV` • `DeepFace` • `Streamlit`
+- **Target Stack**: `Python` • `FastAPI` • `YOLOv11` • `ONNX`
 
 </td>
 <td width="33%" valign="top">
@@ -268,9 +536,9 @@ Multi-stream computer vision tracking and lightweight edge inference architectur
 #### `GATE-07` • Distributed Systems
 <img src="svgs/rank-badge-s-sealed.svg" width="220" alt="S-RANK Sealed Target Realm"/>
 
-Target S-Rank architecture dungeon focused on high-concurrency REST APIs, distributed caching, fault-tolerant queues, and scalability.
+Long-term architecture quest: high-concurrency APIs, caching strategies, background queues, and fault-tolerant design.
 
-- **Target**: `Microservices` • `Caching` • `Message Queues`
+- **Focus**: `Concurrency` • `Caching` • `Message Queues`
 
 </td>
 </tr>
@@ -279,7 +547,7 @@ Target S-Rank architecture dungeon focused on high-concurrency REST APIs, distri
 <br/>
 
 <div align="center">
-  <h3>PRIMARY NEXT DUNGEON — GATE-05 CHECKLIST (BOOKING PLATFORM)</h3>
+  <h3>PRIMARY NEXT QUEST — GATE-05 CHECKLIST (BOOKING PLATFORM)</h3>
   <p>
     <img src="svgs/rank-badge-a-quest.svg" width="286" alt="A-RANK Upcoming Mission Raid"/>
   </p>
@@ -289,11 +557,11 @@ Target S-Rank architecture dungeon focused on high-concurrency REST APIs, distri
 <tr>
 <td valign="top">
 
-- [ ] **Frontend &amp; Auth**: Responsive booking interface in `Next.js` + `TypeScript` with role-based admin access
+- [ ] **Frontend &amp; Auth**: Responsive booking interface in `React` + `TypeScript` with role-based admin access
 - [ ] **Backend &amp; Data**: `Node.js` + `Express.js` REST API backed by transactional persistence for users, slots, and bookings
 - [ ] **Concurrency Safety**: Prevent double bookings via server-side validation and database transactions
-- [ ] **Reliability &amp; Alerts**: Booking notifications with failure handling, schema validation, and automated tests
-- [ ] **Clear Condition**: Live production deployment, documented API endpoints, and end-to-end verification
+- [ ] **Reliability &amp; Alerts**: Automated tests, schema validation, and failure-tolerant booking notifications
+- [ ] **Clear Condition**: Live production deployment with documented API endpoints and end-to-end verification
 
 </td>
 </tr>
@@ -303,249 +571,37 @@ Target S-Rank architecture dungeon focused on high-concurrency REST APIs, distri
   <img src="svgs/shadow-divider.svg" width="860" alt=""/>
 </p>
 
-<!-- SECTION 05: TECHNICAL ARSENAL & SKILL PROGRESSION -->
-<h2 align="center">[ 05 ] · TECHNICAL ARSENAL &amp; SKILL PROGRESSION</h2>
-
-<p align="center">
-  <i>Full-stack web, database, API, cloud, and applied computer vision stack — mapped directly from shipped Dungeon Gates and active build progression.</i>
-</p>
-
-<p align="center">
-  <img src="svgs/technical-arsenal.svg" width="860" alt="System Interface — Technical Arsenal &amp; Skill Inventory"/>
-</p>
-
-<table align="center" width="100%">
-<tr>
-<td width="33%" align="center" valign="middle">
-  <img src="assets/arsenal-fullstack.jpg" width="100%" alt="Full-Stack Core — Languages, Web &amp; Databases"/>
-</td>
-<td width="33%" align="center" valign="middle">
-  <img src="assets/arsenal-vision-ai.jpg" width="100%" alt="Applied AI &amp; Computer Vision — OpenCV &amp; DeepFace"/>
-</td>
-<td width="33%" align="center" valign="middle">
-  <img src="assets/arsenal-cloud-iot.jpg" width="100%" alt="Platform, Cloud &amp; IoT — DevOps &amp; Deployments"/>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-  <div align="center">
-    <h4>◈ FULL-STACK CORE</h4>
-    <sub><b>Languages, Web &amp; Databases</b></sub>
-  </div>
-  <hr/>
-  <p><b>Languages:</b> <code>Python</code> <code>JavaScript</code> <code>TypeScript</code> <code>SQL</code></p>
-  <p><b>Frontend:</b> <code>React</code> <code>Next.js</code> <code>HTML5</code> <code>CSS3</code></p>
-  <p><b>Backend:</b> <code>Node.js</code> <code>Express.js</code> <code>REST APIs</code></p>
-  <p><b>Databases:</b> <code>MongoDB</code> <code>MySQL</code> <code>SQLite</code></p>
-</td>
-<td width="33%" valign="top">
-  <div align="center">
-    <h4>◈ APPLIED AI &amp; VISION</h4>
-    <sub><b>Computer Vision &amp; ML Apps</b></sub>
-  </div>
-  <hr/>
-  <p><b>Vision:</b> <code>OpenCV</code></p>
-  <p><b>Biometrics:</b> <code>DeepFace</code></p>
-  <p><b>AI Apps:</b> <code>Streamlit</code></p>
-  <p><b>Research:</b> <code>Applied AI / ML</code></p>
-</td>
-<td width="33%" valign="top">
-  <div align="center">
-    <h4>◈ PLATFORM, CLOUD &amp; IOT</h4>
-    <sub><b>DevOps, Tooling &amp; Edge</b></sub>
-  </div>
-  <hr/>
-  <p><b>Platform:</b> <code>.NET</code> <code>VS Code</code> <code>Postman</code></p>
-  <p><b>CI / Git:</b> <code>Git</code> <code>GitHub</code> <code>GitHub Actions</code></p>
-  <p><b>Hosting:</b> <code>Vercel</code> <code>Netlify</code></p>
-  <p><b>Hardware:</b> <code>Arduino IDE</code></p>
-</td>
-</tr>
-</table>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,nextjs,nodejs,express,mongodb,mysql&theme=dark" alt="Languages, Frontend, Backend &amp; SQL Databases"/>
-</p>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=sqlite,dotnet,opencv,git,github,githubactions,vscode,postman,vercel,netlify,arduino&theme=dark" alt="SQLite, .NET, OpenCV, DevOps, Cloud &amp; Hardware Stack"/>
-</p>
-
-<h3 align="center">SKILL PROGRESSION — TIER EVOLUTION MATRIX</h3>
-
-<p align="center">
-  <img src="svgs/skill-progression.svg" width="860" alt="System Interface — Skill Progression &amp; Mastery Tiers"/>
-</p>
-
-<p align="center">
-  <img src="svgs/shadow-divider.svg" width="860" alt=""/>
-</p>
-
-<!-- SECTION 06: THE SHADOW ARMY (COMPANION ECOSYSTEM) -->
-<h2 align="center">[ 06 ] · THE SHADOW ARMY — DEVELOPER ECOSYSTEM</h2>
-
-<p align="center">
-  <i>Six summoned Shadow Commanders orchestrating backend services, arcane frontend UI, database persistence, DevOps, AI vision, and cloud delivery.</i>
-</p>
-
-<table align="center" width="100%">
-<tr>
-<td width="33%" align="center" valign="middle">
-  <img src="assets/igris-backend.jpg" width="100%" alt="Igris — Backend Engineering"/>
-</td>
-<td width="33%" align="center" valign="middle">
-  <img src="assets/iron-infra.jpg" width="100%" alt="Iron — Infrastructure &amp; DevOps"/>
-</td>
-<td width="33%" align="center" valign="middle">
-  <img src="assets/beru-glow.jpg" width="100%" alt="Beru — AI &amp; Computer Vision"/>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-  <div align="center">
-    <h4>IGRIS • Backend Commander</h4>
-  </div>
-  <p>
-    Disciplined and precise. Executes resilient server logic, <b>Node.js / Express</b> REST APIs, <b>.NET</b> services, and core backend architecture.
-  </p>
-</td>
-<td width="33%" valign="top">
-  <div align="center">
-    <h4>IRON • Infrastructure Vanguard</h4>
-  </div>
-  <p>
-    Indestructible shield. Guards <b>Git &amp; GitHub Actions</b> workflows, <b>Postman</b> API checks, dependency hygiene, and <b>Arduino IoT</b> setups.
-  </p>
-</td>
-<td width="33%" valign="top">
-  <div align="center">
-    <h4>BERU • AI &amp; Vision Marshal</h4>
-  </div>
-  <p>
-    Unrivaled speed and razor-sharp vision. Drives <b>Python</b>, <b>OpenCV</b>, <b>DeepFace</b>, and <b>Streamlit</b> inference pipelines—and eliminates bugs.
-  </p>
-</td>
-</tr>
-<tr>
-<td width="33%" align="center" valign="middle">
-  <img src="assets/tusk-frontend.jpg" width="100%" alt="Tusk — Frontend &amp; Arcane UI"/>
-</td>
-<td width="33%" align="center" valign="middle">
-  <img src="assets/tank-database.jpg" width="100%" alt="Tank — Databases &amp; Data Integrity"/>
-</td>
-<td width="33%" align="center" valign="middle">
-  <img src="assets/kaisel-cloud.jpg" width="100%" alt="Kaisel — Cloud Delivery &amp; Edge Scale"/>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-  <div align="center">
-    <h4>TUSK • Frontend Archmage</h4>
-  </div>
-  <p>
-    Channels the Orb of Avarice to weave <b>React</b>, <b>Next.js</b>, <b>TypeScript</b>, and <b>HTML5/CSS3</b> runes into fluid, responsive interfaces.
-  </p>
-</td>
-<td width="33%" valign="top">
-  <div align="center">
-    <h4>TANK • Persistence Guardian</h4>
-  </div>
-  <p>
-    Immovable shadow beast anchoring state across <b>MongoDB</b>, <b>MySQL</b>, and <b>SQLite</b> schemas with safe validation and transactional locks.
-  </p>
-</td>
-<td width="33%" valign="top">
-  <div align="center">
-    <h4>KAISEL • Cloud &amp; Sky Delivery</h4>
-  </div>
-  <p>
-    Supersonic shadow wyvern launching cleared dungeons across <b>Vercel</b>, <b>Netlify</b>, and automated deployment pipelines into live production.
-  </p>
-</td>
-</tr>
-</table>
-
-<!-- DIALOGUE -->
-<table align="center" width="100%">
-<tr>
-<td>
-
-> **Beru:** *"MY LIEGE! Another bug has appeared! Shall I eliminate it?"*  
-> **Tusk:** *"Orb of Avarice aligned — UI components and SSR routes are locked at peak speed."*  
-> **Shadow Developer:** *"ARISE. Ship the build."*  
-
-</td>
-</tr>
-</table>
-
-<p align="center">
-  <img src="svgs/shadow-divider.svg" width="860" alt=""/>
-</p>
-
-<!-- SECTION 07: HUNTER PROGRESSION -->
-<h2 align="center">[ 07 ] · HUNTER PROGRESSION &amp; GUILD TELEMETRY</h2>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Hey-Pankaj&theme=tokyonight&hide_border=true&background=080808&ring=A855F7&fire=3B82F6&currStreakLabel=A855F7" alt="GitHub Streak Stats"/>
-</p>
-
-<p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=Hey-Pankaj&show_icons=true&theme=tokyonight&hide_border=true&bg_color=080808&title_color=A855F7&icon_color=3B82F6&text_color=E2E8F0" alt="GitHub Stats"/>
-</p>
-
-<p align="center">
-  <img src="svgs/shadow-divider.svg" width="860" alt=""/>
-</p>
-
-<!-- SECTION 08: COLLABORATION & MONARCH'S CLOSING DIRECTIVE -->
-<h2 align="center">[ 08 ] · COLLABORATION — ENTER THE MONARCH'S GATE</h2>
+<!-- SECTION 09: GUILD APPLICATION & CONTACT -->
+<h2 align="center">[ 09 ] · GUILD APPLICATION — ENTER THE MONARCH'S GATE</h2>
 
 <div align="center">
 
 <p align="center">
-  <img src="assets/monarch-gate.jpg" width="860" alt="Shadow Developer at the Dimensional Gate"/>
+  <img src="assets/decorations/monarch-gate.jpg" width="860" alt="Shadow Developer at the Dimensional Gate"/>
 </p>
 
-<h3>Have an interesting idea? Let's build something meaningful.</h3>
+<h3>Open to SWE / Full-Stack Internships, Technical Collaborations &amp; Startup Builds.</h3>
 
 <p align="center">
-  Whether you want to discuss full-stack software, collaborate on an applied AI project, talk physics,<br/>
-  or build something impactful together — my channels are always open.
+  Whether you are hiring engineers, building an impactful product, collaborating on applied AI, or talking physics — let's connect.
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/pankaj0536/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=080808" alt="LinkedIn"/>
+  <a href="https://linkedin.com/in/pankajrana-heypankaj" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-pankajrana--heypankaj-0284C7?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=080808" alt="LinkedIn"/>
   </a>
   &nbsp;
   <a href="https://github.com/Hey-Pankaj" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-Profile-7C3AED?style=for-the-badge&logo=github&logoColor=white&labelColor=080808" alt="GitHub"/>
+    <img src="https://img.shields.io/badge/GitHub-Hey--Pankaj-7C3AED?style=for-the-badge&logo=github&logoColor=white&labelColor=080808" alt="GitHub"/>
   </a>
   &nbsp;
   <a href="https://x.com/Hey_P4JR2A" target="_blank">
-    <img src="https://img.shields.io/badge/X-Follow-7C3AED?style=for-the-badge&logo=x&logoColor=white&labelColor=080808" alt="X"/>
+    <img src="https://img.shields.io/badge/X-Hey__P4JR2A-7C3AED?style=for-the-badge&logo=x&logoColor=white&labelColor=080808" alt="X"/>
   </a>
   &nbsp;
   <a href="mailto:pankajrana2754@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Get_in_Touch-7C3AED?style=for-the-badge&logo=gmail&logoColor=white&labelColor=080808" alt="Email"/>
+    <img src="https://img.shields.io/badge/Email-pankajrana2754%40gmail.com-7C3AED?style=for-the-badge&logo=gmail&logoColor=white&labelColor=080808" alt="Email"/>
   </a>
-</p>
-
-<br/>
-
-<p align="center">
-  <img src="svgs/shadow-divider.svg" width="860" alt=""/>
-</p>
-
-<!-- SECTION 09: SHADOW CONTRIBUTION GRID (AUTO-GENERATED BY GITHUB WORKFLOW) -->
-<h2 align="center">[ 09 ] · SHADOW MONARCH CONTRIBUTION GRID</h2>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Hey-Pankaj/Hey-Pankaj/output/github-snake-solo.svg" width="860" alt="Solo Leveling Shadow Snake Contribution Graph"/>
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Hey-Pankaj/Hey-Pankaj/output/pacman-solo.svg" width="860" alt="Solo Leveling Shadow Pacman Contribution Graph"/>
 </p>
 
 <br/>
