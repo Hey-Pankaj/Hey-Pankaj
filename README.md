@@ -489,7 +489,7 @@ Domain-specific meteorological nowcasting and atmospheric diagnostic pipeline pr
 <h2 align="center">[ 08 ] · CURRENT &amp; UPCOMING QUESTS</h2>
 
 <p align="center">
-  <i>Active quest directives and upcoming dungeon gates queued next on the build roadmap.</i>
+  <i>Daily quest alerts, active system directives, and upcoming dungeon gates queued next on the build roadmap.</i>
 </p>
 
 <p align="center">
@@ -497,6 +497,57 @@ Domain-specific meteorological nowcasting and atmospheric diagnostic pipeline pr
 </p>
 
 <br/>
+
+<!-- ========================================================================= -->
+<!-- DAILY QUEST (UPDATE DATE, NAME, BADGES, OBJECTIVE & CHECKLIST DAILY)      -->
+<!-- ========================================================================= -->
+<div align="center">
+  <img src="svgs/daily-quest-banner.svg" width="860" alt="System Notification — Daily Quest Directive"/>
+  <h3>TODAY'S DAILY QUEST — CHROME EXTENSION AWAKENING</h3>
+  <p>
+    <img src="svgs/rank-badge-e-daily.svg" width="286" alt="E-RANK Daily Quest Active"/>
+  </p>
+  <p>
+    <img src="https://img.shields.io/badge/Date-02_Dec_2026-475569?style=for-the-badge&labelColor=080808" alt="Quest Date: 02 December 2026"/>
+    &nbsp;
+    <img src="https://img.shields.io/badge/Category-Web_Development-0284C7?style=for-the-badge&labelColor=080808" alt="Category: Web Development"/>
+    &nbsp;
+    <img src="https://img.shields.io/badge/Rank-E--Rank_(Beginner)-6D28D9?style=for-the-badge&labelColor=080808" alt="Assigned Rank: E-Rank (Beginner)"/>
+    &nbsp;
+    <img src="https://img.shields.io/badge/Status-ACTIVE-10B981?style=for-the-badge&labelColor=080808" alt="Status: ACTIVE"/>
+    &nbsp;
+    <img src="https://img.shields.io/badge/Duration-2%E2%80%933_Hours-7C3AED?style=for-the-badge&labelColor=080808" alt="Estimated Duration: 2–3 Hours"/>
+    &nbsp;
+    <img src="https://img.shields.io/badge/Reward-%2B100_XP-A855F7?style=for-the-badge&labelColor=080808" alt="XP Reward: +100 XP"/>
+  </p>
+</div>
+
+<table align="center" width="100%">
+<tr>
+<td valign="top">
+
+**`[ SYSTEM OBJECTIVE ]`** — **Learn how to develop Google Chrome Extensions using Manifest V3.**
+
+> **Metadata:** `Quest:` Chrome Extension Awakening &nbsp;|&nbsp; `Date:` 02 December 2026 &nbsp;|&nbsp; `Difficulty:` Beginner (`E-Rank`) &nbsp;|&nbsp; `Duration:` 2–3 Hours &nbsp;|&nbsp; `Reward:` +100 XP
+
+**`[ QUEST OBJECTIVES ]`**
+
+- [ ] Understand Chrome Extension architecture.
+- [ ] Learn Manifest V3 and configure `manifest.json`.
+- [ ] Understand popup UI, background service workers and content scripts.
+- [ ] Build a basic functional Chrome Extension.
+- [ ] Load, test and debug the extension in Google Chrome.
+
+<sub><i>Rank Protocol: E-Rank denotes Beginner learning quests; Hunter Rank reflects demonstrated engineering difficulty and implementation, never raw XP accumulation.</i></sub>
+
+</td>
+</tr>
+</table>
+<!-- ========================================================================= -->
+
+<br/>
+
+<h3 align="center">UPCOMING DUNGEON GATES — MISSION ROADMAP</h3>
 
 <table align="center" width="100%">
 <tr>
