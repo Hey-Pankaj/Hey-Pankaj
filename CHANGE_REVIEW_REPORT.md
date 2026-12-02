@@ -158,3 +158,36 @@
 | **New SVG HUD Assets** | None for Daily Quest | Created [`svgs/daily-quest-banner.svg`](https://github.com/Hey-Pankaj/Hey-Pankaj/blob/279a07c/svgs/daily-quest-banner.svg) (`860×88`) and [`svgs/rank-badge-e-daily.svg`](https://github.com/Hey-Pankaj/Hey-Pankaj/blob/279a07c/svgs/rank-badge-e-daily.svg) (`286×26`) |
 | **Daily Update Ergonomics** | N/A | Clearly delimited `<!-- DAILY QUEST ... -->` Markdown block (`README.md` lines `501–550`) so future quests update without touching SVG coordinates |
 | **Files Changed** | Clean at `60be6d4` | `3` files changed in [`279a07c`](https://github.com/Hey-Pankaj/Hey-Pankaj/commit/279a07ccf6549498cccf938c098bc135407ab462) (`+111/-1` lines) + updated [`CHANGE_REVIEW_REPORT.md`](https://github.com/Hey-Pankaj/Hey-Pankaj/blob/main/CHANGE_REVIEW_REPORT.md) |
+
+---
+
+# [2026-12-02 16:53:36 IST] DAILY QUEST ADDITION — CHROME EXTENSION AWAKENING
+
+**Commit:** [`279a07ccf6549498cccf938c098bc135407ab462`](https://github.com/Hey-Pankaj/Hey-Pankaj/commit/279a07ccf6549498cccf938c098bc135407ab462) (`2026-12-02 16:53:36 +0530`)  
+**Compare Diff:** [Compare `60be6d4...279a07c`](https://github.com/Hey-Pankaj/Hey-Pankaj/compare/60be6d4...279a07c)  
+**Scope:** Integrated Today's Daily Quest (`02 December 2026`) into `[ 08 ] · CURRENT & UPCOMING QUESTS` in [`README.md`](https://github.com/Hey-Pankaj/Hey-Pankaj/blob/279a07c/README.md#L488-L550) without modifying unrelated sections.
+
+## [2026-12-02 16:53:36 IST] J. Daily Quest Summary & Before vs After
+
+| Field | Before ([`60be6d4`](https://github.com/Hey-Pankaj/Hey-Pankaj/tree/60be6d4)) | After ([`279a07c`](https://github.com/Hey-Pankaj/Hey-Pankaj/tree/279a07c)) |
+|---|---|---|
+| **Section `[ 08 ]`** | Contained `svgs/active-quest.svg`, `GATE-05 / 06 / 07` portals, and `GATE-05` checklist with no dedicated Daily Quest card | Preserves `svgs/active-quest.svg`, all `GATE-05/06/07` portals, and checklist; integrates **Today's Daily Quest — Chrome Extension Awakening** (`02 December 2026`) ([View README](https://github.com/Hey-Pankaj/Hey-Pankaj/blob/279a07c/README.md#L488-L550)) |
+| **Quest Rank & Logic** | No E-Rank beginner daily mission card | Explicitly assigned **`E-Rank (Beginner)`**, **`+100 XP`**, **`2–3 Hours`**, **`Status: ACTIVE`**, with documented note that XP does not auto-inflate Rank |
+| **New SVG HUD Assets** | None for Daily Quest | Created [`svgs/daily-quest-banner.svg`](https://github.com/Hey-Pankaj/Hey-Pankaj/blob/279a07c/svgs/daily-quest-banner.svg) (`860×88`) and [`svgs/rank-badge-e-daily.svg`](https://github.com/Hey-Pankaj/Hey-Pankaj/blob/279a07c/svgs/rank-badge-e-daily.svg) (`286×26`) |
+| **Daily Update Ergonomics** | N/A | Clearly delimited `<!-- DAILY QUEST ... -->` Markdown block (`README.md` lines `501–550`) so future quests update without touching SVG coordinates |
+| **Files Changed** | Clean at `60be6d4` | `3` files changed in [`279a07c`](https://github.com/Hey-Pankaj/Hey-Pankaj/commit/279a07ccf6549498cccf938c098bc135407ab462) (`+111/-1` lines) + updated [`CHANGE_REVIEW_REPORT.md`](https://github.com/Hey-Pankaj/Hey-Pankaj/blob/main/CHANGE_REVIEW_REPORT.md) |
+
+---
+
+# [2026-12-02 18:06:30 IST] DAILY QUEST REFACTOR — INITIAL HERO BUTTON & INTERACTIVE `DAILY_QUEST.md` PAGE (LOCAL / UNPUSHED)
+
+**Scope:** Moved full Daily Quest details out of `README.md` into a dedicated interactive [`DAILY_QUEST.md`](file:///c:/Users/panka/Downloads/temporal/Hey-Pankaj/DAILY_QUEST.md) console linked directly from an initial Hero HUD button (`svgs/btn-daily-quest.svg`) and compact `[ 08 ]` trigger.
+
+## [2026-12-02 18:06:30 IST] K. Daily Quest UX Refactor (Before vs After)
+
+| Area | Previous (`279a07c`) | Updated (Local Working Tree) |
+|---|---|---|
+| **Initial Hero Section (`[ 01 ]`)** | Social badges only (`GitHub`, `LinkedIn`, `SANAIRO`) | Added full-width clickable Solo Leveling Daily Quest button ([`svgs/btn-daily-quest.svg`](file:///c:/Users/panka/Downloads/temporal/Hey-Pankaj/svgs/btn-daily-quest.svg)) linking directly to `DAILY_QUEST.md` |
+| **`README.md` Section `[ 08 ]`** | Rendered full Daily Quest banner, `6` badges, metadata & `5`-item checklist inline | Removed inline expansion; displays compact clickable [`rank-badge-e-daily.svg`](file:///c:/Users/panka/Downloads/temporal/Hey-Pankaj/svgs/rank-badge-e-daily.svg) + hyperlinked prompt to `DAILY_QUEST.md` |
+| **Dedicated Interactive Page** | None | Created [`DAILY_QUEST.md`](file:///c:/Users/panka/Downloads/temporal/Hey-Pankaj/DAILY_QUEST.md) with full quest parameters (`02 Dec 2026`, `E-Rank`, `+100 XP`), `5` expandable `<details>` training modules (`MV3`, `manifest.json`, popup/worker/content script architecture, Chrome debugging), 1-click Live Issue Quest Tracker launcher, and 1-click GitHub Edit link |
+| **Git Status** | Clean at `5596864` | Local only — uncommitted & unpushed (`M CHANGE_REVIEW_REPORT.md`, `M README.md`, `?? DAILY_QUEST.md`, `?? svgs/btn-daily-quest.svg`) |
