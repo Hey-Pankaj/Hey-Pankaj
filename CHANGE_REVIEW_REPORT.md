@@ -191,3 +191,49 @@
 | **`README.md` Section `[ 08 ]`** | Rendered full Daily Quest banner, `6` badges, metadata & `5`-item checklist inline | Removed inline expansion; displays compact clickable [`rank-badge-e-daily.svg`](file:///c:/Users/panka/Downloads/temporal/Hey-Pankaj/svgs/rank-badge-e-daily.svg) + hyperlinked prompt to `DAILY_QUEST.md` |
 | **Dedicated Interactive Page** | None | Created [`DAILY_QUEST.md`](file:///c:/Users/panka/Downloads/temporal/Hey-Pankaj/DAILY_QUEST.md) with full quest parameters (`02 Dec 2026`, `E-Rank`, `+100 XP`), `5` expandable `<details>` training modules (`MV3`, `manifest.json`, popup/worker/content script architecture, Chrome debugging), 1-click Live Issue Quest Tracker launcher, and 1-click GitHub Edit link |
 | **Git Status** | Clean at `5596864` | Local only — uncommitted & unpushed (`M CHANGE_REVIEW_REPORT.md`, `M README.md`, `?? DAILY_QUEST.md`, `?? svgs/btn-daily-quest.svg`) |
+
+---
+
+# [2026-12-03 23:47:00 IST] PENALTY ZONE & DAILY QUEST SHIFT TO 04 DEC 2026 (LOCAL / UNPUSHED)
+
+**Trigger:** Today's Daily Quest (`Chrome Extension Awakening`) was not completed by `03 December 2026 · 23:46 IST`. Per Solo Leveling System rules, triggered a mandatory **Penalty Quest** and carried over the mission to **Tomorrow (`04 December 2026`)**.
+
+## [2026-12-03 23:47:00 IST] L. Penalty & Carry-Over Summary
+
+| Component | Before (`128b63c`) | After (Local Working Tree) |
+|---|---|---|
+| **Quest Date & Status** | `02 Dec 2026` · `ACTIVE` | **Shifted to `04 Dec 2026`** · **`ACTIVE · CARRY-OVER + PENALTY`** (`svgs/penalty-quest-banner.svg` added) |
+| **Punishment Added** | None | Added **`[ 00 ] · SYSTEM PENALTY`** with 3 mandatory clear tasks (`45-min distraction-free focus`, `20 push-ups + 20 squats / physical reset`, and working MV3 `manifest.json` proof) keeping `+100 XP` locked until cleared and rank strictly at `E-Rank` (`+0 Bonus XP`) |
+| **README Triggers** | `TODAY'S DAILY QUEST · 02 DEC 2026` | Updated [`svgs/btn-daily-quest.svg`](file:///c:/Users/panka/Downloads/temporal/Hey-Pankaj/svgs/btn-daily-quest.svg) & compact `[ 08 ]` link to crimson-violet **`PENALTY ACTIVE · SHIFTED TO 04 DEC 2026`** (still hidden from main README, opening [`DAILY_QUEST.md`](file:///c:/Users/panka/Downloads/temporal/Hey-Pankaj/DAILY_QUEST.md)) |
+| **Issue Tracker Link** | Pre-filled `5` quest objectives | Pre-filled **`3` Penalty Tasks + `5` Daily Quest Objectives** for live checkbox interaction on GitHub Issues |
+
+---
+
+# [2026-12-03 23:49:00 IST] SYSTEM PENALTY TRIGGERED & DAILY QUEST SHIFTED TO `04 DECEMBER 2026` (LOCAL / UNPUSHED)
+
+**Trigger:** Incomplete Daily Quest (`Chrome Extension Awakening`, originally `02 Dec 2026`) flagged on `03 Dec 2026` (`23:46 IST`).
+
+## [2026-12-03 23:49:00 IST] L. Penalty & Rollover Summary (Before vs After)
+
+| Item | Previous (`128b63c`) | Updated (Local Working Tree) |
+|---|---|---|
+| **Quest Status & Date** | `ACTIVE` · `02 Dec 2026` | **`PENALTY ACTIVE · SHIFTED TO 04 DEC 2026`** (Tomorrow's Daily Quest; Rank stays `E-Rank`) |
+| **Punishment System** | None | Added [`svgs/penalty-quest-banner.svg`](file:///c:/Users/panka/Downloads/temporal/Hey-Pankaj/svgs/penalty-quest-banner.svg) + `[ 00 ] · SYSTEM PENALTY` (`45 Min Focus Survival`, `20 Push-ups + 20 Squats`, `Zero-Excuse Build Proof` by `04 Dec 23:59 IST`, `+100 XP` locked until cleared) |
+| **Profile Alert Triggers** | Purple `btn-daily-quest.svg` & `rank-badge-e-daily.svg` (`02 Dec`) | Updated [`svgs/btn-daily-quest.svg`](file:///c:/Users/panka/Downloads/temporal/Hey-Pankaj/svgs/btn-daily-quest.svg), [`svgs/rank-badge-e-daily.svg`](file:///c:/Users/panka/Downloads/temporal/Hey-Pankaj/svgs/rank-badge-e-daily.svg), and `[ 01 ]`/`[ 08 ]` labels in `README.md` to Crimson Penalty Alert (`Shifted to 04 Dec 2026`) |
+| **Interactive Tracker** | `5` Quest objectives | Pre-filled Live GitHub Issue Tracker in [`DAILY_QUEST.md`](file:///c:/Users/panka/Downloads/temporal/Hey-Pankaj/DAILY_QUEST.md) now includes all **3 Penalty Checkboxes + 5 Chrome Extension Awakening Objectives** |
+
+---
+
+# [2026-12-03 23:49:00 IST] SYSTEM PENALTY TRIGGERED & QUEST ROLLOVER TO 04 DEC 2026 (LOCAL / UNPUSHED)
+
+**Trigger:** `Chrome Extension Awakening` (`02–03 December 2026`) marked incomplete before midnight on `03 December 2026` (`23:46 IST`).
+
+## [2026-12-03 23:49:00 IST] L. Penalty & Daily Quest Rollover Summary
+
+| Item | Previous (`128b63c`) | Updated (Local Working Tree) |
+|---|---|---|
+| **Daily Quest Status** | `ACTIVE` for `02 Dec 2026` (`svgs/btn-daily-quest.svg` purple) | **`PENALTY ACTIVE`**; incomplete quest **shifted to Tomorrow (`04 December 2026`)** across [`svgs/btn-daily-quest.svg`](file:///c:/Users/panka/Downloads/temporal/Hey-Pankaj/svgs/btn-daily-quest.svg), [`svgs/rank-badge-e-daily.svg`](file:///c:/Users/panka/Downloads/temporal/Hey-Pankaj/svgs/rank-badge-e-daily.svg), [`README.md`](file:///c:/Users/panka/Downloads/temporal/Hey-Pankaj/README.md), and [`DAILY_QUEST.md`](file:///c:/Users/panka/Downloads/temporal/Hey-Pankaj/DAILY_QUEST.md) |
+| **Punishment (`[ 00 ] · PENALTY QUEST`)** | None | Added [`svgs/penalty-quest-banner.svg`](file:///c:/Users/panka/Downloads/temporal/Hey-Pankaj/svgs/penalty-quest-banner.svg) + `3` mandatory clear conditions (`45m` distraction-free Focus Survival, `20 push-ups + 20 squats` conditioning reset, zero-error `"Hello Shadow"` Manifest V3 proof) awarding `+0 Bonus XP` and unlocking the `+100 XP` reward once cleared |
+| **Rank Discipline** | `E-Rank (Beginner)` | Preserved **`E-Rank (Beginner)`** (neither penalty nor carry-over auto-inflates rank) |
+| **Live Issue Tracker** | Pre-filled `5` quest checkboxes | Updated pre-filled GitHub Issue URL to track all `3` Penalty conditions + all `5` Chrome Extension Awakening objectives together |
+| **Git Status** | Clean at `128b63c` | Local uncommitted changes only (`M CHANGE_REVIEW_REPORT.md`, `M DAILY_QUEST.md`, `M README.md`, `M svgs/btn-daily-quest.svg`, `M svgs/rank-badge-e-daily.svg`, `?? svgs/penalty-quest-banner.svg`) |

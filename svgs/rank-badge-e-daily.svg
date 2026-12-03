@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="286" height="26" viewBox="0 0 286 26" role="img" aria-label="E-RANK Daily Quest Beginner">
+<svg xmlns="http://www.w3.org/2000/svg" width="286" height="26" viewBox="0 0 286 26" role="img" aria-label="E-RANK Penalty Active Shifted 04 Dec">
   <rect width="286" height="26" fill="#080808"/>
-  <rect x="1" y="1" width="284" height="24" fill="#120928" stroke="#A855F7" stroke-width="1.2"/>
+  <rect x="1" y="1" width="284" height="24" fill="#1c0814" stroke="#F43F5E" stroke-width="1.2"/>
   <rect x="1" y="1" width="70" height="24" fill="#6D28D9"/>
   <polygon points="71,1 79,1 71,25" fill="#6D28D9"/>
   <text x="36" y="17" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#FFFFFF" letter-spacing="1">E-RANK</text>
-  <polygon points="92,8 97,13 92,18 87,13" fill="#A855F7"/>
-  <text x="105" y="17" font-family="'Consolas', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#E9D5FF" letter-spacing="0.9">DAILY QUEST · ACTIVE</text>
+  <polygon points="92,8 97,13 92,18 87,13" fill="#F43F5E"/>
+  <text x="105" y="17" font-family="'Consolas', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#FDA4AF" letter-spacing="0.6">PENALTY · SHIFTED 04 DEC</text>
 </svg>

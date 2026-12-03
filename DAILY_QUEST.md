@@ -11,41 +11,85 @@
 </p>
 
 <p align="center">
-  <img src="svgs/daily-quest-banner.svg" width="860" alt="System Notification — Daily Quest Directive"/>
+  <img src="svgs/penalty-quest-banner.svg" width="860" alt="System Warning — Penalty Quest Triggered"/>
 </p>
 
-<h1>TODAY'S DAILY QUEST — CHROME EXTENSION AWAKENING</h1>
+<h1>PENALTY ZONE &amp; TOMORROW'S DAILY QUEST — CHROME EXTENSION AWAKENING</h1>
+
+<p align="center">
+  <img src="svgs/daily-quest-banner.svg" width="860" alt="System Notification — Daily Quest Directive"/>
+</p>
 
 <p align="center">
   <img src="svgs/rank-badge-e-daily.svg" width="286" alt="E-RANK Daily Quest Active"/>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Date-02_Dec_2026-475569?style=for-the-badge&labelColor=080808" alt="Quest Date: 02 December 2026"/>
+  <img src="https://img.shields.io/badge/Penalty-ACTIVE-BE123C?style=for-the-badge&labelColor=080808" alt="Penalty Status: ACTIVE"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/Shifted_To-04_Dec_2026-475569?style=for-the-badge&labelColor=080808" alt="Shifted Date: 04 December 2026"/>
   &nbsp;
   <img src="https://img.shields.io/badge/Category-Web_Development-0284C7?style=for-the-badge&labelColor=080808" alt="Category: Web Development"/>
   &nbsp;
   <img src="https://img.shields.io/badge/Rank-E--Rank_(Beginner)-6D28D9?style=for-the-badge&labelColor=080808" alt="Assigned Rank: E-Rank (Beginner)"/>
   &nbsp;
-  <img src="https://img.shields.io/badge/Status-ACTIVE-10B981?style=for-the-badge&labelColor=080808" alt="Status: ACTIVE"/>
+  <img src="https://img.shields.io/badge/Duration-2%E2%80%933_Hours_%2B_Penalty-7C3AED?style=for-the-badge&labelColor=080808" alt="Estimated Duration: 2–3 Hours + Penalty"/>
   &nbsp;
-  <img src="https://img.shields.io/badge/Duration-2%E2%80%933_Hours-7C3AED?style=for-the-badge&labelColor=080808" alt="Estimated Duration: 2–3 Hours"/>
-  &nbsp;
-  <img src="https://img.shields.io/badge/Reward-%2B100_XP-A855F7?style=for-the-badge&labelColor=080808" alt="XP Reward: +100 XP"/>
+  <img src="https://img.shields.io/badge/Reward-%2B100_XP_(Locked)-A855F7?style=for-the-badge&labelColor=080808" alt="XP Reward: +100 XP (Locked until Penalty Cleared)"/>
 </p>
 
 </div>
 
 ---
 
-## `[ 01 ] · MISSION BRIEFING & PARAMETERS`
+## `[ 00 ] · SYSTEM PENALTY — INCOMPLETE DAILY QUEST PUNISHMENT`
+
+> **`[ ! ] SYSTEM ALERT:`** Daily Quest **Chrome Extension Awakening** was not completed before midnight (`03 December 2026 · 23:46 IST`). The directive has been **shifted to tomorrow (`04 December 2026`)**, and a mandatory **Penalty Quest** is now active.
 
 <table align="center" width="100%">
 <tr>
 <td width="50%" valign="top">
 
-- **Quest Name:** Chrome Extension Awakening
-- **Date:** 02 December 2026
+- **Penalty Status:** `ACTIVE` *(Debuff Applied)*
+- **Missed Deadline:** `03 December 2026` *(Originally `02 Dec`)*
+- **Rescheduled Date:** `04 December 2026`
+
+</td>
+<td width="50%" valign="top">
+
+- **Penalty XP Bonus:** `+0 Bonus XP` *(Debuff Clear Only)*
+- **Unlock Condition:** Clear all `3` Penalty Trials + all `5` Quest Objectives
+- **XP Lock:** `+100 XP` remains locked until cleared
+
+</td>
+</tr>
+</table>
+
+### Mandatory Punishment Objectives (Clear to Lift Debuff)
+
+- [ ] **Penalty 01 — Focus Lockdown (`45 Min`):** Code 45 uninterrupted minutes with phone out of reach, single browser workspace only, and zero social feeds before opening other tasks.
+- [ ] **Penalty 02 — Physical Reset:** Complete **20 push-ups + 20 squats** (or a 15-minute brisk walk) — *Hunter Association Daily Conditioning Rule*.
+- [ ] **Penalty 03 — Proof of Build:** Write and load a working MV3 `manifest.json` + popup test in `chrome://extensions` with zero console errors before midnight (`04 December 2026`).
+
+<details>
+<summary><b>▸ PENALTY PROTOCOL — READ DEBUFF &amp; CARRY-OVER RULES</b> <i>(Click to expand)</i></summary>
+
+1. **No Free Pass:** Incomplete quests do not vanish; they carry forward into tomorrow's slot with a System Penalty attached.
+2. **No Rank Inflation:** Completing the punishment removes the Penalty Debuff (`+0 Bonus XP`) — **Assigned Rank stays `E-Rank`**, strictly matching Beginner technical scope.
+3. **XP Release:** Only when all `3` Penalty tasks **AND** all `5` Chrome Extension Awakening objectives are checked off is `+100 XP` awarded.
+
+</details>
+
+---
+
+## `[ 01 ] · SHIFTED DAILY QUEST BRIEFING (04 DECEMBER 2026)`
+
+<table align="center" width="100%">
+<tr>
+<td width="50%" valign="top">
+
+- **Quest Name:** Chrome Extension Awakening *(Carry-Over)*
+- **Target Date:** 04 December 2026 *(Shifted from 02–03 Dec 2026)*
 - **Category:** Web Development
 - **Primary Objective:** Learn how to develop Google Chrome Extensions using Manifest V3.
 
@@ -53,35 +97,35 @@
 <td width="50%" valign="top">
 
 - **Assigned Rank:** `E-Rank` (`Beginner`)
-- **Status:** `ACTIVE`
-- **Estimated Duration:** `2–3 Hours`
-- **XP Reward:** `+100 XP`
+- **Status:** `ACTIVE · CARRY-OVER + PENALTY`
+- **Estimated Duration:** `2–3 Hours` *(+ 45 min Penalty)*
+- **XP Reward:** `+100 XP` *(Unlocks after Penalty Clear)*
 
 </td>
 </tr>
 </table>
 
-> **Rank Progression Protocol:** Today's Chrome Extension learning quest is classified as **`E-Rank`** *(Beginner learning quest)*. Hunter Rank reflects demonstrated technical difficulty and implementation depth (`E` → `D` → `C` → `B` → `A` → `S`), never raw XP accumulation.
+> **Rank Progression Protocol:** Tomorrow's carried-over Chrome Extension quest remains **`E-Rank`** *(Beginner learning quest)*. Hunter Rank reflects demonstrated technical difficulty and implementation depth (`E` → `D` → `C` → `B` → `A` → `S`), never raw XP accumulation or penalty resets.
 
 ---
 
-## `[ 02 ] · QUEST OBJECTIVES CHECKLIST & INTERACTIVE LAUNCHERS`
+## `[ 02 ] · QUEST & PENALTY CHECKLIST — INTERACTIVE LAUNCHERS`
 
 <p>
-  Use the interactive modules below while executing each stage, or launch a live clickable GitHub tracker / web editor to check off completed objectives in real time:
+  Use the expandable modules below while executing each stage, or launch a live clickable GitHub Issue tracker / web editor to check off completed Penalty and Quest objectives in real time:
 </p>
 
 <p align="center">
-  <a href="https://github.com/Hey-Pankaj/Hey-Pankaj/issues/new?title=%5BE-Rank%20Daily%20Quest%5D%20Chrome%20Extension%20Awakening%20(02%20Dec%202026)&body=%23%23%20Daily%20Quest%20Tracker%20%E2%80%94%2002%20December%202026%0A-%20**Rank%3A**%20E-Rank%20(Beginner)%0A-%20**Reward%3A**%20%2B100%20XP%0A-%20**Duration%3A**%202%E2%80%933%20Hours%0A%0A%23%23%23%20Objectives%0A-%20%5B%20%5D%20Understand%20Chrome%20Extension%20architecture.%0A-%20%5B%20%5D%20Learn%20Manifest%20V3%20and%20configure%20manifest.json.%0A-%20%5B%20%5D%20Understand%20popup%20UI%2C%20background%20service%20workers%20and%20content%20scripts.%0A-%20%5B%20%5D%20Build%20a%20basic%20functional%20Chrome%20Extension.%0A-%20%5B%20%5D%20Load%2C%20test%20and%20debug%20the%20extension%20in%20Google%20Chrome." target="_blank">
-    <img src="https://img.shields.io/badge/Launch-Live_Clickable_Quest_Tracker-7C3AED?style=for-the-badge&logo=github&logoColor=white&labelColor=080808" alt="Launch Live Clickable Quest Issue Tracker"/>
+  <a href="https://github.com/Hey-Pankaj/Hey-Pankaj/issues/new?title=%5BE-Rank%20Penalty%20%2B%20Daily%20Quest%5D%20Chrome%20Extension%20Awakening%20(04%20Dec%202026)&body=%23%23%20System%20Penalty%20%2B%20Daily%20Quest%20Tracker%20%E2%80%94%2004%20December%202026%0A-%20**Status%3A**%20ACTIVE%20(Penalty%20%2B%20Shifted%20from%2002%E2%80%9303%20Dec%202026)%0A-%20**Rank%3A**%20E-Rank%20(Beginner)%0A-%20**Reward%3A**%20%2B100%20XP%20(Unlocks%20after%20Penalty)%0A%0A%23%23%23%20Mandatory%20Penalty%20Trials%0A-%20%5B%20%5D%20Penalty%2001%3A%2045%20min%20zero-distraction%20focus%20lockdown%0A-%20%5B%20%5D%20Penalty%2002%3A%2020%20push-ups%20%2B%2020%20squats%20physical%20reset%0A-%20%5B%20%5D%20Penalty%2003%3A%20Load%20MV3%20manifest.json%20%2B%20popup%20proof%20in%20chrome%3A%2F%2Fextensions%0A%0A%23%23%23%20Daily%20Quest%20Objectives%0A-%20%5B%20%5D%20Understand%20Chrome%20Extension%20architecture.%0A-%20%5B%20%5D%20Learn%20Manifest%20V3%20and%20configure%20manifest.json.%0A-%20%5B%20%5D%20Understand%20popup%20UI%2C%20background%20service%20workers%20and%20content%20scripts.%0A-%20%5B%20%5D%20Build%20a%20basic%20functional%20Chrome%20Extension.%0A-%20%5B%20%5D%20Load%2C%20test%20and%20debug%20the%20extension%20in%20Google%20Chrome." target="_blank">
+    <img src="https://img.shields.io/badge/Launch-Live_Clickable_Penalty_%26_Quest_Tracker-BE123C?style=for-the-badge&logo=github&logoColor=white&labelColor=080808" alt="Launch Live Clickable Penalty and Quest Issue Tracker"/>
   </a>
   &nbsp;
   <a href="https://github.com/Hey-Pankaj/Hey-Pankaj/edit/main/DAILY_QUEST.md" target="_blank">
-    <img src="https://img.shields.io/badge/Edit-Check_Off_%26_Commit_Progress-0284C7?style=for-the-badge&logo=git&logoColor=white&labelColor=080808" alt="Edit and Check Off Progress on GitHub"/>
+    <img src="https://img.shields.io/badge/Edit-Check_Off_%26_Commit_Progress-7C3AED?style=for-the-badge&logo=git&logoColor=white&labelColor=080808" alt="Edit and Check Off Progress on GitHub"/>
   </a>
 </p>
 
-### Master Mission Checklist
+### Shifted Daily Quest Checklist (`04 December 2026`)
 
 - [ ] Understand Chrome Extension architecture.
 - [ ] Learn Manifest V3 and configure `manifest.json`.

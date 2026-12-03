@@ -34,7 +34,7 @@
 <!-- DAILY QUEST TRIGGER BUTTON (CLICKS THROUGH TO INTERACTIVE DAILY_QUEST.md) -->
 <p align="center">
   <a href="DAILY_QUEST.md">
-    <img src="svgs/btn-daily-quest.svg" width="860" alt="Today's Daily Quest — Chrome Extension Awakening (Click to Open Interactive Quest)"/>
+    <img src="svgs/btn-daily-quest.svg" width="860" alt="Penalty Active &amp; Daily Quest Shifted to 04 Dec 2026 — Chrome Extension Awakening (Click to Interact)"/>
   </a>
 </p>
 
@@ -505,10 +505,10 @@ Domain-specific meteorological nowcasting and atmospheric diagnostic pipeline pr
 
 <p align="center">
   <a href="DAILY_QUEST.md">
-    <img src="svgs/rank-badge-e-daily.svg" width="286" alt="E-RANK Daily Quest — Click to Open Chrome Extension Awakening"/>
+    <img src="svgs/rank-badge-e-daily.svg" width="286" alt="E-RANK Daily Quest — Open Penalty &amp; Chrome Extension Awakening"/>
   </a>
   <br/>
-  <sub><b><a href="DAILY_QUEST.md">[ TODAY'S DAILY QUEST: CHROME EXTENSION AWAKENING (02 DEC 2026) — OPEN INTERACTIVE MISSION &rarr; ]</a></b></sub>
+  <sub><b><a href="DAILY_QUEST.md">[ PENALTY ACTIVE · QUEST SHIFTED TO 04 DEC 2026 : CHROME EXTENSION AWAKENING — OPEN &rarr; ]</a></b></sub>
 </p>
 
 <br/>

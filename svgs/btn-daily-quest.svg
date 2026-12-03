@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="860" height="58" viewBox="0 0 860 58" role="img" aria-labelledby="dqBtnTitle dqBtnDesc">
-  <title id="dqBtnTitle">Daily Quest Alert — Chrome Extension Awakening</title>
-  <desc id="dqDesc">Clickable Solo Leveling Daily Quest button opening the interactive Chrome Extension Awakening mission page.</desc>
+  <title id="dqBtnTitle">System Penalty Active — Daily Quest Shifted to 04 Dec 2026</title>
+  <desc id="dqBtnDesc">Clickable Solo Leveling Penalty and Daily Quest button opening the interactive Chrome Extension Awakening and Penalty Clear page.</desc>
   <defs>
     <linearGradient id="dqBtnBg" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0b061a"/>
-      <stop offset="50%" stop-color="#110926"/>
+      <stop offset="0%" stop-color="#190610"/>
+      <stop offset="50%" stop-color="#130824"/>
       <stop offset="100%" stop-color="#051126"/>
     </linearGradient>
     <linearGradient id="dqBtnBorder" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.9"/>
-      <stop offset="55%" stop-color="#7C3AED" stop-opacity="0.85"/>
+      <stop offset="0%" stop-color="#F43F5E" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#A855F7" stop-opacity="0.88"/>
       <stop offset="100%" stop-color="#00E5FF" stop-opacity="0.9"/>
     </linearGradient>
     <filter id="dqBtnGlow" x="-20%" y="-20%" width="140%" height="140%">
@@ -22,28 +22,28 @@
   </defs>
 
   <rect width="860" height="58" rx="6" fill="#080808"/>
-  <rect x="4" y="4" width="852" height="50" rx="4" fill="url(#dqBtnBg)" stroke="url(#dqBtnBorder)" stroke-width="1.3"/>
-  <rect x="4" y="4" width="4" height="50" rx="2" fill="#A855F7"/>
+  <rect x="4" y="4" width="852" height="50" rx="4" fill="url(#dqBtnBg)" stroke="url(#dqBtnBorder)" stroke-width="1.4"/>
+  <rect x="4" y="4" width="4" height="50" rx="2" fill="#F43F5E"/>
 
   <!-- Corner Brackets -->
-  <path d="M 4 16 V 4 H 18" fill="none" stroke="#A855F7" stroke-width="2.2" filter="url(#dqBtnGlow)"/>
+  <path d="M 4 16 V 4 H 18" fill="none" stroke="#F43F5E" stroke-width="2.2" filter="url(#dqBtnGlow)"/>
   <path d="M 842 4 H 856 V 16" fill="none" stroke="#00E5FF" stroke-width="2.2" filter="url(#dqBtnGlow)"/>
-  <path d="M 4 42 V 54 H 18" fill="none" stroke="#A855F7" stroke-width="2.2"/>
+  <path d="M 4 42 V 54 H 18" fill="none" stroke="#F43F5E" stroke-width="2.2"/>
   <path d="M 842 54 H 856 V 42" fill="none" stroke="#00E5FF" stroke-width="2.2"/>
 
-  <!-- Pulsing Alert Diamond -->
-  <circle cx="29" cy="29" r="13" fill="#160a30" stroke="#A855F7" stroke-width="1.5" filter="url(#dqBtnGlow)">
-    <animate attributeName="stroke-opacity" values="0.55;1;0.55" dur="2s" repeatCount="indefinite"/>
+  <!-- Pulsing Crimson Alert -->
+  <circle cx="29" cy="29" r="13" fill="#2a0714" stroke="#F43F5E" stroke-width="1.6" filter="url(#dqBtnGlow)">
+    <animate attributeName="stroke-opacity" values="0.45;1;0.45" dur="1.5s" repeatCount="indefinite"/>
   </circle>
-  <text x="29" y="34" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="700" fill="#E9D5FF">!</text>
+  <text x="29" y="34" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="700" fill="#FFE4E6">!</text>
 
-  <!-- Daily Quest Summary Text (Update for Future Missions) -->
-  <text x="52" y="23" font-family="'Consolas', 'Courier New', monospace" font-size="10" font-weight="700" fill="#C084FC" letter-spacing="1.1">TODAY'S DAILY QUEST · 02 DEC 2026 · E-RANK · +100 XP · ACTIVE</text>
-  <text x="52" y="43" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Chrome Extension Awakening — Manifest V3 (Web Development · 2–3 Hrs)</text>
+  <!-- Summary Text -->
+  <text x="52" y="23" font-family="'Consolas', 'Courier New', monospace" font-size="10" font-weight="700" fill="#FB7185" letter-spacing="0.9">PENALTY ACTIVE · SHIFTED TO 04 DEC 2026 · E-RANK · +100 XP LOCKED</text>
+  <text x="52" y="43" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Chrome Extension Awakening + Penalty Clear (Web Dev · Tomorrow)</text>
 
   <!-- Click Action Pill -->
-  <rect x="632" y="13" width="212" height="32" rx="3" fill="#160c32" stroke="#A855F7" stroke-width="1.2" filter="url(#dqBtnGlow)"/>
-  <text x="738" y="33" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="11" font-weight="700" fill="#E9D5FF" letter-spacing="0.9">&#9656; OPEN QUEST DETAILS
-    <animate attributeName="opacity" values="0.72;1;0.72" dur="2s" repeatCount="indefinite"/>
+  <rect x="632" y="13" width="212" height="32" rx="3" fill="#250816" stroke="#F43F5E" stroke-width="1.3" filter="url(#dqBtnGlow)"/>
+  <text x="738" y="33" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="11" font-weight="700" fill="#FDA4AF" letter-spacing="0.8">&#9656; ENTER PENALTY QUEST
+    <animate attributeName="opacity" values="0.65;1;0.65" dur="1.6s" repeatCount="indefinite"/>
   </text>
 </svg>
