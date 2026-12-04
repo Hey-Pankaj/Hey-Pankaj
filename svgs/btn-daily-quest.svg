@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="860" height="58" viewBox="0 0 860 58" role="img" aria-labelledby="dqBtnTitle dqBtnDesc">
-  <title id="dqBtnTitle">System Penalty Active — Daily Quest Shifted to 04 Dec 2026</title>
-  <desc id="dqBtnDesc">Clickable Solo Leveling Penalty and Daily Quest button opening the interactive Chrome Extension Awakening and Penalty Clear page.</desc>
+  <title id="dqBtnTitle">Today's Daily Quest &amp; Penalty Active — 04 Dec 2026</title>
+  <desc id="dqBtnDesc">Pinned top Solo Leveling Daily Quest and System Penalty header bar opening the interactive Chrome Extension Awakening console.</desc>
   <defs>
     <linearGradient id="dqBtnBg" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#190610"/>
@@ -38,12 +38,12 @@
   <text x="29" y="34" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="700" fill="#FFE4E6">!</text>
 
   <!-- Summary Text -->
-  <text x="52" y="23" font-family="'Consolas', 'Courier New', monospace" font-size="10" font-weight="700" fill="#FB7185" letter-spacing="0.9">PENALTY ACTIVE · SHIFTED TO 04 DEC 2026 · E-RANK · +100 XP LOCKED</text>
-  <text x="52" y="43" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Chrome Extension Awakening + Penalty Clear (Web Dev · Tomorrow)</text>
+  <text x="52" y="23" font-family="'Consolas', 'Courier New', monospace" font-size="10" font-weight="700" fill="#FB7185" letter-spacing="0.8">TODAY · 04 DEC 2026 · PENALTY ACTIVE · E-RANK · +100 XP LOCKED</text>
+  <text x="52" y="43" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Chrome Extension Awakening + Penalty Clear (Web Dev · Today)</text>
 
   <!-- Click Action Pill -->
   <rect x="632" y="13" width="212" height="32" rx="3" fill="#250816" stroke="#F43F5E" stroke-width="1.3" filter="url(#dqBtnGlow)"/>
-  <text x="738" y="33" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="11" font-weight="700" fill="#FDA4AF" letter-spacing="0.8">&#9656; ENTER PENALTY QUEST
+  <text x="738" y="33" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="11" font-weight="700" fill="#FDA4AF" letter-spacing="0.7">&#9656; OPEN QUEST &amp; PENALTY
     <animate attributeName="opacity" values="0.65;1;0.65" dur="1.6s" repeatCount="indefinite"/>
   </text>
 </svg>

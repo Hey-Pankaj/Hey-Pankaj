@@ -14,7 +14,7 @@
   <img src="svgs/penalty-quest-banner.svg" width="860" alt="System Warning — Penalty Quest Triggered"/>
 </p>
 
-<h1>PENALTY ZONE &amp; TOMORROW'S DAILY QUEST — CHROME EXTENSION AWAKENING</h1>
+<h1>PENALTY ZONE &amp; TODAY'S DAILY QUEST — CHROME EXTENSION AWAKENING</h1>
 
 <p align="center">
   <img src="svgs/daily-quest-banner.svg" width="860" alt="System Notification — Daily Quest Directive"/>
@@ -27,7 +27,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Penalty-ACTIVE-BE123C?style=for-the-badge&labelColor=080808" alt="Penalty Status: ACTIVE"/>
   &nbsp;
-  <img src="https://img.shields.io/badge/Shifted_To-04_Dec_2026-475569?style=for-the-badge&labelColor=080808" alt="Shifted Date: 04 December 2026"/>
+  <img src="https://img.shields.io/badge/Today-04_Dec_2026-475569?style=for-the-badge&labelColor=080808" alt="Active Date: 04 December 2026"/>
   &nbsp;
   <img src="https://img.shields.io/badge/Category-Web_Development-0284C7?style=for-the-badge&labelColor=080808" alt="Category: Web Development"/>
   &nbsp;
@@ -44,7 +44,7 @@
 
 ## `[ 00 ] · SYSTEM PENALTY — INCOMPLETE DAILY QUEST PUNISHMENT`
 
-> **`[ ! ] SYSTEM ALERT:`** Daily Quest **Chrome Extension Awakening** was not completed before midnight (`03 December 2026 · 23:46 IST`). The directive has been **shifted to tomorrow (`04 December 2026`)**, and a mandatory **Penalty Quest** is now active.
+> **`[ ! ] SYSTEM ALERT:`** Daily Quest **Chrome Extension Awakening** was not completed before midnight (`03 December 2026 · 23:46 IST`). The directive has been **carried over to today (`04 December 2026`)**, and a mandatory **Penalty Quest** is now active.
 
 <table align="center" width="100%">
 <tr>
@@ -52,7 +52,7 @@
 
 - **Penalty Status:** `ACTIVE` *(Debuff Applied)*
 - **Missed Deadline:** `03 December 2026` *(Originally `02 Dec`)*
-- **Rescheduled Date:** `04 December 2026`
+- **Active Date (Today):** `04 December 2026`
 
 </td>
 <td width="50%" valign="top">
@@ -82,14 +82,14 @@
 
 ---
 
-## `[ 01 ] · SHIFTED DAILY QUEST BRIEFING (04 DECEMBER 2026)`
+## `[ 01 ] · TODAY'S DAILY QUEST BRIEFING (04 DECEMBER 2026)`
 
 <table align="center" width="100%">
 <tr>
 <td width="50%" valign="top">
 
 - **Quest Name:** Chrome Extension Awakening *(Carry-Over)*
-- **Target Date:** 04 December 2026 *(Shifted from 02–03 Dec 2026)*
+- **Date:** 04 December 2026 *(Carried over from 02–03 Dec 2026)*
 - **Category:** Web Development
 - **Primary Objective:** Learn how to develop Google Chrome Extensions using Manifest V3.
 
@@ -97,7 +97,7 @@
 <td width="50%" valign="top">
 
 - **Assigned Rank:** `E-Rank` (`Beginner`)
-- **Status:** `ACTIVE · CARRY-OVER + PENALTY`
+- **Status:** `ACTIVE · TODAY + PENALTY`
 - **Estimated Duration:** `2–3 Hours` *(+ 45 min Penalty)*
 - **XP Reward:** `+100 XP` *(Unlocks after Penalty Clear)*
 
@@ -105,7 +105,7 @@
 </tr>
 </table>
 
-> **Rank Progression Protocol:** Tomorrow's carried-over Chrome Extension quest remains **`E-Rank`** *(Beginner learning quest)*. Hunter Rank reflects demonstrated technical difficulty and implementation depth (`E` → `D` → `C` → `B` → `A` → `S`), never raw XP accumulation or penalty resets.
+> **Rank Progression Protocol:** Today's carried-over Chrome Extension quest remains **`E-Rank`** *(Beginner learning quest)*. Hunter Rank reflects demonstrated technical difficulty and implementation depth (`E` → `D` → `C` → `B` → `A` → `S`), never raw XP accumulation or penalty resets.
 
 ---
 
@@ -125,7 +125,7 @@
   </a>
 </p>
 
-### Shifted Daily Quest Checklist (`04 December 2026`)
+### Today's Daily Quest Checklist (`04 December 2026`)
 
 - [ ] Understand Chrome Extension architecture.
 - [ ] Learn Manifest V3 and configure `manifest.json`.

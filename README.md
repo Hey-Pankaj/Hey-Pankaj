@@ -4,13 +4,21 @@
 
 <div align="center">
 
-<!-- SECTION 01: SHADOW MONARCH INTRODUCTION -->
+<!-- SECTION 01: SHADOW MONARCH INTRODUCTION + PINNED DAILY QUEST HEADER -->
+<p align="center">
+  <a href="DAILY_QUEST.md">
+    <img src="svgs/btn-daily-quest.svg" width="860" alt="Today's Daily Quest &amp; Penalty Active (04 Dec 2026) — Chrome Extension Awakening (Click to Open)"/>
+  </a>
+</p>
+
 <p align="center">
   <img src="assets/hero/hero-shadow-developer.jpg" width="860" alt="Shadow Monarch Developer — Pankaj Rana"/>
 </p>
 
 <p align="center">
-  <img src="svgs/hero-interface.svg" width="860" alt="System Interface — Shadow Developer (Pankaj Rana)"/>
+  <a href="DAILY_QUEST.md">
+    <img src="svgs/hero-interface.svg" width="860" alt="System Interface — Shadow Developer (Pankaj Rana) &amp; Today's Daily Quest HUD"/>
+  </a>
 </p>
 
 <p align="center">
@@ -28,13 +36,6 @@
   &nbsp;
   <a href="https://sanairo.com" target="_blank">
     <img src="https://img.shields.io/badge/Building-SANAIRO-A855F7?style=for-the-badge&logo=rocket&logoColor=white&labelColor=080808" alt="Live Build — SANAIRO"/>
-  </a>
-</p>
-
-<!-- DAILY QUEST TRIGGER BUTTON (CLICKS THROUGH TO INTERACTIVE DAILY_QUEST.md) -->
-<p align="center">
-  <a href="DAILY_QUEST.md">
-    <img src="svgs/btn-daily-quest.svg" width="860" alt="Penalty Active &amp; Daily Quest Shifted to 04 Dec 2026 — Chrome Extension Awakening (Click to Interact)"/>
   </a>
 </p>
 
@@ -505,10 +506,10 @@ Domain-specific meteorological nowcasting and atmospheric diagnostic pipeline pr
 
 <p align="center">
   <a href="DAILY_QUEST.md">
-    <img src="svgs/rank-badge-e-daily.svg" width="286" alt="E-RANK Daily Quest — Open Penalty &amp; Chrome Extension Awakening"/>
+    <img src="svgs/rank-badge-e-daily.svg" width="286" alt="E-RANK Daily Quest Today 04 Dec — Open Penalty &amp; Chrome Extension Awakening"/>
   </a>
   <br/>
-  <sub><b><a href="DAILY_QUEST.md">[ PENALTY ACTIVE · QUEST SHIFTED TO 04 DEC 2026 : CHROME EXTENSION AWAKENING — OPEN &rarr; ]</a></b></sub>
+  <sub><b><a href="DAILY_QUEST.md">[ TODAY · 04 DEC 2026 : PENALTY ACTIVE · CHROME EXTENSION AWAKENING — OPEN &rarr; ]</a></b></sub>
 </p>
 
 <br/>

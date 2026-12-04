@@ -209,3 +209,18 @@
 | **Rank Discipline** | `E-Rank (Beginner)` | Preserved strictly at **`E-Rank (Beginner)`** (neither penalty nor carry-over auto-inflates rank) |
 | **Live Issue Tracker** | Pre-filled `5` quest checkboxes | Updated pre-filled GitHub Issue URL in [`DAILY_QUEST.md`](https://github.com/Hey-Pankaj/Hey-Pankaj/blob/2470a03/DAILY_QUEST.md) to track all **`3` Penalty Conditions + `5` Chrome Extension Awakening Objectives** together |
 | **Files Changed** | Clean at `128b63c` | `6` files changed in [`2470a03`](https://github.com/Hey-Pankaj/Hey-Pankaj/commit/2470a033627f5c07a9c3830b9c3a7722bcb1072f) (`+187/-47` lines) + commit-linked report in [`CHANGE_REVIEW_REPORT.md`](https://github.com/Hey-Pankaj/Hey-Pankaj/blob/main/CHANGE_REVIEW_REPORT.md) |
+
+
+---
+
+# [2026-12-04 09:35:00 IST] HEADER INTEGRATION WITH TODAY'S DAILY QUEST (04 DEC 2026 — LOCAL / UNPUSHED)
+
+**Scope:** Elevated Today's Daily Quest & Active Penalty into the top profile header of `README.md` (`svgs/btn-daily-quest.svg` pinned above hero artwork + integrated Quest HUD dock inside `svgs/hero-interface.svg`), while refreshing `"Tomorrow"` wording to **`Today (04 Dec 2026)`** across all triggers and [`DAILY_QUEST.md`](file:///c:/Users/panka/Downloads/temporal/Hey-Pankaj/DAILY_QUEST.md).
+
+## [2026-12-04 09:35:00 IST] M. Header Integration & Date Refresh Summary (Before vs After)
+
+| Item | Before (`c507441`) | After (Local Working Tree) |
+|---|---|---|
+| **Pinned Top Header (`README.md`)** | `btn-daily-quest.svg` rendered below `hero-shadow-developer.jpg`, `hero-interface.svg`, and social badges | Moved [`svgs/btn-daily-quest.svg`](file:///c:/Users/panka/Downloads/temporal/Hey-Pankaj/svgs/btn-daily-quest.svg) to the very top of [`README.md`](file:///c:/Users/panka/Downloads/temporal/Hey-Pankaj/README.md) above the hero artwork (`TODAY · 04 DEC 2026 · PENALTY ACTIVE · E-RANK · +100 XP LOCKED`) |
+| **System Interface HUD (`hero-interface.svg`)** | `860×196` panel with Identity, Hunter, Class, Rank & Introduction only | Expanded [`svgs/hero-interface.svg`](file:///c:/Users/panka/Downloads/temporal/Hey-Pankaj/svgs/hero-interface.svg) to `860×242` with a docked **Today's Daily Quest & Penalty** strip wrapped in `<a href="DAILY_QUEST.md">` |
+| **Date Refresh (`04 Dec 2026`)** | Showed `SHIFTED TO 04 DEC 2026` / `TOMORROW` across buttons, badges, and headings | Updated labels to **`TODAY · 04 DEC 2026`** across `btn-daily-quest.svg`, `hero-interface.svg`, [`svgs/rank-badge-e-daily.svg`](file:///c:/Users/panka/Downloads/temporal/Hey-Pankaj/svgs/rank-badge-e-daily.svg), [`README.md`](file:///c:/Users/panka/Downloads/temporal/Hey-Pankaj/README.md), and [`DAILY_QUEST.md`](file:///c:/Users/panka/Downloads/temporal/Hey-Pankaj/DAILY_QUEST.md) while keeping the Penalty Quest active |
