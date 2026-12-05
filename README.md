@@ -31,7 +31,7 @@
   </a>
   &nbsp;
   <a href="https://github.com/Hey-Pankaj/My-System" target="_blank">
-    <img src="https://img.shields.io/badge/OS-MY--SYSTEM-00E5FF?style=for-the-badge&logo=vercel&logoColor=black&labelColor=080808" alt="MY-SYSTEM Progression OS"/>
+    <img src="https://img.shields.io/badge/OS-MY--SYSTEM-00E5FF?style=for-the-badge&logo=github&logoColor=080808&labelColor=080808" alt="MY-SYSTEM Progression OS"/>
   </a>
 </p>
 
@@ -87,7 +87,7 @@
   </summary>
   <br/>
   <p align="center">
-    <a href="https://solo-leveling-live-hunter.vercel.app" target="_blank">
+    <a href="https://github.com/Hey-Pankaj/My-System" target="_blank">
       <img src="svgs/hunter-status.svg" width="640" alt="System Notification — Animated Hunter System Status"/>
     </a>
   </p>
@@ -472,7 +472,7 @@ Domain-specific meteorological nowcasting and atmospheric diagnostic pipeline pr
   <img src="assets/decorations/monarch-gate.jpg" width="860" alt="Shadow Developer at the Dimensional Gate"/>
 </p>
 
-<h3>Open to SWE / Full-Stack Internships, Technical Collaborations &amp; Startup Builds.</h3>
+<h3 align="center">Open to SWE / Full-Stack Internships, Technical Collaborations &amp; Startup Builds.</h3>
 
 <p align="center">
   Explore live quests, XP progression, skill trees, and dungeon milestones inside <a href="https://github.com/Hey-Pankaj/My-System"><b>MY-SYSTEM</b></a> — or connect directly below.
@@ -480,7 +480,7 @@ Domain-specific meteorological nowcasting and atmospheric diagnostic pipeline pr
 
 <p align="center">
   <a href="https://github.com/Hey-Pankaj/My-System" target="_blank">
-    <img src="https://img.shields.io/badge/Enter-MY--SYSTEM_OS-00E5FF?style=for-the-badge&logo=vercel&logoColor=black&labelColor=080808" alt="Enter MY-SYSTEM OS"/>
+    <img src="https://img.shields.io/badge/Enter-MY--SYSTEM_OS-00E5FF?style=for-the-badge&logo=github&logoColor=080808&labelColor=080808" alt="Enter MY-SYSTEM OS"/>
   </a>
   &nbsp;
   <a href="https://linkedin.com/in/pankajrana-heypankaj" target="_blank">
@@ -502,10 +502,10 @@ Domain-specific meteorological nowcasting and atmospheric diagnostic pipeline pr
 
 <br/>
 
-`SHADOW DEVELOPER · PANKAJ RANA`
-<h3><em>"Even in the darkest shadows, I continue to level up."</em></h3>
+<p align="center"><code>SHADOW DEVELOPER · PANKAJ RANA</code></p>
+<h3 align="center"><em>"Even in the darkest shadows, I continue to level up."</em></h3>
 
-# ARISE.
+<h1 align="center">ARISE.</h1>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:080808,50:3b0764,100:080808&height=90&section=footer" width="100%" alt="Footer Wave"/>
