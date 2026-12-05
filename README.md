@@ -1,24 +1,16 @@
 <!-- ========================================================================= -->
-<!-- HEY-PANKAJ · SHADOW MONARCH GITHUB PROFILE (PANKAJ RANA)                 -->
+<!-- HEY-PANKAJ · SHADOW MONARCH DEVELOPER PROFILE (PANKAJ RANA)               -->
 <!-- ========================================================================= -->
 
 <div align="center">
 
-<!-- SECTION 01: SHADOW MONARCH INTRODUCTION + PINNED DAILY QUEST HEADER -->
-<p align="center">
-  <a href="DAILY_QUEST.md">
-    <img src="svgs/btn-daily-quest.svg" width="860" alt="Today's Daily Quest &amp; Penalty Active (04 Dec 2026) — Chrome Extension Awakening (Click to Open)"/>
-  </a>
-</p>
-
+<!-- SECTION 01: DEVELOPER IDENTITY & HERO -->
 <p align="center">
   <img src="assets/hero/hero-shadow-developer.jpg" width="860" alt="Shadow Monarch Developer — Pankaj Rana"/>
 </p>
 
 <p align="center">
-  <a href="DAILY_QUEST.md">
-    <img src="svgs/hero-interface.svg" width="860" alt="System Interface — Shadow Developer (Pankaj Rana) &amp; Today's Daily Quest HUD"/>
-  </a>
+  <img src="svgs/hero-interface.svg" width="860" alt="System Interface — Shadow Developer (Pankaj Rana)"/>
 </p>
 
 <p align="center">
@@ -37,6 +29,19 @@
   <a href="https://sanairo.com" target="_blank">
     <img src="https://img.shields.io/badge/Building-SANAIRO-A855F7?style=for-the-badge&logo=rocket&logoColor=white&labelColor=080808" alt="Live Build — SANAIRO"/>
   </a>
+  &nbsp;
+  <a href="https://github.com/Hey-Pankaj/My-System" target="_blank">
+    <img src="https://img.shields.io/badge/OS-MY--SYSTEM-00E5FF?style=for-the-badge&logo=vercel&logoColor=black&labelColor=080808" alt="MY-SYSTEM Progression OS"/>
+  </a>
+</p>
+
+<!-- PROMINENT MY-SYSTEM REDIRECT -->
+<p align="center">
+  <a href="https://github.com/Hey-Pankaj/My-System" target="_blank">
+    <img src="svgs/btn-my-system.svg" width="860" alt="Enter MY-SYSTEM — Personal Developer Progression OS"/>
+  </a>
+  <br/>
+  <sub><i>All daily quests, XP progression, skill trees, and milestone trackers have migrated into <a href="https://github.com/Hey-Pankaj/My-System"><b>MY-SYSTEM</b></a>.</i></sub>
 </p>
 
 </div>
@@ -45,14 +50,38 @@
   <img src="svgs/shadow-divider.svg" width="860" alt=""/>
 </p>
 
-<!-- SECTION 02: HUNTER STATUS & RANK PROTOCOL -->
-<h2 align="center">[ 02 ] · HUNTER STATUS &amp; RANK PROTOCOL</h2>
+<!-- SECTION 02: DEVELOPER OVERVIEW & ACHIEVEMENTS -->
+<h2 align="center">[ 02 ] · ABOUT THE DEVELOPER &amp; ACHIEVEMENTS</h2>
 
-<!-- ENCRYPTED DEVELOPER ID (CLICK TO REVEAL ANIMATED SYSTEM STATUS) -->
+<p align="center">
+  <i>"Code is the tool; curiosity and first-principles thinking are the engine."</i>
+</p>
+
+<table align="center" width="100%">
+<tr>
+<td width="50%" valign="top">
+
+#### `01` · Engineering &amp; Product Building
+- **Computer Engineering Student**: Focused on software architecture, full-stack web applications, and applied machine learning.
+- **Builder of SANAIRO**: Developing a productive social learning platform designed to replace doomscrolling with high-signal feeds and collaboration.
+- **Systems &amp; Execution**: Driven by shipping reliable software—from database schemas and REST APIs to clean user interfaces.
+
+</td>
+<td width="50%" valign="top">
+
+#### `02` · Verified Professional Highlights
+- **Live Production Launch**: Shipped **SANAIRO** (`sanairo.com`) and deployed full-stack &amp; ML apps (**ParkBay**, **VajraSense**) on **Vercel**.
+- **Applied AI &amp; Vision**: Built biometric recognition workflows (**SAMS / AttedDEL** with `FastAPI` + `InsightFace` + `ONNX`) and weather nowcasting ML (**VajraSense**).
+- **Physics Educator**: Mentoring Class 11 &amp; 12 students in mechanics, electromagnetism, and calculus via first-principles models.
+
+</td>
+</tr>
+</table>
+
 <div align="center">
 <details>
   <summary>
-    <img src="assets/hunter-system/developer-id-card.jpg" width="760" alt="Classified Shadow Developer ID — Click to Open System Status"/>
+    <img src="assets/hunter-system/developer-id-card.jpg" width="760" alt="Classified Shadow Developer ID — Click to Reveal"/>
     <br/>
     <img src="svgs/shadow-id-trigger.svg" width="760" alt="Developer ID Encrypted — Click to Show Animated System Status"/>
   </summary>
@@ -67,43 +96,7 @@
 
 <br/>
 
-<p align="center">
-  <img src="svgs/hunter-rank-system.svg" width="860" alt="Hunter Association Rank Classification System"/>
-</p>
-
-<p align="center">
-  <img src="svgs/shadow-divider.svg" width="860" alt=""/>
-</p>
-
-<!-- SECTION 03: ABOUT THE DEVELOPER & ENGINEERING WORKFLOW -->
-<h2 align="center">[ 03 ] · ABOUT THE DEVELOPER — THE HUMAN BEHIND THE SYSTEM</h2>
-
-<p align="center">
-  <i>"Code is the tool; curiosity and first-principles thinking are the engine."</i>
-</p>
-
-<table align="center" width="100%">
-<tr>
-<td width="50%" valign="top">
-
-#### `01` · Engineering &amp; Product Building
-- **Computer Engineering Student**: Focused on software architecture, full-stack web applications, and applied machine learning.
-- **Builder of SANAIRO**: Developing a productive social learning platform designed to replace mindless doomscrolling with high-signal learning feeds and collaboration.
-- **Startup &amp; Systems Mindset**: Driven by shipping reliable software—from database schemas and REST APIs to clean user interfaces.
-
-</td>
-<td width="50%" valign="top">
-
-#### `02` · Physics Educator &amp; Exploration
-- **Physics Educator (Class 11 &amp; 12)**: Mentoring senior secondary students in mechanics, electromagnetism, and calculus through intuitive first-principles models.
-- **Cross-Domain Modeling**: Combining physics intuition with engineering—applied directly in atmospheric storm nowcasting (`VajraSense`).
-- **Continuous Leveling**: Exploring distributed systems, edge computer vision, and practical AI tooling.
-
-</td>
-</tr>
-</table>
-
-<h3 align="center">ENGINEERING LOOP — FROM FIRST PRINCIPLES TO PRODUCTION</h3>
+<h3 align="center">ENGINEERING WORKFLOW — FIRST PRINCIPLES TO PRODUCTION</h3>
 
 <p align="center">
   <img src="svgs/dev-workflow-flowchart.svg" width="860" alt="Engineering Build &amp; Debug Flowchart"/>
@@ -113,16 +106,16 @@
   <img src="svgs/shadow-divider.svg" width="860" alt=""/>
 </p>
 
-<!-- SECTION 04: CLEARED DUNGEONS & GATE REGISTRY -->
-<h2 align="center">[ 04 ] · CLEARED DUNGEONS &amp; GATE REGISTRY</h2>
+<!-- SECTION 03: FEATURED PROJECTS -->
+<h2 align="center">[ 03 ] · FEATURED PROJECTS</h2>
 
 <p align="center">
-  <img src="svgs/dungeon-gate-registry.svg" width="860" alt="Dungeon Gate Registry — Cleared &amp; Upcoming Gates"/>
+  <img src="svgs/dungeon-gate-registry.svg" width="860" alt="Dungeon Gate Registry — Featured Projects"/>
 </p>
 
 <br/>
 
-<!-- GATE-01 SPOTLIGHT: SANAIRO -->
+<!-- SANAIRO -->
 <table align="center" width="100%">
 <tr>
 <td width="52%" align="center" valign="middle">
@@ -132,16 +125,16 @@
 </td>
 <td width="48%" valign="top">
 
-### `GATE-01` • SANAIRO
-<img src="svgs/rank-badge-a-active.svg" width="286" alt="A-RANK Active Production Raid"/>
+### `01` • SANAIRO
+<img src="svgs/rank-badge-a-active.svg" width="286" alt="Active Production Platform"/>
 
-**Social Media Where People Learn** — a productive social ecosystem built to replace mindless doomscrolling with high-signal learning feeds, bite-sized conceptual breakdowns, and peer collaboration.
+**Social Media Where People Learn** — a productive social ecosystem built to replace mindless doomscrolling with high-signal learning feeds, conceptual breakdowns, and peer collaboration.
 
 - **Stack**: `React` • `TypeScript` • `Vite` • `Express / Node.js` • `SQLite`
 
 <p align="left">
   <a href="https://sanairo.com" target="_blank">
-    <img src="svgs/btn-gate-sanairo.svg" width="240" alt="Live Gate — sanairo.com"/>
+    <img src="svgs/btn-gate-sanairo.svg" width="240" alt="Live — sanairo.com"/>
   </a>
 </p>
 <sub>Live production platform (source repository is private).</sub>
@@ -152,7 +145,7 @@
 
 <br/>
 
-<!-- GATE-02 & GATE-03: PARKBAY & SAMS -->
+<!-- PARKBAY & SAMS -->
 <table align="center" width="100%">
 <tr>
 <td width="50%" align="center" valign="middle">
@@ -169,8 +162,8 @@
 <tr>
 <td width="50%" valign="top">
 
-#### `GATE-02` • ParkBay
-<img src="svgs/rank-badge-b-cleared.svg" width="220" alt="B-RANK Gate Cleared"/>
+#### `02` • ParkBay
+<img src="svgs/rank-badge-b-cleared.svg" width="220" alt="Shipped Full-Stack Build"/>
 
 Smart urban parking &amp; reservation platform featuring block-level bay availability maps, timed bookings, automated billing, ANPR barrier workflows, and driver/admin panels.
 
@@ -189,8 +182,8 @@ Smart urban parking &amp; reservation platform featuring block-level bay availab
 </td>
 <td width="50%" valign="top">
 
-#### `GATE-03` • SAMS (`AttedDEL`)
-<img src="svgs/rank-badge-b-cleared.svg" width="220" alt="B-RANK Gate Cleared"/>
+#### `03` • SAMS (`AttedDEL`)
+<img src="svgs/rank-badge-b-cleared.svg" width="220" alt="Shipped Computer Vision Build"/>
 
 Attendance workspace for faculty &amp; admins integrating class schedules, roster management, anonymized face detection, and live camera/photo recognition (`joyson` branch, co-built with `Joyson01`).
 
@@ -208,7 +201,7 @@ Attendance workspace for faculty &amp; admins integrating class schedules, roste
 
 <br/>
 
-<!-- GATE-04 FEATURED CAPSTONE: VAJRASENSE -->
+<!-- VAJRASENSE -->
 <table align="center" width="100%">
 <tr>
 <td width="52%" align="center" valign="middle">
@@ -218,8 +211,8 @@ Attendance workspace for faculty &amp; admins integrating class schedules, roste
 </td>
 <td width="48%" valign="top">
 
-### `GATE-04` • वज्रSense (`VajraSense`)
-<img src="svgs/rank-badge-b-cleared.svg" width="220" alt="B-RANK Gate Cleared"/>
+### `04` • वज्रSense (`VajraSense`)
+<img src="svgs/rank-badge-b-cleared.svg" width="220" alt="Shipped ML Capstone"/>
 
 Domain-specific meteorological nowcasting and atmospheric diagnostic pipeline predicting thunderstorm &amp; lightning risk for Mumbai using ERA5 + GFS atmospheric feeds (`SEMV-Capstone`).
 
@@ -246,7 +239,7 @@ Domain-specific meteorological nowcasting and atmospheric diagnostic pipeline pr
 </p>
 
 <p align="center">
-  <img src="svgs/rank-badge-c-cleared.svg" width="242" alt="C-RANK Archive Cleared"/>
+  <img src="svgs/rank-badge-c-cleared.svg" width="242" alt="Archive Projects"/>
 </p>
 
 <!-- ARCHIVE & COLLABORATIVE BUILDS -->
@@ -274,7 +267,7 @@ Domain-specific meteorological nowcasting and atmospheric diagnostic pipeline pr
 <tr>
 <td colspan="2" align="center">
   <a href="https://github.com/Hey-Pankaj?tab=repositories" target="_blank">
-    <b>[ EXPLORE ALL 26 REPOSITORIES ON GITHUB &rarr; ]</b>
+    <b>[ EXPLORE ALL 26 PUBLIC REPOSITORIES ON GITHUB &rarr; ]</b>
   </a>
 </td>
 </tr>
@@ -284,15 +277,15 @@ Domain-specific meteorological nowcasting and atmospheric diagnostic pipeline pr
   <img src="svgs/shadow-divider.svg" width="860" alt=""/>
 </p>
 
-<!-- SECTION 05: TECHNICAL ARSENAL -->
-<h2 align="center">[ 05 ] · TECHNICAL ARSENAL &amp; SKILL PROGRESSION</h2>
+<!-- SECTION 04: TECHNICAL SKILLS -->
+<h2 align="center">[ 04 ] · TECHNICAL SKILLS</h2>
 
 <p align="center">
   <i>Technologies grouped strictly by verified project implementations and active exploration.</i>
 </p>
 
 <p align="center">
-  <img src="svgs/technical-arsenal.svg" width="860" alt="System Interface — Technical Arsenal &amp; Skill Inventory"/>
+  <img src="svgs/technical-arsenal.svg" width="860" alt="Technical Arsenal &amp; Skill Inventory"/>
 </p>
 
 <table align="center" width="100%">
@@ -346,21 +339,15 @@ Domain-specific meteorological nowcasting and atmospheric diagnostic pipeline pr
   <img src="https://skillicons.dev/icons?i=github,githubactions,vscode,postman,figma,vercel,netlify,dotnet,solidity&theme=dark" alt="Platforms, Design &amp; Exploring Icons"/>
 </p>
 
-<h3 align="center">SKILL PROGRESSION — TIER EVOLUTION MATRIX</h3>
-
-<p align="center">
-  <img src="svgs/skill-progression.svg" width="860" alt="System Interface — Skill Progression &amp; Mastery Tiers"/>
-</p>
-
 <p align="center">
   <img src="svgs/shadow-divider.svg" width="860" alt=""/>
 </p>
 
-<!-- SECTION 06: THE SHADOW ARMY (DEVELOPER ECOSYSTEM) -->
-<h2 align="center">[ 06 ] · THE SHADOW ARMY — DEVELOPER ECOSYSTEM</h2>
+<!-- SECTION 05: THE SHADOW ARMY -->
+<h2 align="center">[ 05 ] · THE SHADOW ARMY — ENGINEERING ROLES</h2>
 
 <p align="center">
-  <i>Six summoned Shadow Commanders symbolizing specialized engineering roles across shipped systems.</i>
+  <i>Six Shadow Commanders representing specialized engineering disciplines across shipped systems.</i>
 </p>
 
 <table align="center" width="100%">
@@ -418,7 +405,7 @@ Domain-specific meteorological nowcasting and atmospheric diagnostic pipeline pr
     <h4>TUSK • Frontend Archmage</h4>
   </div>
   <p>
-    Channels the Orb of Avarice to craft responsive interfaces with <b>React</b>, <b>TypeScript</b>, <b>Vite</b>, and <b>Tailwind CSS</b>.
+    Channels the Orb of Avarice to craft responsive interfaces with <b>React</b>, <b>Next.js</b>, <b>TypeScript</b>, <b>Vite</b>, and <b>Tailwind CSS</b>.
   </p>
 </td>
 <td width="33%" valign="top">
@@ -426,7 +413,7 @@ Domain-specific meteorological nowcasting and atmospheric diagnostic pipeline pr
     <h4>TANK • Persistence Guardian</h4>
   </div>
   <p>
-    Immovable shadow beast securing schemas and state integrity across <b>SQLite</b>, <b>MySQL</b>, <b>PostgreSQL</b>, <b>MongoDB</b>, and <b>SQLAlchemy</b>.
+    Immovable shadow beast securing schemas and state integrity across <b>SQLite</b>, <b>MySQL</b>, <b>PostgreSQL</b>, <b>MongoDB</b>, and <b>Prisma / SQLAlchemy</b>.
   </p>
 </td>
 <td width="33%" valign="top">
@@ -440,25 +427,12 @@ Domain-specific meteorological nowcasting and atmospheric diagnostic pipeline pr
 </tr>
 </table>
 
-<!-- DIALOGUE -->
-<table align="center" width="100%">
-<tr>
-<td>
-
-> **Beru:** *"MY LIEGE! Another bug has appeared! Shall I eliminate it?"*  
-> **Tusk:** *"Orb of Avarice aligned — Vite bundles and TypeScript builds are clean."*  
-> **Shadow Developer:** *"ARISE. Ship the build."*  
-
-</td>
-</tr>
-</table>
-
 <p align="center">
   <img src="svgs/shadow-divider.svg" width="860" alt=""/>
 </p>
 
-<!-- SECTION 07: GITHUB PROGRESSION & TELEMETRY -->
-<h2 align="center">[ 07 ] · GITHUB PROGRESSION &amp; ACTIVITY TELEMETRY</h2>
+<!-- SECTION 06: GITHUB TELEMETRY -->
+<h2 align="center">[ 06 ] · GITHUB PROGRESSION &amp; TELEMETRY</h2>
 
 <p align="center">
   <a href="https://github.com/Hey-Pankaj" target="_blank">
@@ -486,111 +460,11 @@ Domain-specific meteorological nowcasting and atmospheric diagnostic pipeline pr
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Hey-Pankaj/Hey-Pankaj/output/pacman-solo.svg" width="860" alt="Solo Leveling Shadow Pacman Contribution Graph"/>
-</p>
-
-<p align="center">
   <img src="svgs/shadow-divider.svg" width="860" alt=""/>
 </p>
 
-<!-- SECTION 08: CURRENT & UPCOMING QUESTS -->
-<h2 align="center">[ 08 ] · CURRENT &amp; UPCOMING QUESTS</h2>
-
-<p align="center">
-  <i>Daily quest alerts, active system directives, and upcoming dungeon gates queued next on the build roadmap.</i>
-</p>
-
-<p align="center">
-  <img src="svgs/active-quest.svg" width="860" alt="System Notification — Active &amp; Next Quest Directives"/>
-</p>
-
-<p align="center">
-  <a href="DAILY_QUEST.md">
-    <img src="svgs/rank-badge-e-daily.svg" width="286" alt="E-RANK Daily Quest Today 04 Dec — Open Penalty &amp; Chrome Extension Awakening"/>
-  </a>
-  <br/>
-  <sub><b><a href="DAILY_QUEST.md">[ TODAY · 04 DEC 2026 : PENALTY ACTIVE · CHROME EXTENSION AWAKENING — OPEN &rarr; ]</a></b></sub>
-</p>
-
-<br/>
-
-<h3 align="center">UPCOMING DUNGEON GATES — MISSION ROADMAP</h3>
-
-<table align="center" width="100%">
-<tr>
-<td width="33%" align="center" valign="middle">
-  <img src="svgs/gate-05-portal.svg" width="100%" alt="GATE-05 — Opening A-Rank Dimensional Portal"/>
-</td>
-<td width="33%" align="center" valign="middle">
-  <img src="svgs/gate-06-portal.svg" width="100%" alt="GATE-06 — Preparing A-Rank Edge Vision Portal"/>
-</td>
-<td width="33%" align="center" valign="middle">
-  <img src="svgs/gate-07-portal.svg" width="100%" alt="GATE-07 — Sealed S-Rank Crimson Red Gate"/>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-
-#### `GATE-05` • Booking Platform
-<img src="svgs/rank-badge-a-opening.svg" width="220" alt="A-RANK Gate Opening"/>
-
-Transactional booking platform preventing double bookings via server-side validation, role-based access, and database locks.
-
-- **Target Stack**: `React` • `TypeScript` • `Express` • `SQL`
-
-</td>
-<td width="33%" valign="top">
-
-#### `GATE-06` • Edge Vision Lab
-<img src="svgs/rank-badge-a-preparing.svg" width="220" alt="A-RANK Preparing Gate"/>
-
-Advancing real-time multi-stream detection &amp; lightweight inference pipelines building on `SAMS` &amp; `YOLOvx` experience.
-
-- **Target Stack**: `Python` • `FastAPI` • `YOLOv11` • `ONNX`
-
-</td>
-<td width="33%" valign="top">
-
-#### `GATE-07` • Distributed Systems
-<img src="svgs/rank-badge-s-sealed.svg" width="220" alt="S-RANK Sealed Target Realm"/>
-
-Long-term architecture quest: high-concurrency APIs, caching strategies, background queues, and fault-tolerant design.
-
-- **Focus**: `Concurrency` • `Caching` • `Message Queues`
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-<div align="center">
-  <h3>PRIMARY NEXT QUEST — GATE-05 CHECKLIST (BOOKING PLATFORM)</h3>
-  <p>
-    <img src="svgs/rank-badge-a-quest.svg" width="286" alt="A-RANK Upcoming Mission Raid"/>
-  </p>
-</div>
-
-<table align="center" width="100%">
-<tr>
-<td valign="top">
-
-- [ ] **Frontend &amp; Auth**: Responsive booking interface in `React` + `TypeScript` with role-based admin access
-- [ ] **Backend &amp; Data**: `Node.js` + `Express.js` REST API backed by transactional persistence for users, slots, and bookings
-- [ ] **Concurrency Safety**: Prevent double bookings via server-side validation and database transactions
-- [ ] **Reliability &amp; Alerts**: Automated tests, schema validation, and failure-tolerant booking notifications
-- [ ] **Clear Condition**: Live production deployment with documented API endpoints and end-to-end verification
-
-</td>
-</tr>
-</table>
-
-<p align="center">
-  <img src="svgs/shadow-divider.svg" width="860" alt=""/>
-</p>
-
-<!-- SECTION 09: GUILD APPLICATION & CONTACT -->
-<h2 align="center">[ 09 ] · GUILD APPLICATION — ENTER THE MONARCH'S GATE</h2>
+<!-- SECTION 07: CONTACT & MY-SYSTEM -->
+<h2 align="center">[ 07 ] · CONNECT &amp; EXPLORE MY-SYSTEM</h2>
 
 <div align="center">
 
@@ -601,10 +475,14 @@ Long-term architecture quest: high-concurrency APIs, caching strategies, backgro
 <h3>Open to SWE / Full-Stack Internships, Technical Collaborations &amp; Startup Builds.</h3>
 
 <p align="center">
-  Whether you are hiring engineers, building an impactful product, collaborating on applied AI, or talking physics — let's connect.
+  Explore live quests, XP progression, skill trees, and dungeon milestones inside <a href="https://github.com/Hey-Pankaj/My-System"><b>MY-SYSTEM</b></a> — or connect directly below.
 </p>
 
 <p align="center">
+  <a href="https://github.com/Hey-Pankaj/My-System" target="_blank">
+    <img src="https://img.shields.io/badge/Enter-MY--SYSTEM_OS-00E5FF?style=for-the-badge&logo=vercel&logoColor=black&labelColor=080808" alt="Enter MY-SYSTEM OS"/>
+  </a>
+  &nbsp;
   <a href="https://linkedin.com/in/pankajrana-heypankaj" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-pankajrana--heypankaj-0284C7?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=080808" alt="LinkedIn"/>
   </a>

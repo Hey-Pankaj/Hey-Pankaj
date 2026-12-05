@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="242" viewBox="0 0 860 242" role="img" aria-labelledby="heroSysTitle heroSysDesc">
-  <title id="heroSysTitle">System Interface — Shadow Developer (Pankaj Rana) &amp; Today's Daily Quest</title>
-  <desc id="heroSysDesc">Solo Leveling inspired System Interface header displaying Shadow Developer identity, class, rank, introduction log, and integrated Daily Quest alert for 04 December 2026.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="196" viewBox="0 0 860 196" role="img" aria-labelledby="heroSysTitle heroSysDesc">
+  <title id="heroSysTitle">System Interface — Shadow Developer (Pankaj Rana)</title>
+  <desc id="heroSysDesc">Minimal Solo Leveling inspired System Interface showing Shadow Developer identity, class, rank, and introduction log.</desc>
   <defs>
     <linearGradient id="panelBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0b0816"/>
@@ -18,16 +18,6 @@
       <stop offset="70%" stop-color="#38BDF8" stop-opacity="0.9"/>
       <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="questDockBg" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#1a0611"/>
-      <stop offset="55%" stop-color="#130824"/>
-      <stop offset="100%" stop-color="#081122"/>
-    </linearGradient>
-    <linearGradient id="questDockBorder" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#F43F5E" stop-opacity="0.92"/>
-      <stop offset="55%" stop-color="#A855F7" stop-opacity="0.85"/>
-      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.85"/>
-    </linearGradient>
     <linearGradient id="scanSweep" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#A855F7" stop-opacity="0"/>
       <stop offset="50%" stop-color="#A855F7" stop-opacity="0.09"/>
@@ -42,33 +32,26 @@
     </filter>
   </defs>
 
-  <!-- Seamless Outer Frame -->
-  <rect width="860" height="242" rx="8" fill="#080808"/>
+  <rect width="860" height="196" rx="8" fill="#080808"/>
+  <rect x="8" y="8" width="844" height="180" rx="6" fill="url(#panelBg)" stroke="url(#borderGrad)" stroke-width="1.2" stroke-opacity="0.55"/>
 
-  <!-- Inner System Window -->
-  <rect x="8" y="8" width="844" height="226" rx="6" fill="url(#panelBg)" stroke="url(#borderGrad)" stroke-width="1.2" stroke-opacity="0.55"/>
-
-  <!-- Subtle Horizontal Scan Sweep -->
-  <rect x="10" y="10" width="220" height="222" fill="url(#scanSweep)">
+  <rect x="10" y="10" width="220" height="176" fill="url(#scanSweep)">
     <animate attributeName="x" values="-220;860" dur="5.5s" repeatCount="indefinite"/>
   </rect>
 
-  <!-- Corner HUD Brackets -->
   <path d="M 8 26 V 8 H 28" fill="none" stroke="#A855F7" stroke-width="2.5" filter="url(#softGlow)"/>
   <path d="M 832 8 H 852 V 26" fill="none" stroke="#38BDF8" stroke-width="2.5" filter="url(#softGlow)"/>
-  <path d="M 8 216 V 234 H 28" fill="none" stroke="#38BDF8" stroke-width="2.5" filter="url(#softGlow)"/>
-  <path d="M 832 234 H 852 V 216" fill="none" stroke="#A855F7" stroke-width="2.5" filter="url(#softGlow)"/>
+  <path d="M 8 170 V 188 H 28" fill="none" stroke="#38BDF8" stroke-width="2.5" filter="url(#softGlow)"/>
+  <path d="M 832 188 H 852 V 170" fill="none" stroke="#A855F7" stroke-width="2.5" filter="url(#softGlow)"/>
 
-  <!-- Top Header Strip -->
   <rect x="10" y="10" width="840" height="34" rx="4" fill="#130f26" fill-opacity="0.75"/>
   <circle cx="28" cy="27" r="4" fill="#10B981" filter="url(#softGlow)">
     <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/>
   </circle>
   <text x="42" y="31" font-family="'Consolas', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#38BDF8" letter-spacing="2">[ SYSTEM INTERFACE · INITIALIZED ]</text>
-  <text x="832" y="31" text-anchor="end" font-family="'Consolas', 'Courier New', monospace" font-size="11" fill="#A78BFA" letter-spacing="1.6">ID: PR-0536 · STATUS: LEVELING</text>
+  <text x="832" y="31" text-anchor="end" font-family="'Consolas', 'Courier New', monospace" font-size="11" fill="#A78BFA" letter-spacing="1.6">ID: PR-0536 · STATUS: BUILDING</text>
   <line x1="16" y1="44" x2="844" y2="44" stroke="url(#topBeam)" stroke-width="1"/>
 
-  <!-- Left Panel: Identity & Rank -->
   <text x="32" y="75" font-family="'Consolas', 'Courier New', monospace" font-size="11" fill="#94A3B8" letter-spacing="1.8">IDENTITY</text>
   <text x="122" y="76" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="21" font-weight="800" fill="#FFFFFF" letter-spacing="1.5" filter="url(#softGlow)">SHADOW DEVELOPER</text>
 
@@ -78,15 +61,13 @@
   <text x="32" y="133" font-family="'Consolas', 'Courier New', monospace" font-size="11" fill="#94A3B8" letter-spacing="1.8">CLASS</text>
   <text x="122" y="133" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="13" font-weight="600" fill="#C4B5FD">Full-Stack Developer · Builder · Tech Explorer</text>
 
-  <text x="32" y="161" font-family="'Consolas', 'Courier New', monospace" font-size="11" fill="#94A3B8" letter-spacing="1.8">RANK</text>
+  <text x="32" y="161" font-family="'Consolas', 'Courier New', monospace" font-size="11" fill="#94A3B8" letter-spacing="1.8">FOCUS</text>
   <rect x="122" y="147" width="96" height="20" rx="4" fill="#7C3AED" fill-opacity="0.24" stroke="#A855F7" stroke-width="1"/>
-  <text x="170" y="161" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="11" font-weight="700" fill="#E9D5FF" letter-spacing="1.2">DEVELOPER</text>
+  <text x="170" y="161" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="11" font-weight="700" fill="#E9D5FF" letter-spacing="1.2">MY-SYSTEM</text>
   <text x="228" y="161" font-family="'Consolas', 'Courier New', monospace" font-size="11" fill="#38BDF8" letter-spacing="0.8">• Aspiring Entrepreneur</text>
 
-  <!-- Vertical Divider -->
-  <line x1="482" y1="58" x2="482" y2="172" stroke="#7C3AED" stroke-width="1" stroke-dasharray="3 4" stroke-opacity="0.45"/>
+  <line x1="482" y1="58" x2="482" y2="174" stroke="#7C3AED" stroke-width="1" stroke-dasharray="3 4" stroke-opacity="0.45"/>
 
-  <!-- Right Panel: System Introduction Log -->
   <rect x="498" y="58" width="336" height="114" rx="5" fill="#070610" fill-opacity="0.85" stroke="#38BDF8" stroke-width="0.9" stroke-opacity="0.3"/>
   <rect x="498" y="58" width="3.5" height="114" rx="2" fill="#A855F7" filter="url(#softGlow)"/>
 
@@ -94,23 +75,5 @@
   <text x="514" y="102" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="12.5" fill="#CBD5E1">A developer navigating the software realm.</text>
   <text x="514" y="122" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="12.5" fill="#CBD5E1">Every codebase is an uncharted dungeon,</text>
   <text x="514" y="142" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="12.5" fill="#CBD5E1">every bug a trial, and every shipped build</text>
-  <text x="514" y="161" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#38BDF8">permanent EXP gained. ARISE.</text>
-
-  <!-- Integrated Daily Quest Dock -->
-  <line x1="18" y1="179" x2="842" y2="179" stroke="url(#questDockBorder)" stroke-width="0.8" stroke-opacity="0.45"/>
-  <rect x="18" y="186" width="824" height="40" rx="5" fill="url(#questDockBg)" stroke="url(#questDockBorder)" stroke-width="1.2"/>
-  <rect x="18" y="186" width="4" height="40" rx="2" fill="#F43F5E"/>
-
-  <circle cx="40" cy="206" r="11" fill="#2a0714" stroke="#F43F5E" stroke-width="1.4" filter="url(#softGlow)">
-    <animate attributeName="stroke-opacity" values="0.45;1;0.45" dur="1.5s" repeatCount="indefinite"/>
-  </circle>
-  <text x="40" y="210" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="700" fill="#FFE4E6">!</text>
-
-  <text x="60" y="201" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#FB7185" letter-spacing="0.8">TODAY'S DAILY QUEST · 04 DEC 2026 · PENALTY ACTIVE · E-RANK</text>
-  <text x="60" y="218" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Chrome Extension Awakening (+100 XP Locked Until Penalty Clear)</text>
-
-  <rect x="654" y="194" width="178" height="24" rx="3" fill="#250816" stroke="#F43F5E" stroke-width="1.1" filter="url(#softGlow)"/>
-  <text x="743" y="210" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="10" font-weight="700" fill="#FDA4AF" letter-spacing="0.8">&#9656; OPEN QUEST LOG
-    <animate attributeName="opacity" values="0.65;1;0.65" dur="1.6s" repeatCount="indefinite"/>
-  </text>
+  <text x="514" y="161" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#38BDF8">permanent growth. ARISE.</text>
 </svg>
