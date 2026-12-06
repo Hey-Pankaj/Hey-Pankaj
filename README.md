@@ -460,6 +460,10 @@ Domain-specific meteorological nowcasting and atmospheric diagnostic pipeline pr
 </p>
 
 <p align="center">
+  <img src="https://raw.githubusercontent.com/Hey-Pankaj/Hey-Pankaj/output/pacman-solo.svg" width="860" alt="Solo Leveling Shadow Pacman Contribution Graph"/>
+</p>
+
+<p align="center">
   <img src="svgs/shadow-divider.svg" width="860" alt=""/>
 </p>
 
