@@ -52,10 +52,16 @@
 </p>
 
 <!-- SECTION 02: DEVELOPER OVERVIEW & ACHIEVEMENTS -->
-<h2 align="center">[ 02 ] · AT A GLANCE — WHAT I BUILD &amp; SHIP</h2>
+<h2 align="center">[ 02 ] · INTRODUCING MYSELF — PANKAJ RANA</h2>
 
 <p align="center">
-  <img src="svgs/developer-highlights.svg" width="860" alt="Developer Snapshot — SANAIRO, Applied AI, Full-Stack Systems & Physics Mentoring"/>
+  <b>Hey, I'm Pankaj Rana</b> (<code>@Hey-Pankaj</code>) — a <b>Computer Engineering student</b>, <b>full-stack builder</b>, and <b>Physics mentor</b>.<br/>
+  I love turning tough real-world problems into clean software, applied AI/vision tools, and live products people actually use.<br/>
+  <i>Right now I'm building <b>SANAIRO</b> &amp; <b>MY-SYSTEM</b> — leveling up through shipped code and first-principles thinking.</i>
+</p>
+
+<p align="center">
+  <img src="svgs/developer-highlights.svg" width="860" alt="Introducing Myself — Pankaj Rana: SANAIRO, Applied AI, Full-Stack Systems &amp; Physics Mentoring"/>
 </p>
 
 <p align="center">
