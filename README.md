@@ -1,8 +1,6 @@
 <!-- ========================================================================= -->
 <!-- HEY-PANKAJ · SHADOW MONARCH DEVELOPER PROFILE (PANKAJ RANA)               -->
 <!-- ========================================================================= -->
-|
-
 <div align="center">
 
 <!-- SECTION 01: DEVELOPER IDENTITY & HERO -->
