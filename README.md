@@ -52,32 +52,21 @@
 </p>
 
 <!-- SECTION 02: DEVELOPER OVERVIEW & ACHIEVEMENTS -->
-<h2 align="center">[ 02 ] · ABOUT THE DEVELOPER &amp; ACHIEVEMENTS</h2>
+<h2 align="center">[ 02 ] · AT A GLANCE — WHAT I BUILD &amp; SHIP</h2>
 
 <p align="center">
-  <i>"Code is the tool; curiosity and first-principles thinking are the engine."</i>
+  <img src="svgs/developer-highlights.svg" width="860" alt="Developer Snapshot — SANAIRO, Applied AI, Full-Stack Systems & Physics Mentoring"/>
 </p>
 
-<table align="center" width="100%">
-<tr>
-<td width="50%" valign="top">
-
-#### `01` · Engineering &amp; Product Building
-- **Computer Engineering Student**: Focused on software architecture, full-stack web applications, and applied machine learning.
-- **Builder of SANAIRO**: Developing a productive social learning platform designed to replace doomscrolling with high-signal feeds and collaboration.
-- **Systems &amp; Execution**: Driven by shipping reliable software—from database schemas and REST APIs to clean user interfaces.
-
-</td>
-<td width="50%" valign="top">
-
-#### `02` · Verified Professional Highlights
-- **Live Production Launch**: Shipped **SANAIRO** (`sanairo.com`) and deployed full-stack &amp; ML apps (**ParkBay**, **VajraSense**) on **Vercel**.
-- **Applied AI &amp; Vision**: Built biometric recognition workflows (**SAMS / AttedDEL** with `FastAPI` + `InsightFace` + `ONNX`) and weather nowcasting ML (**VajraSense**).
-- **Physics Educator**: Mentoring Class 11 &amp; 12 students in mechanics, electromagnetism, and calculus via first-principles models.
-
-</td>
-</tr>
-</table>
+<p align="center">
+  <a href="https://sanairo.com" target="_blank"><img src="https://img.shields.io/badge/Live-SANAIRO.com-00E5FF?style=flat-square&logo=rocket&logoColor=080808&labelColor=0f172a" alt="SANAIRO Live"/></a>
+  &nbsp;
+  <a href="https://github.com/Hey-Pankaj/sams-PL" target="_blank"><img src="https://img.shields.io/badge/Vision_AI-SAMS_(_AttedDEL_)-A855F7?style=flat-square&logo=onnx&logoColor=white&labelColor=0f172a" alt="SAMS Vision AI"/></a>
+  &nbsp;
+  <a href="https://parkbay-brown.vercel.app" target="_blank"><img src="https://img.shields.io/badge/Live-ParkBay-10B981?style=flat-square&logo=vercel&logoColor=white&labelColor=0f172a" alt="ParkBay Live"/></a>
+  &nbsp;
+  <a href="https://vajrasense-five.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Storm_ML-VajraSense-F59E0B?style=flat-square&logo=python&logoColor=white&labelColor=0f172a" alt="VajraSense Live"/></a>
+</p>
 
 <div align="center">
 <details>

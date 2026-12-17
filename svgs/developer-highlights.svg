@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="344" viewBox="0 0 860 344" role="img" aria-labelledby="hlTitle hlDesc">
+  <title id="hlTitle">Developer Snapshot — Verified Systems &amp; Impact</title>
+  <desc id="hlDesc">Solo Leveling HUD visual grid showcasing shipped platforms (SANAIRO, ParkBay, MY-SYSTEM), Applied AI and Vision (SAMS, VajraSense), and Physics Mentoring.</desc>
+  <defs>
+    <linearGradient id="bgMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090714"/>
+      <stop offset="50%" stop-color="#0c1122"/>
+      <stop offset="100%" stop-color="#080711"/>
+    </linearGradient>
+    <linearGradient id="frameBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="headerBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#A855F7" stop-opacity="0.9"/>
+      <stop offset="70%" stop-color="#38BDF8" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="scanSweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="cardBgCyan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#071324"/>
+      <stop offset="100%" stop-color="#070a14"/>
+    </linearGradient>
+    <linearGradient id="cardBgPurple" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#140924"/>
+      <stop offset="100%" stop-color="#090714"/>
+    </linearGradient>
+    <linearGradient id="cardBgEmerald" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#071917"/>
+      <stop offset="100%" stop-color="#070b14"/>
+    </linearGradient>
+    <linearGradient id="cardBgAmber" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#191207"/>
+      <stop offset="100%" stop-color="#0a0812"/>
+    </linearGradient>
+    <clipPath id="panelClip">
+      <rect x="8" y="8" width="844" height="328" rx="6"/>
+    </clipPath>
+    <filter id="glow" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="2.2" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Outer Frame -->
+  <rect width="860" height="344" rx="8" fill="#080808"/>
+  <rect x="8" y="8" width="844" height="328" rx="6" fill="url(#bgMain)" stroke="url(#frameBorder)" stroke-width="1.2" stroke-opacity="0.55"/>
+
+  <!-- Clipped Sweep Animation -->
+  <g clip-path="url(#panelClip)">
+    <rect x="-240" y="10" width="240" height="324" fill="url(#scanSweep)">
+      <animate attributeName="x" values="-240;880" dur="6s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Corner Brackets -->
+  <path d="M 8 28 V 8 H 30" fill="none" stroke="#A855F7" stroke-width="2.5" filter="url(#glow)"/>
+  <path d="M 830 8 H 852 V 28" fill="none" stroke="#38BDF8" stroke-width="2.5" filter="url(#glow)"/>
+  <path d="M 8 316 V 336 H 30" fill="none" stroke="#38BDF8" stroke-width="2.5" filter="url(#glow)"/>
+  <path d="M 830 336 H 852 V 316" fill="none" stroke="#A855F7" stroke-width="2.5" filter="url(#glow)"/>
+
+  <!-- Header Bar -->
+  <rect x="10" y="10" width="840" height="34" rx="4" fill="#120f24" fill-opacity="0.8"/>
+  <circle cx="28" cy="27" r="4" fill="#10B981" filter="url(#glow)">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="42" y="31" font-family="'Consolas','Courier New',monospace" font-size="11.5" font-weight="700" fill="#38BDF8" letter-spacing="1.8">[ WHAT I BUILD · VERIFIED OUTPUT ]</text>
+  <text x="832" y="31" text-anchor="end" font-family="'Consolas','Courier New',monospace" font-size="10.5" fill="#A78BFA" letter-spacing="1.4">4 CORE DOMAINS · SHIPPED TO PRODUCTION</text>
+  <line x1="16" y1="45" x2="844" y2="45" stroke="url(#headerBeam)" stroke-width="1"/>
+
+  <!-- ================= CARD 01: PRODUCTION LAUNCH (CYAN) ================= -->
+  <g transform="translate(24,58)">
+    <rect width="396" height="114" rx="5" fill="url(#cardBgCyan)" stroke="#38BDF8" stroke-opacity="0.38" stroke-width="1"/>
+    <rect width="4" height="114" rx="2" fill="#38BDF8" filter="url(#glow)"/>
+    <circle cx="22" cy="22" r="3.5" fill="#38BDF8" filter="url(#glow)">
+      <animate attributeName="opacity" values="1;0.4;1" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="34" y="26" font-family="'Consolas','Courier New',monospace" font-size="10.5" font-weight="700" fill="#38BDF8" letter-spacing="1.4">01 · LIVE PLATFORM</text>
+    <rect x="286" y="12" width="96" height="20" rx="3" fill="#0ea5e9" fill-opacity="0.18" stroke="#38BDF8" stroke-opacity="0.6" stroke-width="0.9"/>
+    <text x="334" y="25" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="9.5" font-weight="700" fill="#BAE6FD" letter-spacing="0.8">SANAIRO.COM</text>
+
+    <text x="20" y="54" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Arial,sans-serif" font-size="16" font-weight="800" fill="#FFFFFF">Built SANAIRO — Social Learning</text>
+    <text x="20" y="75" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Arial,sans-serif" font-size="12" fill="#CBD5E1">High-signal study feeds replacing doomscrolling</text>
+
+    <rect x="20" y="86" width="84" height="19" rx="3" fill="#0b1f36" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="0.8"/>
+    <text x="62" y="99" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="10" font-weight="700" fill="#7DD3FC">React</text>
+    <rect x="112" y="86" width="84" height="19" rx="3" fill="#0b1f36" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="0.8"/>
+    <text x="154" y="99" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="10" font-weight="700" fill="#7DD3FC">TypeScript</text>
+    <rect x="204" y="86" width="84" height="19" rx="3" fill="#0b1f36" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="0.8"/>
+    <text x="246" y="99" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="10" font-weight="700" fill="#7DD3FC">Express</text>
+    <rect x="296" y="86" width="84" height="19" rx="3" fill="#0b1f36" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="0.8"/>
+    <text x="338" y="99" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="10" font-weight="700" fill="#7DD3FC">SQLite</text>
+  </g>
+
+  <!-- ================= CARD 02: APPLIED AI & VISION (PURPLE) ================= -->
+  <g transform="translate(440,58)">
+    <rect width="396" height="114" rx="5" fill="url(#cardBgPurple)" stroke="#A855F7" stroke-opacity="0.42" stroke-width="1"/>
+    <rect width="4" height="114" rx="2" fill="#A855F7" filter="url(#glow)"/>
+    <circle cx="22" cy="22" r="3.5" fill="#A855F7" filter="url(#glow)">
+      <animate attributeName="opacity" values="0.4;1;0.4" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="34" y="26" font-family="'Consolas','Courier New',monospace" font-size="10.5" font-weight="700" fill="#C084FC" letter-spacing="1.4">02 · APPLIED AI &amp; VISION</text>
+    <rect x="286" y="12" width="96" height="20" rx="3" fill="#9333ea" fill-opacity="0.22" stroke="#A855F7" stroke-opacity="0.6" stroke-width="0.9"/>
+    <text x="334" y="25" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="9.5" font-weight="700" fill="#E9D5FF" letter-spacing="0.8">ONNX + ML</text>
+
+    <text x="20" y="54" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Arial,sans-serif" font-size="16" font-weight="800" fill="#FFFFFF">Face Biometrics &amp; Storm AI</text>
+    <text x="20" y="75" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Arial,sans-serif" font-size="12" fill="#CBD5E1">SAMS recognition pipeline &amp; VajraSense nowcasting</text>
+
+    <rect x="20" y="86" width="84" height="19" rx="3" fill="#1d0d33" stroke="#A855F7" stroke-opacity="0.45" stroke-width="0.8"/>
+    <text x="62" y="99" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="10" font-weight="700" fill="#D8B4FE">FastAPI</text>
+    <rect x="112" y="86" width="84" height="19" rx="3" fill="#1d0d33" stroke="#A855F7" stroke-opacity="0.45" stroke-width="0.8"/>
+    <text x="154" y="99" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="10" font-weight="700" fill="#D8B4FE">InsightFace</text>
+    <rect x="204" y="86" width="84" height="19" rx="3" fill="#1d0d33" stroke="#A855F7" stroke-opacity="0.45" stroke-width="0.8"/>
+    <text x="246" y="99" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="10" font-weight="700" fill="#D8B4FE">ONNX</text>
+    <rect x="296" y="86" width="84" height="19" rx="3" fill="#1d0d33" stroke="#A855F7" stroke-opacity="0.45" stroke-width="0.8"/>
+    <text x="338" y="99" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="10" font-weight="700" fill="#D8B4FE">Python ML</text>
+  </g>
+
+  <!-- ================= CARD 03: FULL-STACK SYSTEMS (EMERALD) ================= -->
+  <g transform="translate(24,186)">
+    <rect width="396" height="114" rx="5" fill="url(#cardBgEmerald)" stroke="#10B981" stroke-opacity="0.40" stroke-width="1"/>
+    <rect width="4" height="114" rx="2" fill="#10B981" filter="url(#glow)"/>
+    <circle cx="22" cy="22" r="3.5" fill="#10B981" filter="url(#glow)">
+      <animate attributeName="opacity" values="0.45;1;0.45" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <text x="34" y="26" font-family="'Consolas','Courier New',monospace" font-size="10.5" font-weight="700" fill="#34D399" letter-spacing="1.4">03 · FULL-STACK SYSTEMS</text>
+    <rect x="286" y="12" width="96" height="20" rx="3" fill="#059669" fill-opacity="0.22" stroke="#10B981" stroke-opacity="0.6" stroke-width="0.9"/>
+    <text x="334" y="25" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="9.5" font-weight="700" fill="#A7F3D0" letter-spacing="0.8">VERCEL LIVE</text>
+
+    <text x="20" y="54" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Arial,sans-serif" font-size="16" font-weight="800" fill="#FFFFFF">ParkBay &amp; MY-SYSTEM OS</text>
+    <text x="20" y="75" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Arial,sans-serif" font-size="12" fill="#CBD5E1">Transactional APIs, Prisma DBs &amp; auth flows</text>
+
+    <rect x="20" y="86" width="84" height="19" rx="3" fill="#07221d" stroke="#10B981" stroke-opacity="0.45" stroke-width="0.8"/>
+    <text x="62" y="99" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="10" font-weight="700" fill="#6EE7B7">Next.js 15</text>
+    <rect x="112" y="86" width="84" height="19" rx="3" fill="#07221d" stroke="#10B981" stroke-opacity="0.45" stroke-width="0.8"/>
+    <text x="154" y="99" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="10" font-weight="700" fill="#6EE7B7">Prisma ORM</text>
+    <rect x="204" y="86" width="84" height="19" rx="3" fill="#07221d" stroke="#10B981" stroke-opacity="0.45" stroke-width="0.8"/>
+    <text x="246" y="99" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="10" font-weight="700" fill="#6EE7B7">Postgres</text>
+    <rect x="296" y="86" width="84" height="19" rx="3" fill="#07221d" stroke="#10B981" stroke-opacity="0.45" stroke-width="0.8"/>
+    <text x="338" y="99" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="10" font-weight="700" fill="#6EE7B7">REST APIs</text>
+  </g>
+
+  <!-- ================= CARD 04: STEM EDUCATOR (AMBER) ================= -->
+  <g transform="translate(440,186)">
+    <rect width="396" height="114" rx="5" fill="url(#cardBgAmber)" stroke="#F59E0B" stroke-opacity="0.42" stroke-width="1"/>
+    <rect width="4" height="114" rx="2" fill="#F59E0B" filter="url(#glow)"/>
+    <circle cx="22" cy="22" r="3.5" fill="#F59E0B" filter="url(#glow)">
+      <animate attributeName="opacity" values="1;0.45;1" dur="2.6s" repeatCount="indefinite"/>
+    </circle>
+    <text x="34" y="26" font-family="'Consolas','Courier New',monospace" font-size="10.5" font-weight="700" fill="#FBBF24" letter-spacing="1.4">04 · PHYSICS MENTOR</text>
+    <rect x="286" y="12" width="96" height="20" rx="3" fill="#D97706" fill-opacity="0.22" stroke="#F59E0B" stroke-opacity="0.6" stroke-width="0.9"/>
+    <text x="334" y="25" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="9.5" font-weight="700" fill="#FDE68A" letter-spacing="0.8">CLASS 11 &amp; 12</text>
+
+    <text x="20" y="54" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Arial,sans-serif" font-size="16" font-weight="800" fill="#FFFFFF">First-Principles Educator</text>
+    <text x="20" y="75" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Arial,sans-serif" font-size="12" fill="#CBD5E1">Breaking down physics &amp; calculus intuitively</text>
+
+    <rect x="20" y="86" width="84" height="19" rx="3" fill="#241a08" stroke="#F59E0B" stroke-opacity="0.45" stroke-width="0.8"/>
+    <text x="62" y="99" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="10" font-weight="700" fill="#FDE68A">Mechanics</text>
+    <rect x="112" y="86" width="84" height="19" rx="3" fill="#241a08" stroke="#F59E0B" stroke-opacity="0.45" stroke-width="0.8"/>
+    <text x="154" y="99" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="10" font-weight="700" fill="#FDE68A">E&amp;M Physics</text>
+    <rect x="204" y="86" width="84" height="19" rx="3" fill="#241a08" stroke="#F59E0B" stroke-opacity="0.45" stroke-width="0.8"/>
+    <text x="246" y="99" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="10" font-weight="700" fill="#FDE68A">Calculus</text>
+    <rect x="296" y="86" width="84" height="19" rx="3" fill="#241a08" stroke="#F59E0B" stroke-opacity="0.45" stroke-width="0.8"/>
+    <text x="338" y="99" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="10" font-weight="700" fill="#FDE68A">Mentoring</text>
+  </g>
+
+  <!-- Bottom Telemetry Strip -->
+  <rect x="24" y="310" width="812" height="20" rx="3" fill="#0d0b1a" stroke="#7C3AED" stroke-opacity="0.32" stroke-width="0.8"/>
+  <text x="38" y="324" font-family="'Consolas','Courier New',monospace" font-size="10" font-weight="700" fill="#38BDF8">DEPLOYED:</text>
+  <text x="102" y="324" font-family="'Consolas','Courier New',monospace" font-size="10" fill="#E2E8F0">SANAIRO · ParkBay · VajraSense</text>
+  <text x="430" y="324" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="10" fill="#475569">|</text>
+  <text x="448" y="324" font-family="'Consolas','Courier New',monospace" font-size="10" font-weight="700" fill="#A855F7">ENGINE:</text>
+  <text x="498" y="324" font-family="'Consolas','Courier New',monospace" font-size="10" fill="#E2E8F0">Code → Test → Ship → Level Up</text>
+  <text x="824" y="324" text-anchor="end" font-family="'Consolas','Courier New',monospace" font-size="10" font-weight="700" fill="#10B981">● ONLINE</text>
+</svg>
