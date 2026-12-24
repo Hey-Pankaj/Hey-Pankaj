@@ -3,9 +3,9 @@
 <!-- ========================================================================= -->
 <div align="center">
 
-<!-- SECTION 01: REALISTIC SHADOW MONARCH HERO & SYSTEM INTERFACE -->
+<!-- SECTION 01: ANIMATED ANIME SHADOW MONARCH HERO & SYSTEM INTERFACE -->
 <p align="center">
-  <img src="assets/hero/hero-shadow-developer.jpg" width="900" alt="Shadow Monarch — Pankaj Rana"/>
+  <img src="assets/hero/hero-shadow-developer.gif" width="900" alt="Animated Shadow Monarch — Pankaj Rana (First-Principles Builder &amp; Physics Mentor)"/>
 </p>
 
 <p align="center">
