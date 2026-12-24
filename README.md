@@ -105,7 +105,7 @@
 <h2 align="center">[ 03 ] · FEATURED PROJECTS</h2>
 
 <p align="center">
-  <img src="svgs/dungeon-gate-registry.svg" width="860" alt="Dungeon Gate Registry — Featured Projects"/>
+  <img src="svgs/dungeon-gate-registry.svg" width="860" alt="Featured Projects"/>
 </p>
 
 <br/>
@@ -286,13 +286,13 @@ Domain-specific meteorological nowcasting and atmospheric diagnostic pipeline pr
 <table align="center" width="100%">
 <tr>
 <td width="33%" align="center" valign="middle">
-  <img src="assets/arsenal/arsenal-fullstack.jpg" width="100%" alt="Full-Stack Runestones"/>
+  <img src="assets/arsenal/arsenal-fullstack.jpg" width="100%" alt="Full-Stack Engineering"/>
 </td>
 <td width="33%" align="center" valign="middle">
-  <img src="assets/arsenal/arsenal-vision-ai.jpg" width="100%" alt="Applied AI &amp; Vision Matrix"/>
+  <img src="assets/arsenal/arsenal-vision-ai.jpg" width="100%" alt="Applied AI &amp; Computer Vision"/>
 </td>
 <td width="33%" align="center" valign="middle">
-  <img src="assets/arsenal/arsenal-cloud-iot.jpg" width="100%" alt="Cloud, DevOps &amp; Tooling Forge"/>
+  <img src="assets/arsenal/arsenal-cloud-iot.jpg" width="100%" alt="Cloud, DevOps &amp; Tooling"/>
 </td>
 </tr>
 </table>
@@ -338,11 +338,11 @@ Domain-specific meteorological nowcasting and atmospheric diagnostic pipeline pr
   <img src="svgs/shadow-divider.svg" width="860" alt=""/>
 </p>
 
-<!-- SECTION 05: THE SHADOW ARMY -->
-<h2 align="center">[ 05 ] · THE SHADOW ARMY — ENGINEERING ROLES</h2>
+<!-- SECTION 05: SHADOW COMMANDERS — ENGINEERING ROLES -->
+<h2 align="center">[ 05 ] · SHADOW COMMANDERS — ENGINEERING ROLES</h2>
 
 <p align="center">
-  <i>Six Shadow Commanders representing specialized engineering disciplines across shipped systems.</i>
+  <i>Six core engineering disciplines across shipped full-stack, AI/vision, database, and cloud projects.</i>
 </p>
 
 <table align="center" width="100%">
@@ -351,7 +351,7 @@ Domain-specific meteorological nowcasting and atmospheric diagnostic pipeline pr
   <img src="assets/shadow-army/igris-backend.jpg" width="100%" alt="Igris — Backend Engineering"/>
 </td>
 <td width="33%" align="center" valign="middle">
-  <img src="assets/shadow-army/iron-infra.jpg" width="100%" alt="Iron — Infrastructure &amp; DevOps"/>
+  <img src="assets/shadow-army/iron-infra.jpg" width="100%" alt="Iron — DevOps &amp; Infrastructure"/>
 </td>
 <td width="33%" align="center" valign="middle">
   <img src="assets/shadow-army/beru-glow.jpg" width="100%" alt="Beru — AI &amp; Computer Vision"/>
@@ -360,63 +360,63 @@ Domain-specific meteorological nowcasting and atmospheric diagnostic pipeline pr
 <tr>
 <td width="33%" valign="top">
   <div align="center">
-    <h4>IGRIS • Backend Commander</h4>
+    <h4>IGRIS • Backend Engineering</h4>
   </div>
   <p>
-    Disciplined and precise. Executes REST APIs, auth flows, and service logic across <b>Express.js</b>, <b>FastAPI</b>, and <b>Flask</b>.
+    Builds clean REST APIs, authentication flows, and server logic across <b>Express.js</b>, <b>FastAPI</b>, and <b>Flask</b>.
   </p>
 </td>
 <td width="33%" valign="top">
   <div align="center">
-    <h4>IRON • Infrastructure Vanguard</h4>
+    <h4>IRON • DevOps &amp; CI/CD</h4>
   </div>
   <p>
-    Indestructible shield. Guards <b>Git &amp; GitHub Actions</b> pipelines, <b>Docker</b> builds, dependency hygiene, and <b>Postman</b> API checks.
+    Maintains <b>Git &amp; GitHub Actions</b> workflows, <b>Docker</b> containers, dependency hygiene, and <b>Postman</b> API checks.
   </p>
 </td>
 <td width="33%" valign="top">
   <div align="center">
-    <h4>BERU • AI &amp; Vision Marshal</h4>
+    <h4>BERU • AI &amp; Computer Vision</h4>
   </div>
   <p>
-    Unrivaled speed and perception. Powers <b>OpenCV</b>, <b>InsightFace</b>, <b>ONNX Runtime</b>, and <b>VajraSense</b> ML pipelines—and hunts every bug.
+    Powers <b>OpenCV</b>, <b>InsightFace</b>, <b>ONNX Runtime</b>, and <b>VajraSense</b> ML pipelines alongside structured debugging.
   </p>
 </td>
 </tr>
 <tr>
 <td width="33%" align="center" valign="middle">
-  <img src="assets/shadow-army/tusk-frontend.jpg" width="100%" alt="Tusk — Frontend &amp; Arcane UI"/>
+  <img src="assets/shadow-army/tusk-frontend.jpg" width="100%" alt="Tusk — Frontend Engineering"/>
 </td>
 <td width="33%" align="center" valign="middle">
-  <img src="assets/shadow-army/tank-database.jpg" width="100%" alt="Tank — Databases &amp; Data Integrity"/>
+  <img src="assets/shadow-army/tank-database.jpg" width="100%" alt="Tank — Database Architecture"/>
 </td>
 <td width="33%" align="center" valign="middle">
-  <img src="assets/shadow-army/kaisel-cloud.jpg" width="100%" alt="Kaisel — Cloud Delivery &amp; Edge Scale"/>
+  <img src="assets/shadow-army/kaisel-cloud.jpg" width="100%" alt="Kaisel — Cloud &amp; Production Delivery"/>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
   <div align="center">
-    <h4>TUSK • Frontend Archmage</h4>
+    <h4>TUSK • Frontend Engineering</h4>
   </div>
   <p>
-    Channels the Orb of Avarice to craft responsive interfaces with <b>React</b>, <b>Next.js</b>, <b>TypeScript</b>, <b>Vite</b>, and <b>Tailwind CSS</b>.
+    Crafts responsive interfaces and design systems with <b>React</b>, <b>Next.js</b>, <b>TypeScript</b>, <b>Vite</b>, and <b>Tailwind CSS</b>.
   </p>
 </td>
 <td width="33%" valign="top">
   <div align="center">
-    <h4>TANK • Persistence Guardian</h4>
+    <h4>TANK • Database Architecture</h4>
   </div>
   <p>
-    Immovable shadow beast securing schemas and state integrity across <b>SQLite</b>, <b>MySQL</b>, <b>PostgreSQL</b>, <b>MongoDB</b>, and <b>Prisma / SQLAlchemy</b>.
+    Designs schemas, queries, and reliable data persistence across <b>SQLite</b>, <b>MySQL</b>, <b>PostgreSQL</b>, <b>MongoDB</b>, and <b>Prisma / SQLAlchemy</b>.
   </p>
 </td>
 <td width="33%" valign="top">
   <div align="center">
-    <h4>KAISEL • Cloud &amp; Sky Delivery</h4>
+    <h4>KAISEL • Cloud &amp; Production Delivery</h4>
   </div>
   <p>
-    Supersonic shadow wyvern launching cleared builds onto <b>Vercel</b> and live production gateways (<b>sanairo.com</b>, <b>ParkBay</b>, <b>VajraSense</b>).
+    Ships tested builds to production on <b>Vercel</b> and <b>Netlify</b> (<b>sanairo.com</b>, <b>ParkBay</b>, <b>VajraSense</b>, <b>MY-SYSTEM</b>).
   </p>
 </td>
 </tr>
@@ -474,7 +474,7 @@ Domain-specific meteorological nowcasting and atmospheric diagnostic pipeline pr
 <h3 align="center">Open to SWE / Full-Stack Internships, Technical Collaborations &amp; Startup Builds.</h3>
 
 <p align="center">
-  Explore live quests, XP progression, skill trees, and dungeon milestones inside <a href="https://github.com/Hey-Pankaj/My-System"><b>MY-SYSTEM</b></a> — or connect directly below.
+  Explore the 365-day engineering roadmap, daily progress tracking, skill tree, and shipped project milestones inside <a href="https://github.com/Hey-Pankaj/My-System"><b>MY-SYSTEM</b></a> — or connect directly below.
 </p>
 
 <p align="center">
