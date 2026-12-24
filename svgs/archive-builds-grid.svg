@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="236" viewBox="0 0 860 236" role="img" aria-labelledby="arcTitle arcDesc">
+  <title id="arcTitle">Collaborative &amp; Foundation Builds Showcase</title>
+  <desc id="arcDesc">Visual project cards for SaleSahara CRM, Dustbin Overflow Detector, DSA-CODES in C, and Message Board &amp; Lab Vault.</desc>
+  <defs>
+    <linearGradient id="arcBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070a18"/>
+      <stop offset="100%" stop-color="#090713"/>
+    </linearGradient>
+    <filter id="arcGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="860" height="236" rx="8" fill="#06080F"/>
+  <rect x="6" y="6" width="848" height="224" rx="6" fill="url(#arcBg)" stroke="#334155" stroke-width="1"/>
+
+  <text x="24" y="30" font-family="'Consolas', 'Courier New', monospace" font-size="11" font-weight="700" fill="#94A3B8" letter-spacing="1.4">[ ARCHIVE &amp; COLLABORATIVE BUILDS · GITHUB REPOSITORIES ]</text>
+  <line x1="20" y1="40" x2="840" y2="40" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- CARD 1: SaleSahara -->
+  <g transform="translate(22,52)">
+    <rect width="398" height="78" rx="5" fill="#0b1124" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
+    <rect width="4" height="78" rx="2" fill="#38BDF8"/>
+    <text x="16" y="24" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">SaleSahara (Team Capstone)</text>
+    <rect x="290" y="10" width="94" height="18" rx="3" fill="#07223a" stroke="#38BDF8" stroke-opacity="0.5"/>
+    <text x="337" y="22.5" text-anchor="middle" font-family="'Consolas', monospace" font-size="9.5" font-weight="700" fill="#7DD3FC">AI CRM</text>
+    <text x="16" y="45" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#CBD5E1">AI sales &amp; lead conversion platform co-built with contributors</text>
+    <text x="16" y="64" font-family="'Consolas', monospace" font-size="10" fill="#7DD3FC">React 19 · TypeScript · Express · MongoDB · FastAPI · CatBoost</text>
+  </g>
+
+  <!-- CARD 2: Dustbin Overflow Detector -->
+  <g transform="translate(440,52)">
+    <rect width="398" height="78" rx="5" fill="#130b22" stroke="#A855F7" stroke-opacity="0.45" stroke-width="1"/>
+    <rect width="4" height="78" rx="2" fill="#A855F7"/>
+    <text x="16" y="24" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">Dustbin Overflow Detector</text>
+    <rect x="290" y="10" width="94" height="18" rx="3" fill="#1f103d" stroke="#A855F7" stroke-opacity="0.5"/>
+    <text x="337" y="22.5" text-anchor="middle" font-family="'Consolas', monospace" font-size="9.5" font-weight="700" fill="#D8B4FE">VISION ML</text>
+    <text x="16" y="45" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#CBD5E1">Computer vision waste overflow classification notebook pipeline</text>
+    <text x="16" y="64" font-family="'Consolas', monospace" font-size="10" fill="#D8B4FE">Python · Jupyter · YOLOvx Object Detection</text>
+  </g>
+
+  <!-- CARD 3: DSA-CODES -->
+  <g transform="translate(22,142)">
+    <rect width="398" height="78" rx="5" fill="#071917" stroke="#10B981" stroke-opacity="0.45" stroke-width="1"/>
+    <rect width="4" height="78" rx="2" fill="#10B981"/>
+    <text x="16" y="24" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">DSA-CODES</text>
+    <rect x="290" y="10" width="94" height="18" rx="3" fill="#06362c" stroke="#10B981" stroke-opacity="0.5"/>
+    <text x="337" y="22.5" text-anchor="middle" font-family="'Consolas', monospace" font-size="9.5" font-weight="700" fill="#6EE7B7">ALGORITHMS</text>
+    <text x="16" y="45" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#CBD5E1">Core data structures &amp; sorting algorithm implementations from scratch</text>
+    <text x="16" y="64" font-family="'Consolas', monospace" font-size="10" fill="#6EE7B7">C · ADTs · Quick Sort · Selection · Insertion</text>
+  </g>
+
+  <!-- CARD 4: Message Board & Web Labs -->
+  <g transform="translate(440,142)">
+    <rect width="398" height="78" rx="5" fill="#171108" stroke="#F59E0B" stroke-opacity="0.45" stroke-width="1"/>
+    <rect width="4" height="78" rx="2" fill="#F59E0B"/>
+    <text x="16" y="24" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">Message Board &amp; Lab Vault</text>
+    <rect x="290" y="10" width="94" height="18" rx="3" fill="#332208" stroke="#F59E0B" stroke-opacity="0.5"/>
+    <text x="337" y="22.5" text-anchor="middle" font-family="'Consolas', monospace" font-size="9.5" font-weight="700" fill="#FDE68A">SANDBOXES</text>
+    <text x="16" y="45" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#CBD5E1">Exploratory builds covering smart contracts, containers &amp; web basics</text>
+    <text x="16" y="64" font-family="'Consolas', monospace" font-size="10" fill="#FDE68A">Solidity · Docker · HTML5 · CSS3 Labs</text>
+  </g>
+</svg>

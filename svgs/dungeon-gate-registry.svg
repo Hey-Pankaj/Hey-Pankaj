@@ -33,14 +33,14 @@
 
   <!-- Header Bar -->
   <polygon points="28,20 35,28 28,36 21,28" fill="#00D4FF" filter="url(#regGlow)"/>
-  <text x="45" y="32" font-family="'Consolas', 'Courier New', monospace" font-size="12" font-weight="700" fill="#E0F7FF" letter-spacing="2">[ DUNGEON GATE REGISTRY · MONITORED &amp; CLEARED REALMS ]</text>
-  <text x="832" y="32" text-anchor="end" font-family="'Consolas', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#10B981" letter-spacing="1.2">GATE TELEMETRY: ONLINE</text>
+  <text x="45" y="32" font-family="'Consolas', 'Courier New', monospace" font-size="12" font-weight="700" fill="#E0F7FF" letter-spacing="2">[ PROJECT PORTFOLIO REGISTRY · SHIPPED &amp; ACTIVE BUILDS ]</text>
+  <text x="832" y="32" text-anchor="end" font-family="'Consolas', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#10B981" letter-spacing="1.2">PORTFOLIO STATUS: ONLINE</text>
   <line x1="18" y1="45" x2="842" y2="45" stroke="url(#hdrBeam)" stroke-width="1"/>
 
   <!-- LEFT PANEL: CLEARED & ACTIVE DUNGEON GATES -->
   <rect x="22" y="56" width="400" height="284" fill="#030b1a" stroke="#0284C7" stroke-width="0.9" stroke-opacity="0.45"/>
   <rect x="22" y="56" width="400" height="24" fill="#071934"/>
-  <text x="34" y="72" font-family="'Consolas', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#38BDF8" letter-spacing="1.4">REGISTERED &amp; CLEARED DUNGEONS</text>
+  <text x="34" y="72" font-family="'Consolas', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#38BDF8" letter-spacing="1.4">SHIPPED &amp; PRODUCTION PROJECTS</text>
 
   <!-- Gate 01: SANAIRO (A-RANK Highlighted) -->
   <rect x="32" y="88" width="380" height="56" fill="#0d0b24" stroke="#A855F7" stroke-width="1.2"/>
@@ -84,7 +84,7 @@
   <!-- RIGHT PANEL: UPCOMING DUNGEON GATES -->
   <rect x="438" y="56" width="400" height="284" fill="#060816" stroke="#7C3AED" stroke-width="0.9" stroke-opacity="0.45"/>
   <rect x="438" y="56" width="400" height="24" fill="#150d2c"/>
-  <text x="450" y="72" font-family="'Consolas', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#C084FC" letter-spacing="1.4">UPCOMING DUNGEON GATES (ROADMAP)</text>
+  <text x="450" y="72" font-family="'Consolas', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#C084FC" letter-spacing="1.4">UPCOMING ENGINEERING ROADMAP</text>
 
   <!-- Gate 05: Booking Platform (A-RANK Highlighted) -->
   <rect x="448" y="88" width="380" height="58" fill="#0c0b20" stroke="#A855F7" stroke-width="1.1" stroke-dasharray="5 3"/>

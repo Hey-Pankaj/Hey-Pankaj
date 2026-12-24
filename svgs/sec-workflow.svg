@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="48" viewBox="0 0 900 48" role="img" aria-label="02B ENGINEERING WORKFLOW">
+  <defs>
+    <linearGradient id="secBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#071022"/>
+      <stop offset="50%" stop-color="#0e0b24"/>
+      <stop offset="100%" stop-color="#06080f"/>
+    </linearGradient>
+    <linearGradient id="secEdge" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00E5FF"/>
+      <stop offset="55%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0.25"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="48" rx="6" fill="#06080F"/>
+  <rect x="4" y="4" width="892" height="40" rx="5" fill="url(#secBg)" stroke="url(#secEdge)" stroke-width="1.1"/>
+  <rect x="4" y="4" width="5" height="40" rx="2" fill="#00E5FF"/>
+  <polygon points="28,17 35,24 28,31 21,24" fill="#A855F7"/>
+  <text x="48" y="29" font-family="'Consolas', 'Courier New', monospace" font-size="13.5" font-weight="700" fill="#FFFFFF" letter-spacing="1.8">[ 02B ] · ENGINEERING WORKFLOW</text>
+  <rect x="698" y="13" width="184" height="22" rx="3" fill="#09152b" stroke="#38BDF8" stroke-opacity="0.55"/>
+  <text x="790" y="28" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="10" font-weight="700" fill="#7DD3FC" letter-spacing="1">IDEA TO PRODUCTION</text>
+</svg>

@@ -1,85 +1,186 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="258" viewBox="0 0 860 258" role="img" aria-labelledby="archTitle archDesc">
-  <title id="archTitle">System Architecture Flows — Full-Stack and Computer Vision Pipelines</title>
-  <desc id="archDesc">Realistic data flow diagrams for Pankaj Rana's full-stack web apps (SANAIRO, ParkBay) and computer vision systems (SAMS, ParkBay Vision).</desc>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="392" viewBox="0 0 900 392" role="img" aria-labelledby="archTitle archDesc">
+  <title id="archTitle">System Architecture Flows — Full-Stack, AI Vision &amp; Cloud Delivery Pipelines</title>
+  <desc id="archDesc">Animated 3-track technical architecture diagram covering Full-Stack SaaS (MY-SYSTEM, SANAIRO, ParkBay), Applied AI and Computer Vision (SAMS, VajraSense), and CI/CD Edge Deployment.</desc>
   <defs>
     <linearGradient id="archBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0b0816"/>
-      <stop offset="50%" stop-color="#080c17"/>
-      <stop offset="100%" stop-color="#080808"/>
+      <stop offset="0%" stop-color="#070a18"/>
+      <stop offset="50%" stop-color="#0a0e20"/>
+      <stop offset="100%" stop-color="#060710"/>
     </linearGradient>
     <linearGradient id="sepLine" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#A855F7" stop-opacity="0"/>
-      <stop offset="30%" stop-color="#A855F7" stop-opacity="0.75"/>
-      <stop offset="70%" stop-color="#38BDF8" stop-opacity="0.75"/>
-      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#A855F7" stop-opacity="0.85"/>
+      <stop offset="70%" stop-color="#38BDF8" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
     </linearGradient>
+    <pattern id="archGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1E293B" stroke-width="0.6" stroke-opacity="0.4"/>
+    </pattern>
+    <filter id="pGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.4" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
     <marker id="arrV" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
-      <path d="M 0 1 L 10 5 L 0 9 z" fill="#A855F7"/>
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#A855F7"/>
     </marker>
     <marker id="arrC" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
-      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38BDF8"/>
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arrE" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#10B981"/>
     </marker>
   </defs>
 
-  <rect width="860" height="258" rx="8" fill="#080808"/>
-  <rect x="6" y="6" width="848" height="246" rx="6" fill="url(#archBg)" stroke="#38BDF8" stroke-width="0.9" stroke-opacity="0.32"/>
+  <rect width="900" height="392" rx="10" fill="#06080F"/>
+  <rect x="8" y="8" width="884" height="376" rx="8" fill="url(#archBg)" stroke="#38BDF8" stroke-width="1.2" stroke-opacity="0.45"/>
+  <rect x="8" y="8" width="884" height="376" rx="8" fill="url(#archGrid)"/>
+
+  <!-- Corner Brackets -->
+  <path d="M 8 28 V 8 H 30" fill="none" stroke="#A855F7" stroke-width="2.4" filter="url(#pGlow)"/>
+  <path d="M 870 8 H 892 V 28" fill="none" stroke="#38BDF8" stroke-width="2.4" filter="url(#pGlow)"/>
+  <path d="M 8 364 V 384 H 30" fill="none" stroke="#10B981" stroke-width="2.4" filter="url(#pGlow)"/>
+  <path d="M 870 384 H 892 V 364" fill="none" stroke="#10B981" stroke-width="2.4" filter="url(#pGlow)"/>
 
   <!-- Header -->
-  <text x="24" y="29" font-family="'Consolas', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#A855F7" letter-spacing="1.8">[ SYSTEM ARCHITECTURES · AS-BUILT DATA FLOWS ]</text>
-  <text x="836" y="29" text-anchor="end" font-family="'Consolas', 'Courier New', monospace" font-size="10.5" fill="#64748B" letter-spacing="1">VERIFIED PROJECT STACKS</text>
-  <line x1="18" y1="39" x2="842" y2="39" stroke="url(#sepLine)" stroke-width="1"/>
+  <rect x="10" y="10" width="880" height="36" rx="6" fill="#0b1024" fill-opacity="0.9"/>
+  <circle cx="28" cy="28" r="4" fill="#A855F7" filter="url(#pGlow)">
+    <animate attributeName="opacity" values="0.5;1;0.5" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="42" y="32" font-family="'Consolas', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#E9D5FF" letter-spacing="1.6">[ SYSTEM ARCHITECTURES · PRODUCTION DATA FLOWS ]</text>
+  <text x="872" y="32" text-anchor="end" font-family="'Consolas', 'Courier New', monospace" font-size="10.5" fill="#7DD3FC" letter-spacing="1">3 CORE ENGINEERING PIPELINES</text>
+  <line x1="18" y1="47" x2="882" y2="47" stroke="url(#sepLine)" stroke-width="1.1"/>
 
-  <!-- TRACK A: FULL-STACK WEB FLOW -->
-  <text x="24" y="60" font-family="'Consolas', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#C4B5FD" letter-spacing="1.2">TRACK A · FULL-STACK REQUEST PIPELINE (SANAIRO &amp; PARKBAY)</text>
+  <!-- ================= TRACK A: FULL-STACK SAAS ================= -->
+  <text x="26" y="70" font-family="'Consolas', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#C4B5FD" letter-spacing="1.2">TRACK 01 · FULL-STACK WEB PLATFORMS (MY-SYSTEM · SANAIRO · PARKBAY)</text>
 
-  <rect x="24" y="70" width="174" height="58" rx="4" fill="#110d24" stroke="#7C3AED" stroke-width="1.1"/>
-  <text x="36" y="92" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Client Interface</text>
-  <text x="36" y="112" font-family="'Consolas', 'Courier New', monospace" font-size="10.5" fill="#A78BFA">React / Vite / TS UI</text>
+  <rect x="26" y="80" width="182" height="64" rx="5" fill="#110c24" stroke="#7C3AED" stroke-width="1.2"/>
+  <rect x="26" y="80" width="4" height="64" rx="2" fill="#A855F7"/>
+  <text x="40" y="100" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="800" fill="#FFFFFF">Client UI &amp; State</text>
+  <text x="40" y="120" font-family="'Consolas', 'Courier New', monospace" font-size="10" fill="#C4B5FD">Next.js 15 · React 19</text>
+  <text x="40" y="135" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" fill="#94A3B8">TypeScript + Tailwind CSS</text>
 
-  <line x1="198" y1="99" x2="225" y2="99" stroke="#A855F7" stroke-width="1.5" marker-end="url(#arrV)"/>
+  <line x1="208" y1="112" x2="239" y2="112" stroke="#A855F7" stroke-width="1.6" marker-end="url(#arrV)"/>
+  <circle r="3" fill="#C084FC" filter="url(#pGlow)">
+    <animateMotion dur="1.6s" repeatCount="indefinite" path="M 208 112 L 239 112"/>
+  </circle>
 
-  <rect x="228" y="70" width="174" height="58" rx="4" fill="#110d24" stroke="#7C3AED" stroke-width="1.1"/>
-  <text x="240" y="92" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">API &amp; Validation</text>
-  <text x="240" y="112" font-family="'Consolas', 'Courier New', monospace" font-size="10.5" fill="#A78BFA">Express / Flask REST</text>
+  <rect x="242" y="80" width="182" height="64" rx="5" fill="#110c24" stroke="#7C3AED" stroke-width="1.2"/>
+  <rect x="242" y="80" width="4" height="64" rx="2" fill="#A855F7"/>
+  <text x="256" y="100" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="800" fill="#FFFFFF">Auth &amp; REST APIs</text>
+  <text x="256" y="120" font-family="'Consolas', 'Courier New', monospace" font-size="10" fill="#C4B5FD">Route Handlers · Express</text>
+  <text x="256" y="135" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" fill="#94A3B8">JWT / Bcrypt / Zod / Flask</text>
 
-  <line x1="402" y1="99" x2="429" y2="99" stroke="#A855F7" stroke-width="1.5" marker-end="url(#arrV)"/>
+  <line x1="424" y1="112" x2="455" y2="112" stroke="#A855F7" stroke-width="1.6" marker-end="url(#arrV)"/>
+  <circle r="3" fill="#C084FC" filter="url(#pGlow)">
+    <animateMotion dur="1.6s" begin="0.4s" repeatCount="indefinite" path="M 424 112 L 455 112"/>
+  </circle>
 
-  <rect x="432" y="70" width="174" height="58" rx="4" fill="#110d24" stroke="#7C3AED" stroke-width="1.1"/>
-  <text x="444" y="92" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Data Persistence</text>
-  <text x="444" y="112" font-family="'Consolas', 'Courier New', monospace" font-size="10.5" fill="#A78BFA">SQLite / MySQL ORM</text>
+  <rect x="458" y="80" width="182" height="64" rx="5" fill="#110c24" stroke="#7C3AED" stroke-width="1.2"/>
+  <rect x="458" y="80" width="4" height="64" rx="2" fill="#A855F7"/>
+  <text x="472" y="100" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="800" fill="#FFFFFF">ORM &amp; Schema</text>
+  <text x="472" y="120" font-family="'Consolas', 'Courier New', monospace" font-size="10" fill="#C4B5FD">Prisma · SQLAlchemy</text>
+  <text x="472" y="135" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" fill="#94A3B8">Neon Postgres / MySQL / SQLite</text>
 
-  <line x1="606" y1="99" x2="633" y2="99" stroke="#A855F7" stroke-width="1.5" marker-end="url(#arrV)"/>
+  <line x1="640" y1="112" x2="671" y2="112" stroke="#A855F7" stroke-width="1.6" marker-end="url(#arrV)"/>
+  <circle r="3" fill="#C084FC" filter="url(#pGlow)">
+    <animateMotion dur="1.6s" begin="0.8s" repeatCount="indefinite" path="M 640 112 L 671 112"/>
+  </circle>
 
-  <rect x="636" y="70" width="200" height="58" rx="4" fill="#15102d" stroke="#A855F7" stroke-width="1.2"/>
-  <text x="648" y="92" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">State Synchronization</text>
-  <text x="648" y="112" font-family="'Consolas', 'Courier New', monospace" font-size="10.5" fill="#E9D5FF">Learning Feed &amp; Parking</text>
+  <rect x="674" y="80" width="200" height="64" rx="5" fill="#17102f" stroke="#A855F7" stroke-width="1.4"/>
+  <rect x="674" y="80" width="4" height="64" rx="2" fill="#C084FC" filter="url(#pGlow)"/>
+  <text x="688" y="100" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="800" fill="#FFFFFF">Live App State</text>
+  <text x="688" y="120" font-family="'Consolas', 'Courier New', monospace" font-size="10" fill="#E9D5FF">365d Roadmap · Feed</text>
+  <text x="688" y="135" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" fill="#A78BFA">Automated Day Switch (IST)</text>
 
-  <!-- Subtle Horizontal Divider -->
-  <line x1="24" y1="146" x2="836" y2="146" stroke="#1E293B" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="26" y1="160" x2="874" y2="160" stroke="#1E293B" stroke-width="1" stroke-dasharray="4 4"/>
 
-  <!-- TRACK B: COMPUTER VISION PIPELINE -->
-  <text x="24" y="166" font-family="'Consolas', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#7DD3FC" letter-spacing="1.2">TRACK B · COMPUTER VISION &amp; BIOMETRIC PIPELINE (SAMS / ATTEDDEL)</text>
+  <!-- ================= TRACK B: AI & COMPUTER VISION ================= -->
+  <text x="26" y="182" font-family="'Consolas', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#7DD3FC" letter-spacing="1.2">TRACK 02 · APPLIED AI &amp; COMPUTER VISION PIPELINE (SAMS · VAJRASENSE)</text>
 
-  <rect x="24" y="176" width="174" height="58" rx="4" fill="#071324" stroke="#0284C7" stroke-width="1.1"/>
-  <text x="36" y="198" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Media Ingestion</text>
-  <text x="36" y="218" font-family="'Consolas', 'Courier New', monospace" font-size="10.5" fill="#7DD3FC">Camera / Photo Stream</text>
+  <rect x="26" y="192" width="182" height="64" rx="5" fill="#071324" stroke="#0284C7" stroke-width="1.2"/>
+  <rect x="26" y="192" width="4" height="64" rx="2" fill="#38BDF8"/>
+  <text x="40" y="212" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="800" fill="#FFFFFF">Signal Ingestion</text>
+  <text x="40" y="232" font-family="'Consolas', 'Courier New', monospace" font-size="10" fill="#7DD3FC">Camera · ERA5 + GFS</text>
+  <text x="40" y="247" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" fill="#94A3B8">Real-Time Frames &amp; Feeds</text>
 
-  <line x1="198" y1="205" x2="225" y2="205" stroke="#38BDF8" stroke-width="1.5" marker-end="url(#arrC)"/>
+  <line x1="208" y1="224" x2="239" y2="224" stroke="#38BDF8" stroke-width="1.6" marker-end="url(#arrC)"/>
+  <circle r="3" fill="#00E5FF" filter="url(#pGlow)">
+    <animateMotion dur="1.6s" begin="0.2s" repeatCount="indefinite" path="M 208 224 L 239 224"/>
+  </circle>
 
-  <rect x="228" y="176" width="174" height="58" rx="4" fill="#071324" stroke="#0284C7" stroke-width="1.1"/>
-  <text x="240" y="198" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">FastAPI &amp; Prep</text>
-  <text x="240" y="218" font-family="'Consolas', 'Courier New', monospace" font-size="10.5" fill="#7DD3FC">OpenCV &amp; Pose Checks</text>
+  <rect x="242" y="192" width="182" height="64" rx="5" fill="#071324" stroke="#0284C7" stroke-width="1.2"/>
+  <rect x="242" y="192" width="4" height="64" rx="2" fill="#38BDF8"/>
+  <text x="256" y="212" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="800" fill="#FFFFFF">Prep &amp; Features</text>
+  <text x="256" y="232" font-family="'Consolas', 'Courier New', monospace" font-size="10" fill="#7DD3FC">FastAPI · OpenCV</text>
+  <text x="256" y="247" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" fill="#94A3B8">Pose Checks &amp; Normalization</text>
 
-  <line x1="402" y1="205" x2="429" y2="205" stroke="#38BDF8" stroke-width="1.5" marker-end="url(#arrC)"/>
+  <line x1="424" y1="224" x2="455" y2="224" stroke="#38BDF8" stroke-width="1.6" marker-end="url(#arrC)"/>
+  <circle r="3" fill="#00E5FF" filter="url(#pGlow)">
+    <animateMotion dur="1.6s" begin="0.6s" repeatCount="indefinite" path="M 424 224 L 455 224"/>
+  </circle>
 
-  <rect x="432" y="176" width="174" height="58" rx="4" fill="#071324" stroke="#0284C7" stroke-width="1.1"/>
-  <text x="444" y="198" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">ONNX Embeddings</text>
-  <text x="444" y="218" font-family="'Consolas', 'Courier New', monospace" font-size="10.5" fill="#7DD3FC">SCRFD + ArcFace (512d)</text>
+  <rect x="458" y="192" width="182" height="64" rx="5" fill="#071324" stroke="#0284C7" stroke-width="1.2"/>
+  <rect x="458" y="192" width="4" height="64" rx="2" fill="#38BDF8"/>
+  <text x="472" y="212" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="800" fill="#FFFFFF">Model Inference</text>
+  <text x="472" y="232" font-family="'Consolas', 'Courier New', monospace" font-size="10" fill="#7DD3FC">SCRFD + ArcFace ONNX</text>
+  <text x="472" y="247" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" fill="#94A3B8">HistGradientBoosting + RF</text>
 
-  <line x1="606" y1="205" x2="633" y2="205" stroke="#38BDF8" stroke-width="1.5" marker-end="url(#arrC)"/>
+  <line x1="640" y1="224" x2="671" y2="224" stroke="#38BDF8" stroke-width="1.6" marker-end="url(#arrC)"/>
+  <circle r="3" fill="#00E5FF" filter="url(#pGlow)">
+    <animateMotion dur="1.6s" begin="1s" repeatCount="indefinite" path="M 640 224 L 671 224"/>
+  </circle>
 
-  <rect x="636" y="176" width="200" height="58" rx="4" fill="#081a30" stroke="#38BDF8" stroke-width="1.2"/>
-  <text x="648" y="198" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Verified Audit DB</text>
-  <text x="648" y="218" font-family="'Consolas', 'Courier New', monospace" font-size="10.5" fill="#BAE6FD">SQLite / PostgreSQL Log</text>
+  <rect x="674" y="192" width="200" height="64" rx="5" fill="#081c36" stroke="#38BDF8" stroke-width="1.4"/>
+  <rect x="674" y="192" width="4" height="64" rx="2" fill="#00E5FF" filter="url(#pGlow)"/>
+  <text x="688" y="212" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="800" fill="#FFFFFF">Actionable Output</text>
+  <text x="688" y="232" font-family="'Consolas', 'Courier New', monospace" font-size="10" fill="#BAE6FD">Verified Attendance</text>
+  <text x="688" y="247" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" fill="#7DD3FC">Storm Risk Alert Engine</text>
+
+  <line x1="26" y1="272" x2="874" y2="272" stroke="#1E293B" stroke-width="1" stroke-dasharray="4 4"/>
+
+  <!-- ================= TRACK C: DEVOPS & CLOUD DELIVERY ================= -->
+  <text x="26" y="294" font-family="'Consolas', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#6EE7B7" letter-spacing="1.2">TRACK 03 · VERIFICATION, CONTAINERIZATION &amp; EDGE DELIVERY</text>
+
+  <rect x="26" y="304" width="182" height="64" rx="5" fill="#061916" stroke="#10B981" stroke-width="1.2"/>
+  <rect x="26" y="304" width="4" height="64" rx="2" fill="#10B981"/>
+  <text x="40" y="324" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="800" fill="#FFFFFF">Source &amp; Review</text>
+  <text x="40" y="344" font-family="'Consolas', 'Courier New', monospace" font-size="10" fill="#6EE7B7">Git · GitHub Actions</text>
+  <text x="40" y="359" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" fill="#94A3B8">Clean Diffs &amp; Env Hygiene</text>
+
+  <line x1="208" y1="336" x2="239" y2="336" stroke="#10B981" stroke-width="1.6" marker-end="url(#arrE)"/>
+  <circle r="3" fill="#34D399" filter="url(#pGlow)">
+    <animateMotion dur="1.6s" begin="0.3s" repeatCount="indefinite" path="M 208 336 L 239 336"/>
+  </circle>
+
+  <rect x="242" y="304" width="182" height="64" rx="5" fill="#061916" stroke="#10B981" stroke-width="1.2"/>
+  <rect x="242" y="304" width="4" height="64" rx="2" fill="#10B981"/>
+  <text x="256" y="324" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="800" fill="#FFFFFF">Build &amp; Test Suite</text>
+  <text x="256" y="344" font-family="'Consolas', 'Courier New', monospace" font-size="10" fill="#6EE7B7">Vitest · tsc · Docker</text>
+  <text x="256" y="359" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" fill="#94A3B8">Deterministic Date &amp; API Tests</text>
+
+  <line x1="424" y1="336" x2="455" y2="336" stroke="#10B981" stroke-width="1.6" marker-end="url(#arrE)"/>
+  <circle r="3" fill="#34D399" filter="url(#pGlow)">
+    <animateMotion dur="1.6s" begin="0.7s" repeatCount="indefinite" path="M 424 336 L 455 336"/>
+  </circle>
+
+  <rect x="458" y="304" width="182" height="64" rx="5" fill="#061916" stroke="#10B981" stroke-width="1.2"/>
+  <rect x="458" y="304" width="4" height="64" rx="2" fill="#10B981"/>
+  <text x="472" y="324" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="800" fill="#FFFFFF">DB Migration</text>
+  <text x="472" y="344" font-family="'Consolas', 'Courier New', monospace" font-size="10" fill="#6EE7B7">Prisma Migrate Deploy</text>
+  <text x="472" y="359" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" fill="#94A3B8">Idempotent Seed Protection</text>
+
+  <line x1="640" y1="336" x2="671" y2="336" stroke="#10B981" stroke-width="1.6" marker-end="url(#arrE)"/>
+  <circle r="3" fill="#34D399" filter="url(#pGlow)">
+    <animateMotion dur="1.6s" begin="1.1s" repeatCount="indefinite" path="M 640 336 L 671 336"/>
+  </circle>
+
+  <rect x="674" y="304" width="200" height="64" rx="5" fill="#08241e" stroke="#10B981" stroke-width="1.4"/>
+  <rect x="674" y="304" width="4" height="64" rx="2" fill="#34D399" filter="url(#pGlow)"/>
+  <text x="688" y="324" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="800" fill="#FFFFFF">Live Edge Hosting</text>
+  <text x="688" y="344" font-family="'Consolas', 'Courier New', monospace" font-size="10" fill="#A7F3D0">Vercel · Netlify CDN</text>
+  <text x="688" y="359" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" fill="#6EE7B7">sanairo.com · heypankaj</text>
 </svg>
-

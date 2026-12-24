@@ -1,20 +1,15 @@
-
 <!-- ========================================================================= -->
 <!-- HEY-PANKAJ · SHADOW MONARCH DEVELOPER PROFILE (PANKAJ RANA)               -->
 <!-- ========================================================================= -->
 <div align="center">
 
-<!-- SECTION 01: DEVELOPER IDENTITY & HERO -->
+<!-- SECTION 01: REALISTIC SHADOW MONARCH HERO & SYSTEM INTERFACE -->
 <p align="center">
-  <img src="assets/hero/hero-shadow-developer.jpg" width="860" alt="Shadow Monarch Developer — Pankaj Rana"/>
+  <img src="assets/hero/hero-shadow-developer.jpg" width="900" alt="Shadow Monarch — Pankaj Rana"/>
 </p>
 
 <p align="center">
-  <img src="svgs/hero-interface.svg" width="860" alt="System Interface — Shadow Developer (Pankaj Rana)"/>
-</p>
-
-<p align="center">
-  <b>Computer Engineering Student &nbsp;·&nbsp; Full-Stack Developer &nbsp;·&nbsp; Builder &nbsp;·&nbsp; Tech Explorer &nbsp;·&nbsp; Aspiring Entrepreneur</b>
+  <img src="svgs/hero-interface.svg" width="900" alt="System Interface — Shadow Developer (Pankaj Rana)"/>
 </p>
 
 <p align="center">
@@ -27,112 +22,139 @@
   </a>
   &nbsp;
   <a href="https://sanairo.com" target="_blank">
-    <img src="https://img.shields.io/badge/Building-SANAIRO-A855F7?style=for-the-badge&logo=rocket&logoColor=white&labelColor=080808" alt="Live Build — SANAIRO"/>
+    <img src="https://img.shields.io/badge/Live-SANAIRO.com-A855F7?style=for-the-badge&logo=rocket&logoColor=white&labelColor=080808" alt="Live Build — SANAIRO"/>
   </a>
   &nbsp;
-  <a href="https://github.com/Hey-Pankaj/My-System" target="_blank">
-    <img src="https://img.shields.io/badge/OS-MY--SYSTEM-00E5FF?style=for-the-badge&logo=github&logoColor=080808&labelColor=080808" alt="MY-SYSTEM Progression OS"/>
+  <a href="https://heypankaj.netlify.app/" target="_blank">
+    <img src="https://img.shields.io/badge/App-MY--SYSTEM_Live-00E5FF?style=for-the-badge&logo=netlify&logoColor=080808&labelColor=080808" alt="MY-SYSTEM Live"/>
   </a>
 </p>
 
-<!-- PROMINENT MY-SYSTEM REDIRECT -->
 <p align="center">
   <a href="https://github.com/Hey-Pankaj/My-System" target="_blank">
-    <img src="svgs/btn-my-system.svg" width="860" alt="Enter MY-SYSTEM — Personal Developer Progression OS"/>
+    <img src="svgs/btn-my-system.svg" width="900" alt="Enter MY-SYSTEM — Personal Developer Progression OS"/>
   </a>
-  <br/>
-  <sub><i>All daily quests, XP progression, skill trees, and milestone trackers have migrated into <a href="https://github.com/Hey-Pankaj/My-System"><b>MY-SYSTEM</b></a>.</i></sub>
 </p>
 
 </div>
 
 <p align="center">
-  <img src="svgs/shadow-divider.svg" width="860" alt=""/>
+  <img src="svgs/shadow-divider.svg" width="900" alt=""/>
 </p>
 
-<!-- SECTION 02: DEVELOPER OVERVIEW & ACHIEVEMENTS -->
-<h2 align="center">[ 02 ] · INTRODUCING MYSELF — PANKAJ RANA</h2>
+<!-- SECTION 02: DEVELOPER ID & OVERVIEW (ID DISPLAYED DIRECTLY) -->
+<p align="center">
+  <img src="svgs/sec-identity.svg" width="900" alt="[ 02 ] · Developer ID &amp; Overview"/>
+</p>
+
+<table align="center" width="100%">
+<tr>
+<td width="64%" align="center" valign="middle">
+  <a href="https://github.com/Hey-Pankaj/My-System" target="_blank">
+    <img src="assets/hunter-system/developer-id-card.jpg" width="100%" alt="Shadow Developer ID Card — Pankaj Rana"/>
+  </a>
+  <br/><br/>
+  <a href="https://github.com/Hey-Pankaj/My-System" target="_blank">
+    <img src="svgs/shadow-id-shown.svg" width="100%" alt="Shadow Developer ID PR-0536 — Active"/>
+  </a>
+</td>
+<td width="36%" align="center" valign="middle">
+  <a href="https://github.com/Hey-Pankaj/My-System" target="_blank">
+    <img src="svgs/hunter-status.svg" width="100%" alt="System Notification — Player Status ID (Pankaj Rana)"/>
+  </a>
+</td>
+</tr>
+</table>
 
 <p align="center">
-  <b>Hey, I'm Pankaj Rana</b> (<code>@Hey-Pankaj</code>) — a <b>Computer Engineering student</b>, <b>full-stack builder</b>, and <b>Physics mentor</b>.<br/>
-  I love turning tough real-world problems into clean software, applied AI/vision tools, and live products people actually use.<br/>
-  <i>Right now I'm building <b>SANAIRO</b> &amp; <b>MY-SYSTEM</b> — leveling up through shipped code and first-principles thinking.</i>
+  <img src="svgs/developer-highlights.svg" width="900" alt="Introducing Myself — Pankaj Rana: SANAIRO, Applied AI, Full-Stack Systems &amp; Physics Mentoring"/>
 </p>
 
 <p align="center">
-  <img src="svgs/developer-highlights.svg" width="860" alt="Introducing Myself — Pankaj Rana: SANAIRO, Applied AI, Full-Stack Systems &amp; Physics Mentoring"/>
-</p>
-
-<p align="center">
-  <a href="https://sanairo.com" target="_blank"><img src="https://img.shields.io/badge/Live-SANAIRO.com-00E5FF?style=flat-square&logo=rocket&logoColor=080808&labelColor=0f172a" alt="SANAIRO Live"/></a>
+  <a href="https://github.com/Hey-Pankaj/My-System" target="_blank"><img src="https://img.shields.io/badge/OS-MY--SYSTEM-00E5FF?style=flat-square&logo=nextdotjs&logoColor=white&labelColor=0f172a" alt="MY-SYSTEM"/></a>
   &nbsp;
-  <a href="https://github.com/Hey-Pankaj/sams-PL" target="_blank"><img src="https://img.shields.io/badge/Vision_AI-SAMS_(_AttedDEL_)-A855F7?style=flat-square&logo=onnx&logoColor=white&labelColor=0f172a" alt="SAMS Vision AI"/></a>
+  <a href="https://sanairo.com" target="_blank"><img src="https://img.shields.io/badge/Live-SANAIRO.com-A855F7?style=flat-square&logo=rocket&logoColor=white&labelColor=0f172a" alt="SANAIRO Live"/></a>
+  &nbsp;
+  <a href="https://github.com/Hey-Pankaj/sams-PL" target="_blank"><img src="https://img.shields.io/badge/Vision_AI-SAMS_(_AttedDEL_)-7C3AED?style=flat-square&logo=onnx&logoColor=white&labelColor=0f172a" alt="SAMS Vision AI"/></a>
   &nbsp;
   <a href="https://parkbay-brown.vercel.app" target="_blank"><img src="https://img.shields.io/badge/Live-ParkBay-10B981?style=flat-square&logo=vercel&logoColor=white&labelColor=0f172a" alt="ParkBay Live"/></a>
   &nbsp;
   <a href="https://vajrasense-five.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Storm_ML-VajraSense-F59E0B?style=flat-square&logo=python&logoColor=white&labelColor=0f172a" alt="VajraSense Live"/></a>
 </p>
 
-<div align="center">
-<details>
-  <summary>
-    <img src="assets/hunter-system/developer-id-card.jpg" width="760" alt="Classified Shadow Developer ID — Click to Reveal"/>
-    <br/>
-    <img src="svgs/shadow-id-trigger.svg" width="760" alt="Developer ID Encrypted — Click to Show Animated System Status"/>
-  </summary>
-  <br/>
-  <p align="center">
-    <a href="https://github.com/Hey-Pankaj/My-System" target="_blank">
-      <img src="svgs/hunter-status.svg" width="640" alt="System Notification — Animated Hunter System Status"/>
-    </a>
-  </p>
-</details>
-</div>
-
-<br/>
-
-<h3 align="center">ENGINEERING WORKFLOW — FIRST PRINCIPLES TO PRODUCTION</h3>
-
 <p align="center">
-  <img src="svgs/dev-workflow-flowchart.svg" width="860" alt="Engineering Build &amp; Debug Flowchart"/>
+  <img src="svgs/shadow-divider.svg" width="900" alt=""/>
+</p>
+
+<!-- SECTION 02B: UPGRADED ENGINEERING WORKFLOW FLOWCHART -->
+<p align="center">
+  <img src="svgs/sec-workflow.svg" width="900" alt="[ 02B ] · Engineering Workflow"/>
 </p>
 
 <p align="center">
-  <img src="svgs/shadow-divider.svg" width="860" alt=""/>
+  <img src="svgs/dev-workflow-flowchart.svg" width="900" alt="Animated Engineering Workflow — First Principles to Production"/>
 </p>
 
-<!-- SECTION 03: FEATURED PROJECTS -->
-<h2 align="center">[ 03 ] · FEATURED PROJECTS</h2>
+<p align="center">
+  <img src="svgs/shadow-divider.svg" width="900" alt=""/>
+</p>
+
+<!-- SECTION 03: IMAGE-FIRST FEATURED PROJECTS & SYSTEM PIPELINES -->
+<p align="center">
+  <img src="svgs/sec-projects.svg" width="900" alt="[ 03 ] · Featured Projects &amp; Architecture"/>
+</p>
 
 <p align="center">
-  <img src="svgs/dungeon-gate-registry.svg" width="860" alt="Featured Projects"/>
+  <img src="svgs/dungeon-gate-registry.svg" width="900" alt="Featured Project Portfolio Registry"/>
 </p>
 
 <br/>
 
-<!-- SANAIRO -->
+<!-- MY-SYSTEM & SANAIRO -->
 <table align="center" width="100%">
 <tr>
-<td width="52%" align="center" valign="middle">
+<td width="50%" align="center" valign="middle">
+  <a href="https://github.com/Hey-Pankaj/My-System" target="_blank">
+    <img src="svgs/mysystem-showcase.svg" width="100%" alt="MY-SYSTEM 365-Day Engineering Workspace"/>
+  </a>
+</td>
+<td width="50%" align="center" valign="middle">
   <a href="https://sanairo.com" target="_blank">
     <img src="assets/projects/quest-sanairo.png" width="100%" alt="SANAIRO Productive Social Platform"/>
   </a>
 </td>
-<td width="48%" valign="top">
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-### `01` • SANAIRO
-<img src="svgs/rank-badge-a-active.svg" width="286" alt="Active Production Platform"/>
+#### `01` • MY-SYSTEM
+<img src="svgs/rank-badge-a-active.svg" width="240" alt="Active Full-Stack Platform"/>
 
-**Social Media Where People Learn** — a productive social ecosystem built to replace mindless doomscrolling with high-signal learning feeds, conceptual breakdowns, and peer collaboration.
+365-day AI Systems Engineering study &amp; portfolio OS with automatic `00:00 IST` daily switching, skill tree, project tracker, and Neon PostgreSQL persistence.
 
-- **Stack**: `React` • `TypeScript` • `Vite` • `Express / Node.js` • `SQLite`
+<p align="left">
+  <a href="https://github.com/Hey-Pankaj/My-System" target="_blank">
+    <img src="svgs/btn-gate-mysystem.svg" width="196" alt="Inspect Repo — My-System"/>
+  </a>
+  &nbsp;
+  <a href="https://heypankaj.netlify.app/" target="_blank">
+    <img src="svgs/btn-gate-mysystem-live.svg" width="196" alt="Live App — heypankaj.netlify.app"/>
+  </a>
+</p>
+
+</td>
+<td width="50%" valign="top">
+
+#### `02` • SANAIRO
+<img src="svgs/rank-badge-a-active.svg" width="240" alt="Active Production Platform"/>
+
+Productive social learning platform replacing mindless scrolling with high-signal feeds, conceptual breakdowns, and peer collaboration.
 
 <p align="left">
   <a href="https://sanairo.com" target="_blank">
-    <img src="svgs/btn-gate-sanairo.svg" width="240" alt="Live — sanairo.com"/>
+    <img src="svgs/btn-gate-sanairo.svg" width="210" alt="Live — sanairo.com"/>
   </a>
 </p>
-<sub>Live production platform (source repository is private).</sub>
 
 </td>
 </tr>
@@ -157,12 +179,10 @@
 <tr>
 <td width="50%" valign="top">
 
-#### `02` • ParkBay
-<img src="svgs/rank-badge-b-cleared.svg" width="220" alt="Shipped Full-Stack Build"/>
+#### `03` • ParkBay
+<img src="svgs/rank-badge-b-cleared.svg" width="210" alt="Shipped Full-Stack Build"/>
 
-Smart urban parking &amp; reservation platform featuring block-level bay availability maps, timed bookings, automated billing, ANPR barrier workflows, and driver/admin panels.
-
-- **Stack**: `React 18` • `Vite` • `Tailwind CSS` • `Python` • `Flask` • `SQLAlchemy` • `MySQL / SQLite` • `Docker`
+Smart urban parking &amp; reservation platform featuring live bay maps, timed bookings, automated billing, and ANPR workflows (`Flask · MySQL · React`).
 
 <p align="left">
   <a href="https://github.com/Hey-Pankaj/parkbay" target="_blank">
@@ -177,16 +197,14 @@ Smart urban parking &amp; reservation platform featuring block-level bay availab
 </td>
 <td width="50%" valign="top">
 
-#### `03` • SAMS (`AttedDEL`)
-<img src="svgs/rank-badge-b-cleared.svg" width="220" alt="Shipped Computer Vision Build"/>
+#### `04` • SAMS (`AttedDEL`)
+<img src="svgs/rank-badge-b-cleared.svg" width="210" alt="Shipped Computer Vision Build"/>
 
-Attendance workspace for faculty &amp; admins integrating class schedules, roster management, anonymized face detection, and live camera/photo recognition (`joyson` branch, co-built with `Joyson01`).
-
-- **Stack**: `React 18` • `TypeScript` • `Vite` • `Tailwind CSS` • `FastAPI` • `SQLAlchemy` • `SQLite / PostgreSQL` • `InsightFace (SCRFD + ArcFace)` • `ONNX Runtime` • `OpenCV`
+Biometric faculty attendance platform combining class schedules, OpenCV + `InsightFace` (SCRFD + ArcFace) recognition, and `FastAPI` (`joyson` branch, co-built with `Joyson01`).
 
 <p align="left">
   <a href="https://github.com/Hey-Pankaj/sams-PL" target="_blank">
-    <img src="svgs/btn-gate-sams.svg" width="220" alt="Inspect Repo — sams-PL"/>
+    <img src="svgs/btn-gate-sams.svg" width="210" alt="Inspect Repo — sams-PL"/>
   </a>
 </p>
 
@@ -206,12 +224,10 @@ Attendance workspace for faculty &amp; admins integrating class schedules, roste
 </td>
 <td width="48%" valign="top">
 
-### `04` • वज्रSense (`VajraSense`)
-<img src="svgs/rank-badge-b-cleared.svg" width="220" alt="Shipped ML Capstone"/>
+#### `05` • वज्रSense (`VajraSense`)
+<img src="svgs/rank-badge-b-cleared.svg" width="210" alt="Shipped ML Capstone"/>
 
-Domain-specific meteorological nowcasting and atmospheric diagnostic pipeline predicting thunderstorm &amp; lightning risk for Mumbai using ERA5 + GFS atmospheric feeds (`SEMV-Capstone`).
-
-- **Stack**: `Python` • `Random Forest` • `HistGradientBoosting` • `Fuzzy Logic` • `Open-Meteo` • `Docker` • `Vercel`
+Meteorological nowcasting pipeline predicting thunderstorm &amp; lightning risk for Mumbai using `ERA5 + GFS` atmospheric feeds, `Random Forest`, `HistGradientBoosting`, and `Docker`.
 
 <p align="left">
   <a href="https://github.com/Hey-Pankaj/SEMV-Capstone" target="_blank">
@@ -227,60 +243,47 @@ Domain-specific meteorological nowcasting and atmospheric diagnostic pipeline pr
 </tr>
 </table>
 
-<h3 align="center">AS-BUILT SYSTEM PIPELINES — ARCHITECTURE FLOW</h3>
+<br/>
 
+<!-- ARCHIVE VISUAL SHOWCASE -->
 <p align="center">
-  <img src="svgs/system-architecture-flow.svg" width="860" alt="Verified Full-Stack and Computer Vision System Architecture Flows"/>
+  <img src="svgs/rank-badge-c-cleared.svg" width="242" alt="Archive &amp; Foundation Projects"/>
 </p>
 
 <p align="center">
-  <img src="svgs/rank-badge-c-cleared.svg" width="242" alt="Archive Projects"/>
-</p>
-
-<!-- ARCHIVE & COLLABORATIVE BUILDS -->
-<table align="center" width="100%">
-<tr>
-<td width="50%" valign="top">
-  <b><a href="https://github.com/Hey-Pankaj/SaleSahara" target="_blank">▸ SaleSahara (Team Capstone)</a></b><br/>
-  <sub>AI sales &amp; lead conversion CRM platform co-built with contributors using <code>React 19</code>, <code>TypeScript</code>, <code>Express</code>, <code>MongoDB</code>, <code>FastAPI</code>, and <code>CatBoost</code>.</sub>
-</td>
-<td width="50%" valign="top">
-  <b><a href="https://github.com/Hey-Pankaj/DUSTBIN-OVERFLOW-DETECTOR-" target="_blank">▸ Dustbin Overflow Detector</a></b><br/>
-  <sub>Computer vision overflow detection training notebook (<code>ModelTraining.ipynb</code>) built with a <code>YOLOvx</code> model.</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-  <b><a href="https://github.com/Hey-Pankaj/DSA-CODES" target="_blank">▸ DSA-CODES</a></b><br/>
-  <sub>Foundational data structures &amp; sorting algorithm implementations written in <code>C</code> (ADTs, Insertion, Selection, Quick Sort).</sub>
-</td>
-<td width="50%" valign="top">
-  <b><a href="https://github.com/Hey-Pankaj/message-board" target="_blank">▸ Message Board &amp; Lab Vault</a></b><br/>
-  <sub>Exploration builds including <code>Solidity</code> smart contracts (<code>message-board</code>), <code>Docker-</code> containers, and foundational <code>HTML</code> labs (<code>WEB-DEVELOPMENT-CODES</code>).</sub>
-</td>
-</tr>
-<tr>
-<td colspan="2" align="center">
-  <a href="https://github.com/Hey-Pankaj?tab=repositories" target="_blank">
-    <b>[ EXPLORE ALL 26 PUBLIC REPOSITORIES ON GITHUB &rarr; ]</b>
-  </a>
-</td>
-</tr>
-</table>
-
-<p align="center">
-  <img src="svgs/shadow-divider.svg" width="860" alt=""/>
-</p>
-
-<!-- SECTION 04: TECHNICAL SKILLS -->
-<h2 align="center">[ 04 ] · TECHNICAL SKILLS</h2>
-
-<p align="center">
-  <i>Technologies grouped strictly by verified project implementations and active exploration.</i>
+  <img src="svgs/archive-builds-grid.svg" width="900" alt="Collaborative &amp; Foundation GitHub Builds"/>
 </p>
 
 <p align="center">
-  <img src="svgs/technical-arsenal.svg" width="860" alt="Technical Arsenal &amp; Skill Inventory"/>
+  <a href="https://github.com/Hey-Pankaj/SaleSahara" target="_blank"><img src="https://img.shields.io/badge/Repo-SaleSahara-38BDF8?style=flat-square&logo=github&logoColor=white&labelColor=0b1124" alt="SaleSahara"/></a>
+  &nbsp;
+  <a href="https://github.com/Hey-Pankaj/DUSTBIN-OVERFLOW-DETECTOR-" target="_blank"><img src="https://img.shields.io/badge/Repo-Dustbin_YOLO-A855F7?style=flat-square&logo=github&logoColor=white&labelColor=0b1124" alt="Dustbin Overflow Detector"/></a>
+  &nbsp;
+  <a href="https://github.com/Hey-Pankaj/DSA-CODES" target="_blank"><img src="https://img.shields.io/badge/Repo-DSA--CODES-10B981?style=flat-square&logo=github&logoColor=white&labelColor=0b1124" alt="DSA-CODES"/></a>
+  &nbsp;
+  <a href="https://github.com/Hey-Pankaj/message-board" target="_blank"><img src="https://img.shields.io/badge/Repo-Message_Board-F59E0B?style=flat-square&logo=github&logoColor=white&labelColor=0b1124" alt="Message Board"/></a>
+  &nbsp;
+  <a href="https://github.com/Hey-Pankaj?tab=repositories" target="_blank"><img src="https://img.shields.io/badge/Explore-All_Repositories-00E5FF?style=flat-square&logo=github&logoColor=080808&labelColor=0f172a" alt="All Repositories"/></a>
+</p>
+
+<br/>
+
+<!-- UPGRADED 3-LANE SYSTEM ARCHITECTURE FLOWCHART -->
+<p align="center">
+  <img src="svgs/system-architecture-flow.svg" width="900" alt="Production System Architectures — Full-Stack, AI Vision &amp; Cloud Delivery"/>
+</p>
+
+<p align="center">
+  <img src="svgs/shadow-divider.svg" width="900" alt=""/>
+</p>
+
+<!-- SECTION 04: IMAGE-BASED TECHNICAL ARSENAL -->
+<p align="center">
+  <img src="svgs/sec-skills.svg" width="900" alt="[ 04 ] · Technical Arsenal &amp; Stack"/>
+</p>
+
+<p align="center">
+  <img src="svgs/technical-arsenal.svg" width="900" alt="Technical Arsenal &amp; Skill Inventory"/>
 </p>
 
 <table align="center" width="100%">
@@ -293,31 +296,6 @@ Domain-specific meteorological nowcasting and atmospheric diagnostic pipeline pr
 </td>
 <td width="33%" align="center" valign="middle">
   <img src="assets/arsenal/arsenal-cloud-iot.jpg" width="100%" alt="Cloud, DevOps &amp; Tooling"/>
-</td>
-</tr>
-</table>
-
-<table align="center" width="100%">
-<tr>
-<td width="50%" valign="top">
-  <div align="center">
-    <h4>◈ LANGUAGES, FRONTEND &amp; BACKEND</h4>
-    <sub><b>Application Stack</b></sub>
-  </div>
-  <hr/>
-  <p><b>Programming Languages:</b> <code>Python</code> <code>TypeScript</code> <code>JavaScript</code> <code>C</code> <code>C++</code> <code>SQL</code></p>
-  <p><b>Frontend:</b> <code>React</code> <code>Vite</code> <code>Tailwind CSS</code> <code>HTML5</code> <code>CSS3</code></p>
-  <p><b>Backend:</b> <code>Node.js</code> <code>Express.js</code> <code>FastAPI</code> <code>Flask</code> <code>REST APIs</code></p>
-</td>
-<td width="50%" valign="top">
-  <div align="center">
-    <h4>◈ DATABASES, TOOLS &amp; EXPLORING</h4>
-    <sub><b>Data, Vision, Platforms &amp; Growth</b></sub>
-  </div>
-  <hr/>
-  <p><b>Databases:</b> <code>SQLite</code> <code>MySQL</code> <code>PostgreSQL</code> <code>MongoDB</code> <code>SQLAlchemy</code></p>
-  <p><b>AI, Vision &amp; Tools:</b> <code>OpenCV</code> <code>InsightFace</code> <code>ONNX Runtime</code> <code>YOLOvx</code> <code>Docker</code> <code>Git</code> <code>GitHub Actions</code> <code>Postman</code> <code>Figma</code> <code>Vercel</code></p>
-  <p><b>Currently Exploring:</b> <code>Next.js</code> <code>YOLOv11</code> <code>Distributed Systems</code> <code>.NET</code> <code>Solidity</code></p>
 </td>
 </tr>
 </table>
@@ -335,14 +313,16 @@ Domain-specific meteorological nowcasting and atmospheric diagnostic pipeline pr
 </p>
 
 <p align="center">
-  <img src="svgs/shadow-divider.svg" width="860" alt=""/>
+  <img src="svgs/shadow-divider.svg" width="900" alt=""/>
 </p>
 
 <!-- SECTION 05: SHADOW COMMANDERS — ENGINEERING ROLES -->
-<h2 align="center">[ 05 ] · SHADOW COMMANDERS — ENGINEERING ROLES</h2>
+<p align="center">
+  <img src="svgs/sec-commanders.svg" width="900" alt="[ 05 ] · Shadow Commanders — Engineering Roles"/>
+</p>
 
 <p align="center">
-  <i>Six core engineering disciplines across shipped full-stack, AI/vision, database, and cloud projects.</i>
+  <img src="assets/shadow-army/shadow-legion-summon.jpg" width="900" alt="Shadow Monarch &amp; Shadow Commanders Engineering Formation"/>
 </p>
 
 <table align="center" width="100%">
@@ -358,29 +338,17 @@ Domain-specific meteorological nowcasting and atmospheric diagnostic pipeline pr
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-  <div align="center">
-    <h4>IGRIS • Backend Engineering</h4>
-  </div>
-  <p>
-    Builds clean REST APIs, authentication flows, and server logic across <b>Express.js</b>, <b>FastAPI</b>, and <b>Flask</b>.
-  </p>
+<td width="33%" align="center" valign="top">
+  <b>IGRIS • Backend Engineering</b><br/>
+  <sub><code>Express.js</code> · <code>FastAPI</code> · <code>Flask</code> · REST &amp; Auth</sub>
 </td>
-<td width="33%" valign="top">
-  <div align="center">
-    <h4>IRON • DevOps &amp; CI/CD</h4>
-  </div>
-  <p>
-    Maintains <b>Git &amp; GitHub Actions</b> workflows, <b>Docker</b> containers, dependency hygiene, and <b>Postman</b> API checks.
-  </p>
+<td width="33%" align="center" valign="top">
+  <b>IRON • DevOps &amp; CI/CD</b><br/>
+  <sub><code>GitHub Actions</code> · <code>Docker</code> · <code>Vitest</code> · <code>Postman</code></sub>
 </td>
-<td width="33%" valign="top">
-  <div align="center">
-    <h4>BERU • AI &amp; Computer Vision</h4>
-  </div>
-  <p>
-    Powers <b>OpenCV</b>, <b>InsightFace</b>, <b>ONNX Runtime</b>, and <b>VajraSense</b> ML pipelines alongside structured debugging.
-  </p>
+<td width="33%" align="center" valign="top">
+  <b>BERU • AI &amp; Computer Vision</b><br/>
+  <sub><code>OpenCV</code> · <code>InsightFace</code> · <code>ONNX</code> · <code>VajraSense</code></sub>
 </td>
 </tr>
 <tr>
@@ -395,39 +363,29 @@ Domain-specific meteorological nowcasting and atmospheric diagnostic pipeline pr
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-  <div align="center">
-    <h4>TUSK • Frontend Engineering</h4>
-  </div>
-  <p>
-    Crafts responsive interfaces and design systems with <b>React</b>, <b>Next.js</b>, <b>TypeScript</b>, <b>Vite</b>, and <b>Tailwind CSS</b>.
-  </p>
+<td width="33%" align="center" valign="top">
+  <b>TUSK • Frontend Engineering</b><br/>
+  <sub><code>React</code> · <code>Next.js</code> · <code>TypeScript</code> · <code>Tailwind</code></sub>
 </td>
-<td width="33%" valign="top">
-  <div align="center">
-    <h4>TANK • Database Architecture</h4>
-  </div>
-  <p>
-    Designs schemas, queries, and reliable data persistence across <b>SQLite</b>, <b>MySQL</b>, <b>PostgreSQL</b>, <b>MongoDB</b>, and <b>Prisma / SQLAlchemy</b>.
-  </p>
+<td width="33%" align="center" valign="top">
+  <b>TANK • Database Architecture</b><br/>
+  <sub><code>PostgreSQL</code> · <code>MySQL</code> · <code>SQLite</code> · <code>Prisma</code></sub>
 </td>
-<td width="33%" valign="top">
-  <div align="center">
-    <h4>KAISEL • Cloud &amp; Production Delivery</h4>
-  </div>
-  <p>
-    Ships tested builds to production on <b>Vercel</b> and <b>Netlify</b> (<b>sanairo.com</b>, <b>ParkBay</b>, <b>VajraSense</b>, <b>MY-SYSTEM</b>).
-  </p>
+<td width="33%" align="center" valign="top">
+  <b>KAISEL • Cloud &amp; Delivery</b><br/>
+  <sub><code>Vercel</code> · <code>Netlify</code> · <code>Neon</code> · Production Releases</sub>
 </td>
 </tr>
 </table>
 
 <p align="center">
-  <img src="svgs/shadow-divider.svg" width="860" alt=""/>
+  <img src="svgs/shadow-divider.svg" width="900" alt=""/>
 </p>
 
-<!-- SECTION 06: GITHUB TELEMETRY -->
-<h2 align="center">[ 06 ] · GITHUB PROGRESSION &amp; TELEMETRY</h2>
+<!-- SECTION 06: GITHUB ANALYTICS & ACTIVITY -->
+<p align="center">
+  <img src="svgs/sec-github.svg" width="900" alt="[ 06 ] · GitHub Analytics &amp; Activity"/>
+</p>
 
 <p align="center">
   <a href="https://github.com/Hey-Pankaj" target="_blank">
@@ -451,30 +409,26 @@ Domain-specific meteorological nowcasting and atmospheric diagnostic pipeline pr
 </table>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Hey-Pankaj/Hey-Pankaj/output/github-snake-solo.svg" width="860" alt="Solo Leveling Shadow Snake Contribution Graph"/>
+  <img src="https://raw.githubusercontent.com/Hey-Pankaj/Hey-Pankaj/output/github-snake-solo.svg" width="900" alt="Solo Leveling Shadow Snake Contribution Graph"/>
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Hey-Pankaj/Hey-Pankaj/output/pacman-solo.svg" width="860" alt="Solo Leveling Shadow Pacman Contribution Graph"/>
+  <img src="https://raw.githubusercontent.com/Hey-Pankaj/Hey-Pankaj/output/pacman-solo.svg" width="900" alt="Solo Leveling Shadow Pacman Contribution Graph"/>
 </p>
 
 <p align="center">
-  <img src="svgs/shadow-divider.svg" width="860" alt=""/>
+  <img src="svgs/shadow-divider.svg" width="900" alt=""/>
 </p>
 
-<!-- SECTION 07: CONTACT & MY-SYSTEM -->
-<h2 align="center">[ 07 ] · CONNECT &amp; EXPLORE MY-SYSTEM</h2>
+<!-- SECTION 07: CONNECT & CLOSING DIMENSIONAL PORTAL -->
+<p align="center">
+  <img src="svgs/sec-connect.svg" width="900" alt="[ 07 ] · Connect &amp; Enter MY-SYSTEM"/>
+</p>
 
 <div align="center">
 
 <p align="center">
-  <img src="assets/decorations/monarch-gate.jpg" width="860" alt="Shadow Developer at the Dimensional Gate"/>
-</p>
-
-<h3 align="center">Open to SWE / Full-Stack Internships, Technical Collaborations &amp; Startup Builds.</h3>
-
-<p align="center">
-  Explore the 365-day engineering roadmap, daily progress tracking, skill tree, and shipped project milestones inside <a href="https://github.com/Hey-Pankaj/My-System"><b>MY-SYSTEM</b></a> — or connect directly below.
+  <img src="assets/decorations/monarch-gate.jpg" width="900" alt="Realistic Shadow Monarch at the Dimensional Gate"/>
 </p>
 
 <p align="center">
