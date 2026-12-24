@@ -131,7 +131,7 @@
     <text x="14" y="54" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">Implement Stack</text>
     <text x="14" y="73" font-family="'Segoe UI', Arial, sans-serif" font-size="11" fill="#CBD5E1">Full-Stack, API &amp; AI</text>
     <rect x="14" y="81" width="126" height="15" rx="3" fill="#062238"/>
-    <text x="77" y="92" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="9" fill="#E0F7FF">Next.js · FastAPI · ML</text>
+    <text x="77" y="92" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="9" fill="#E0F7FF">Next · FastAPI · ML</text>
   </g>
 
   <!-- CONNECTOR 3 -> DIAMOND -->
@@ -175,18 +175,18 @@
   <text x="661" y="213" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#FDA4AF">NO</text>
 
   <!-- STAGE 05: TRACE & REFACTOR -->
-  <g transform="translate(522,236)">
-    <rect width="232" height="72" rx="6" fill="#1a0918" stroke="#FB7185" stroke-width="1.3"/>
+  <g transform="translate(510,236)">
+    <rect width="256" height="72" rx="6" fill="#1a0918" stroke="#FB7185" stroke-width="1.3"/>
     <rect width="4" height="72" rx="2" fill="#FB7185" filter="url(#wfGlow)"/>
     <text x="16" y="22" font-family="'Consolas', 'Courier New', monospace" font-size="10" font-weight="700" fill="#FB7185" letter-spacing="1.1">ROOT-CAUSE DEBUG LOOP</text>
     <text x="16" y="42" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="800" fill="#FFFFFF">Trace Logs, Patch &amp; Harden</text>
-    <text x="16" y="59" font-family="'Consolas', 'Courier New', monospace" font-size="10" fill="#FBCFE8">Add regression tests &amp; re-verify build</text>
+    <text x="16" y="59" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" fill="#FBCFE8">Fix root cause &amp; re-run tests</text>
   </g>
 
   <!-- Return Arrow: Debug Node -> Build Node -->
-  <path d="M 522 272 L 471 272 L 471 186" fill="none" stroke="#A855F7" stroke-width="1.7" stroke-dasharray="5 3" marker-end="url(#arrPurple)"/>
+  <path d="M 510 272 L 471 272 L 471 186" fill="none" stroke="#A855F7" stroke-width="1.7" stroke-dasharray="5 3" marker-end="url(#arrPurple)"/>
   <circle r="3" fill="#C084FC" filter="url(#wfGlow)">
-    <animateMotion dur="2.2s" repeatCount="indefinite" path="M 522 272 L 471 272 L 471 186"/>
+    <animateMotion dur="2.2s" repeatCount="indefinite" path="M 510 272 L 471 272 L 471 186"/>
   </circle>
   <rect x="406" y="226" width="60" height="17" rx="3" fill="#1d0d35" stroke="#A855F7" stroke-width="0.9"/>
   <text x="436" y="238" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#E9D5FF">REBUILD</text>
@@ -197,8 +197,8 @@
     <animateMotion dur="5s" repeatCount="indefinite" path="M 805 182 L 805 342 L 103 342 L 103 186"/>
   </circle>
 
-  <rect x="260" y="328" width="380" height="28" rx="4" fill="#091522" stroke="#10B981" stroke-width="1" stroke-opacity="0.7"/>
-  <text x="450" y="346" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#A7F3D0" letter-spacing="0.8">USER FEEDBACK + METRICS + MY-SYSTEM DAILY LOGS ➔ NEXT ITERATION</text>
+  <rect x="195" y="328" width="510" height="28" rx="4" fill="#081421" stroke="#10B981" stroke-width="1.1" stroke-opacity="0.85"/>
+  <text x="450" y="346" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="10" font-weight="700" fill="#A7F3D0" letter-spacing="0.5">FEEDBACK · TELEMETRY · MY-SYSTEM LOGS ➔ NEXT CYCLE</text>
 
   <!-- Bottom Metrics Strip -->
   <rect x="26" y="376" width="848" height="30" rx="4" fill="#090d1c" stroke="#334155" stroke-width="0.9"/>

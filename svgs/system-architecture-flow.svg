@@ -83,7 +83,7 @@
   <rect x="458" y="80" width="4" height="64" rx="2" fill="#A855F7"/>
   <text x="472" y="100" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="800" fill="#FFFFFF">ORM &amp; Schema</text>
   <text x="472" y="120" font-family="'Consolas', 'Courier New', monospace" font-size="10" fill="#C4B5FD">Prisma · SQLAlchemy</text>
-  <text x="472" y="135" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" fill="#94A3B8">Neon Postgres / MySQL / SQLite</text>
+  <text x="472" y="135" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" fill="#94A3B8">Postgres · MySQL · SQLite</text>
 
   <line x1="640" y1="112" x2="671" y2="112" stroke="#A855F7" stroke-width="1.6" marker-end="url(#arrV)"/>
   <circle r="3" fill="#C084FC" filter="url(#pGlow)">
@@ -160,7 +160,7 @@
   <rect x="242" y="304" width="4" height="64" rx="2" fill="#10B981"/>
   <text x="256" y="324" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="800" fill="#FFFFFF">Build &amp; Test Suite</text>
   <text x="256" y="344" font-family="'Consolas', 'Courier New', monospace" font-size="10" fill="#6EE7B7">Vitest · tsc · Docker</text>
-  <text x="256" y="359" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" fill="#94A3B8">Deterministic Date &amp; API Tests</text>
+  <text x="256" y="359" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" fill="#94A3B8">Unit, Date &amp; API Tests</text>
 
   <line x1="424" y1="336" x2="455" y2="336" stroke="#10B981" stroke-width="1.6" marker-end="url(#arrE)"/>
   <circle r="3" fill="#34D399" filter="url(#pGlow)">
