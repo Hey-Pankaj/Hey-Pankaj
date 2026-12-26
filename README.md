@@ -25,8 +25,8 @@
     <img src="https://img.shields.io/badge/Live-SANAIRO.com-A855F7?style=for-the-badge&logo=rocket&logoColor=white&labelColor=080808" alt="Live Build — SANAIRO"/>
   </a>
   &nbsp;
-  <a href="https://heypankaj.netlify.app/" target="_blank">
-    <img src="https://img.shields.io/badge/App-MY--SYSTEM_Live-00E5FF?style=for-the-badge&logo=netlify&logoColor=080808&labelColor=080808" alt="MY-SYSTEM Live"/>
+  <a href="https://my-system.pankajrana-heypankaj.workers.dev/" target="_blank">
+    <img src="https://img.shields.io/badge/App-MY--SYSTEM_Live-00E5FF?style=for-the-badge&logo=cloudflare&logoColor=white&labelColor=080808" alt="MY-SYSTEM Live"/>
   </a>
 </p>
 
@@ -68,6 +68,10 @@
 
 <p align="center">
   <img src="svgs/developer-highlights.svg" width="900" alt="Introducing Myself — Pankaj Rana: SANAIRO, Applied AI, Full-Stack Systems &amp; Physics Mentoring"/>
+</p>
+
+<p align="center">
+  <img src="svgs/personality-radar.svg" width="900" alt="Animated Engineering Attributes Radar &amp; Live Mindstream"/>
 </p>
 
 <p align="center">
@@ -137,8 +141,8 @@
     <img src="svgs/btn-gate-mysystem.svg" width="196" alt="Inspect Repo — My-System"/>
   </a>
   &nbsp;
-  <a href="https://heypankaj.netlify.app/" target="_blank">
-    <img src="svgs/btn-gate-mysystem-live.svg" width="196" alt="Live App — heypankaj.netlify.app"/>
+  <a href="https://my-system.pankajrana-heypankaj.workers.dev/" target="_blank">
+    <img src="svgs/btn-gate-mysystem-live.svg" width="196" alt="Live App — my-system.pankajrana-heypankaj.workers.dev"/>
   </a>
 </p>
 
@@ -309,7 +313,7 @@ Meteorological nowcasting pipeline predicting thunderstorm &amp; lightning risk 
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=github,githubactions,vscode,postman,figma,vercel,netlify,dotnet,solidity&theme=dark" alt="Platforms, Design &amp; Exploring Icons"/>
+  <img src="https://skillicons.dev/icons?i=github,githubactions,vscode,postman,figma,vercel,cloudflare,dotnet,solidity&theme=dark" alt="Platforms, Design &amp; Exploring Icons"/>
 </p>
 
 <p align="center">
@@ -373,7 +377,7 @@ Meteorological nowcasting pipeline predicting thunderstorm &amp; lightning risk 
 </td>
 <td width="33%" align="center" valign="top">
   <b>KAISEL • Cloud &amp; Delivery</b><br/>
-  <sub><code>Vercel</code> · <code>Netlify</code> · <code>Neon</code> · Production Releases</sub>
+  <sub><code>Cloudflare</code> · <code>Vercel</code> · <code>Neon</code> · Production Releases</sub>
 </td>
 </tr>
 </table>
@@ -428,7 +432,7 @@ Meteorological nowcasting pipeline predicting thunderstorm &amp; lightning risk 
 <div align="center">
 
 <p align="center">
-  <img src="assets/decorations/monarch-gate.jpg" width="900" alt="Realistic Shadow Monarch at the Dimensional Gate"/>
+  <img src="assets/decorations/monarch-gate.gif" width="900" alt="Animated Shadow Monarch at the Dimensional Gate"/>
 </p>
 
 <p align="center">

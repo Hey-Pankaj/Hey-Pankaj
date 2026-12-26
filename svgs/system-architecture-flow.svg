@@ -181,6 +181,6 @@
   <rect x="674" y="304" width="200" height="64" rx="5" fill="#08241e" stroke="#10B981" stroke-width="1.4"/>
   <rect x="674" y="304" width="4" height="64" rx="2" fill="#34D399" filter="url(#pGlow)"/>
   <text x="688" y="324" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="800" fill="#FFFFFF">Live Edge Hosting</text>
-  <text x="688" y="344" font-family="'Consolas', 'Courier New', monospace" font-size="10" fill="#A7F3D0">Vercel · Netlify CDN</text>
-  <text x="688" y="359" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" fill="#6EE7B7">sanairo.com · heypankaj</text>
+  <text x="688" y="344" font-family="'Consolas', 'Courier New', monospace" font-size="10" fill="#A7F3D0">Vercel · Workers</text>
+  <text x="688" y="359" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" fill="#6EE7B7">sanairo · my-system</text>
 </svg>

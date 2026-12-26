@@ -7,6 +7,12 @@
       <stop offset="0%" stop-color="#070a18"/>
       <stop offset="100%" stop-color="#090713"/>
     </linearGradient>
+    <linearGradient id="arcSweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="arcClip"><rect x="6" y="6" width="848" height="224" rx="6"/></clipPath>
     <filter id="arcGlow" x="-20%" y="-20%" width="140%" height="140%">
       <feGaussianBlur stdDeviation="2" result="b"/>
       <feMerge>
@@ -18,8 +24,15 @@
 
   <rect width="860" height="236" rx="8" fill="#06080F"/>
   <rect x="6" y="6" width="848" height="224" rx="6" fill="url(#arcBg)" stroke="#334155" stroke-width="1"/>
-
-  <text x="24" y="30" font-family="'Consolas', 'Courier New', monospace" font-size="11" font-weight="700" fill="#94A3B8" letter-spacing="1.4">[ ARCHIVE &amp; COLLABORATIVE BUILDS · GITHUB REPOSITORIES ]</text>
+  <g clip-path="url(#arcClip)">
+    <rect x="-200" y="6" width="200" height="224" fill="url(#arcSweep)">
+      <animate attributeName="x" values="-200;900" dur="5.5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <circle cx="24" cy="26" r="3.5" fill="#38BDF8">
+    <animate attributeName="opacity" values="0.35;1;0.35" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="36" y="30" font-family="'Consolas', 'Courier New', monospace" font-size="11" font-weight="700" fill="#94A3B8" letter-spacing="1.4">[ ARCHIVE &amp; COLLABORATIVE BUILDS · GITHUB REPOSITORIES ]</text>
   <line x1="20" y1="40" x2="840" y2="40" stroke="#1E293B" stroke-width="1"/>
 
   <!-- CARD 1: SaleSahara -->

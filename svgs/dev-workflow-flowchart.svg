@@ -165,7 +165,7 @@
     <text x="14" y="54" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">Deploy Live</text>
     <text x="14" y="73" font-family="'Segoe UI', Arial, sans-serif" font-size="11" fill="#A7F3D0">CI/CD &amp; Telemetry</text>
     <rect x="14" y="81" width="110" height="15" rx="3" fill="#05332b"/>
-    <text x="69" y="92" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="9" fill="#6EE7B7">Vercel · Netlify</text>
+    <text x="69" y="92" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="9" fill="#6EE7B7">Vercel · Workers</text>
   </g>
 
   <!-- ================= DEBUG FEEDBACK LOOP (BOTTOM RIGHT -> STAGE 03) ================= -->
