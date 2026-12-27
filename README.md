@@ -1,5 +1,5 @@
 <!-- ========================================================================= -->
-<!-- HEY-PANKAJ · SHADOW MONARCH DEVELOPER PROFILE (PANKAJ RANA)               -->
+<!-- HEY-PANKAJ · SHADOW DEVELOPER PROFILE (PANKAJ RANA)               -->
 <!-- ========================================================================= -->
 <div align="center">
 
@@ -14,19 +14,19 @@
 
 <p align="center">
   <a href="https://github.com/Hey-Pankaj" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-Hey--Pankaj-7C3AED?style=for-the-badge&logo=github&logoColor=white&labelColor=080808" alt="GitHub — Hey-Pankaj"/>
+    <img src="svgs/pill-github.svg" height="32" alt="GitHub — Hey-Pankaj"/>
   </a>
   &nbsp;
   <a href="https://linkedin.com/in/pankajrana-heypankaj" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0284C7?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=080808" alt="LinkedIn — Pankaj Rana"/>
+    <img src="svgs/pill-linkedin.svg" height="32" alt="LinkedIn — Pankaj Rana"/>
   </a>
   &nbsp;
   <a href="https://sanairo.com" target="_blank">
-    <img src="https://img.shields.io/badge/Live-SANAIRO.com-A855F7?style=for-the-badge&logo=rocket&logoColor=white&labelColor=080808" alt="Live Build — SANAIRO"/>
+    <img src="svgs/pill-sanairo.svg" height="32" alt="Live Build — SANAIRO"/>
   </a>
   &nbsp;
   <a href="https://my-system.pankajrana-heypankaj.workers.dev/" target="_blank">
-    <img src="https://img.shields.io/badge/App-MY--SYSTEM_Live-00E5FF?style=for-the-badge&logo=cloudflare&logoColor=white&labelColor=080808" alt="MY-SYSTEM Live"/>
+    <img src="svgs/pill-mysystem-live.svg" height="32" alt="MY-SYSTEM Live"/>
   </a>
 </p>
 
@@ -75,15 +75,15 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Hey-Pankaj/My-System" target="_blank"><img src="https://img.shields.io/badge/OS-MY--SYSTEM-00E5FF?style=flat-square&logo=nextdotjs&logoColor=white&labelColor=0f172a" alt="MY-SYSTEM"/></a>
+  <a href="https://github.com/Hey-Pankaj/My-System" target="_blank"><img src="svgs/pill-tag-mysystem.svg" height="30" alt="MY-SYSTEM"/></a>
   &nbsp;
-  <a href="https://sanairo.com" target="_blank"><img src="https://img.shields.io/badge/Live-SANAIRO.com-A855F7?style=flat-square&logo=rocket&logoColor=white&labelColor=0f172a" alt="SANAIRO Live"/></a>
+  <a href="https://sanairo.com" target="_blank"><img src="svgs/pill-tag-sanairo.svg" height="30" alt="SANAIRO Live"/></a>
   &nbsp;
-  <a href="https://github.com/Hey-Pankaj/sams-PL" target="_blank"><img src="https://img.shields.io/badge/Vision_AI-SAMS_(_AttedDEL_)-7C3AED?style=flat-square&logo=onnx&logoColor=white&labelColor=0f172a" alt="SAMS Vision AI"/></a>
+  <a href="https://github.com/Hey-Pankaj/sams-PL" target="_blank"><img src="svgs/pill-tag-sams.svg" height="30" alt="SAMS Vision AI"/></a>
   &nbsp;
-  <a href="https://parkbay-brown.vercel.app" target="_blank"><img src="https://img.shields.io/badge/Live-ParkBay-10B981?style=flat-square&logo=vercel&logoColor=white&labelColor=0f172a" alt="ParkBay Live"/></a>
+  <a href="https://parkbay-brown.vercel.app" target="_blank"><img src="svgs/pill-tag-parkbay.svg" height="30" alt="ParkBay Live"/></a>
   &nbsp;
-  <a href="https://vajrasense-five.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Storm_ML-VajraSense-F59E0B?style=flat-square&logo=python&logoColor=white&labelColor=0f172a" alt="VajraSense Live"/></a>
+  <a href="https://vajrasense-five.vercel.app/" target="_blank"><img src="svgs/pill-tag-vajrasense.svg" height="30" alt="VajraSense Live"/></a>
 </p>
 
 <p align="center">
@@ -259,15 +259,15 @@ Meteorological nowcasting pipeline predicting thunderstorm &amp; lightning risk 
 </p>
 
 <p align="center">
-  <a href="https://github.com/Hey-Pankaj/SaleSahara" target="_blank"><img src="https://img.shields.io/badge/Repo-SaleSahara-38BDF8?style=flat-square&logo=github&logoColor=white&labelColor=0b1124" alt="SaleSahara"/></a>
+  <a href="https://github.com/Hey-Pankaj/SaleSahara" target="_blank"><img src="svgs/pill-repo-salesahara.svg" height="32" alt="SaleSahara"/></a>
   &nbsp;
-  <a href="https://github.com/Hey-Pankaj/DUSTBIN-OVERFLOW-DETECTOR-" target="_blank"><img src="https://img.shields.io/badge/Repo-Dustbin_YOLO-A855F7?style=flat-square&logo=github&logoColor=white&labelColor=0b1124" alt="Dustbin Overflow Detector"/></a>
+  <a href="https://github.com/Hey-Pankaj/DUSTBIN-OVERFLOW-DETECTOR-" target="_blank"><img src="svgs/pill-repo-dustbin.svg" height="32" alt="Dustbin Overflow Detector"/></a>
   &nbsp;
-  <a href="https://github.com/Hey-Pankaj/DSA-CODES" target="_blank"><img src="https://img.shields.io/badge/Repo-DSA--CODES-10B981?style=flat-square&logo=github&logoColor=white&labelColor=0b1124" alt="DSA-CODES"/></a>
+  <a href="https://github.com/Hey-Pankaj/DSA-CODES" target="_blank"><img src="svgs/pill-repo-dsa.svg" height="32" alt="DSA-CODES"/></a>
   &nbsp;
-  <a href="https://github.com/Hey-Pankaj/message-board" target="_blank"><img src="https://img.shields.io/badge/Repo-Message_Board-F59E0B?style=flat-square&logo=github&logoColor=white&labelColor=0b1124" alt="Message Board"/></a>
+  <a href="https://github.com/Hey-Pankaj/message-board" target="_blank"><img src="svgs/pill-repo-msgboard.svg" height="32" alt="Message Board"/></a>
   &nbsp;
-  <a href="https://github.com/Hey-Pankaj?tab=repositories" target="_blank"><img src="https://img.shields.io/badge/Explore-All_Repositories-00E5FF?style=flat-square&logo=github&logoColor=080808&labelColor=0f172a" alt="All Repositories"/></a>
+  <a href="https://github.com/Hey-Pankaj?tab=repositories" target="_blank"><img src="svgs/pill-all-repos.svg" height="32" alt="All Repositories"/></a>
 </p>
 
 <br/>
@@ -437,23 +437,23 @@ Meteorological nowcasting pipeline predicting thunderstorm &amp; lightning risk 
 
 <p align="center">
   <a href="https://github.com/Hey-Pankaj/My-System" target="_blank">
-    <img src="https://img.shields.io/badge/Enter-MY--SYSTEM_OS-00E5FF?style=for-the-badge&logo=github&logoColor=080808&labelColor=080808" alt="Enter MY-SYSTEM OS"/>
+    <img src="svgs/pill-connect-mysystem.svg" height="32" alt="Enter MY-SYSTEM OS"/>
   </a>
   &nbsp;
   <a href="https://linkedin.com/in/pankajrana-heypankaj" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-pankajrana--heypankaj-0284C7?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=080808" alt="LinkedIn"/>
+    <img src="svgs/pill-connect-linkedin.svg" height="32" alt="LinkedIn"/>
   </a>
   &nbsp;
   <a href="https://github.com/Hey-Pankaj" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-Hey--Pankaj-7C3AED?style=for-the-badge&logo=github&logoColor=white&labelColor=080808" alt="GitHub"/>
+    <img src="svgs/pill-github.svg" height="32" alt="GitHub"/>
   </a>
   &nbsp;
   <a href="https://x.com/Hey_P4JR2A" target="_blank">
-    <img src="https://img.shields.io/badge/X-Hey__P4JR2A-7C3AED?style=for-the-badge&logo=x&logoColor=white&labelColor=080808" alt="X"/>
+    <img src="svgs/pill-connect-x.svg" height="32" alt="X"/>
   </a>
   &nbsp;
   <a href="mailto:pankajrana2754@gmail.com">
-    <img src="https://img.shields.io/badge/Email-pankajrana2754%40gmail.com-7C3AED?style=for-the-badge&logo=gmail&logoColor=white&labelColor=080808" alt="Email"/>
+    <img src="svgs/pill-connect-email.svg" height="32" alt="Email"/>
   </a>
 </p>
 

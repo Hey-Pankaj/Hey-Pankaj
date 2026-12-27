@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="147" height="34" viewBox="0 0 147 34" role="img" aria-label="REPO — DSA-CODES">
+  <rect x="0.75" y="0.75" width="145.5" height="32.5" rx="3" fill="#070B16" stroke="#10B981" stroke-opacity="0.55" stroke-width="1.2"/>
+  <rect x="1.5" y="1.5" width="54.5" height="31" rx="2" fill="#062118"/>
+  <line x1="56" y1="4" x2="56" y2="30" stroke="#10B981" stroke-opacity="0.38" stroke-width="1"/>
+  <path d="M 1 8 V 1 H 8 M 139 1 H 146 V 8 M 1 26 V 33 H 8 M 139 33 H 146 V 26" fill="none" stroke="#10B981" stroke-width="1.6"/>
+  <circle cx="10" cy="17.0" r="2.6" fill="#10B981">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+  <text x="18" y="21" font-family="'Consolas', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#10B981" letter-spacing="0.7">REPO</text>
+  <text x="68" y="21" font-family="'Consolas', 'Courier New', monospace" font-size="11" font-weight="700" fill="#E2E8F0" letter-spacing="0.4">DSA-CODES</text>
+</svg>
