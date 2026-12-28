@@ -1,0 +1,41 @@
+name: Update Streak Stats SVG
+
+on:
+  schedule:
+    - cron: "0 3 * * *"
+
+  workflow_dispatch:
+
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/streak-stats.yml"
+
+jobs:
+  generate:
+    name: Generate Solo Leveling Streak Stats Card
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate Streak Stats SVG
+        uses: DenverCoder1/github-readme-streak-stats@main
+        with:
+          options: "user=${{ github.repository_owner }}&theme=tokyonight&hide_border=true&background=080808&ring=A855F7&fire=3B82F6&currStreakLabel=A855F7"
+          path: "svgs/streak-stats.svg"
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit updated Streak Stats SVG
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add svgs/streak-stats.svg
+          git diff --staged --quiet || git commit -m "chore: update GitHub streak stats SVG"
+          git push

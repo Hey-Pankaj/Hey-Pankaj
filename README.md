@@ -393,7 +393,7 @@ Meteorological nowcasting pipeline predicting thunderstorm &amp; lightning risk 
 
 <p align="center">
   <a href="https://github.com/Hey-Pankaj" target="_blank">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=Hey-Pankaj&theme=tokyonight&hide_border=true&background=080808&ring=A855F7&fire=3B82F6&currStreakLabel=A855F7" alt="Hey-Pankaj GitHub Streak Stats"/>
+    <img src="svgs/streak-stats.svg" width="520" alt="Hey-Pankaj GitHub Streak Stats"/>
   </a>
 </p>
 
