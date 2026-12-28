@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="139" height="34" viewBox="0 0 139 34" role="img" aria-label="ML — VajraSense">
+  <rect x="0.75" y="0.75" width="137.5" height="32.5" rx="3" fill="#070B16" stroke="#F59E0B" stroke-opacity="0.55" stroke-width="1.2"/>
+  <rect x="1.5" y="1.5" width="39.5" height="31" rx="2" fill="#221606"/>
+  <line x1="41" y1="4" x2="41" y2="30" stroke="#F59E0B" stroke-opacity="0.38" stroke-width="1"/>
+  <path d="M 1 8 V 1 H 8 M 131 1 H 138 V 8 M 1 26 V 33 H 8 M 131 33 H 138 V 26" fill="none" stroke="#F59E0B" stroke-width="1.6"/>
+  <circle cx="10" cy="17.0" r="2.6" fill="#F59E0B">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+  <text x="18" y="21" font-family="'Consolas', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#F59E0B" letter-spacing="0.7">ML</text>
+  <text x="53" y="21" font-family="'Consolas', 'Courier New', monospace" font-size="11" font-weight="700" fill="#E2E8F0" letter-spacing="0.4">VajraSense</text>
+</svg>
