@@ -16,5 +16,5 @@
   <circle cx="92" cy="13" r="3.2" fill="#38BDF8">
     <animate attributeName="opacity" values="0.35;1;0.35" dur="1.5s" repeatCount="indefinite"/>
   </circle>
-  <text x="103" y="17" font-family="'Consolas', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#E0F2FE" letter-spacing="0.8">ACTIVE PRODUCTION</text>
+  <text x="103" y="17" font-family="'Consolas', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#E0F2FE" letter-spacing="0.8">ACTIVE RAID CHALLENGE</text>
 </svg>

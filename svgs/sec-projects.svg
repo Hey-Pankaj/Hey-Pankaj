@@ -37,10 +37,10 @@
   <polygon points="28,17 35,24 28,31 21,24" fill="#A855F7" filter="url(#sGlow)">
     <animateTransform attributeName="transform" type="rotate" from="0 28 24" to="360 28 24" dur="10s" repeatCount="indefinite"/>
   </polygon>
-  <text x="48" y="29" font-family="'Consolas', 'Courier New', monospace" font-size="13.5" font-weight="700" fill="#FFFFFF" letter-spacing="1.8">[ 03 ] · FEATURED PROJECTS &amp; ARCHITECTURE</text>
+  <text x="48" y="29" font-family="'Consolas', 'Courier New', monospace" font-size="13.5" font-weight="700" fill="#FFFFFF" letter-spacing="1.8">[ 03 ] · DUNGEON CHALLENGES &amp; PROJECT RAIDS</text>
   <rect x="688" y="13" width="194" height="22" rx="3" fill="#09152b" stroke="#38BDF8" stroke-opacity="0.55"/>
   <circle cx="702" cy="24" r="3" fill="#10B981">
     <animate attributeName="opacity" values="0.35;1;0.35" dur="1.8s" repeatCount="indefinite"/>
   </circle>
-  <text x="794" y="28" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#7DD3FC" letter-spacing="0.9">SHIPPED SYSTEMS</text>
+  <text x="794" y="28" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#7DD3FC" letter-spacing="0.9">RAID PROGRESSION</text>
 </svg>

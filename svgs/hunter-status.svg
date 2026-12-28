@@ -1,225 +1,162 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="680" height="850" viewBox="0 0 680 850" role="img" aria-labelledby="sysTitle sysDesc">
-  <title id="sysTitle">[ SYSTEM NOTIFICATION ] - PLAYER STATUS</title>
-  <desc id="sysDesc">Solo Leveling System Status Holographic Window for Player Pankaj Rana</desc>
+  <title id="sysTitle">[ SYSTEM NOTIFICATION ] - HUNTER ID PR-0536</title>
+  <desc id="sysDesc">Solo Leveling System Status Holographic Window displaying Hunter ID PR-0536 and live attributes for Pankaj Rana</desc>
   <defs>
-    <!-- Dark Void Radial Gradient -->
     <radialGradient id="voidBg" cx="50%" cy="45%" r="70%">
-      <stop offset="0%" stop-color="#041224" stop-opacity="0.95"/>
+      <stop offset="0%" stop-color="#041224" stop-opacity="0.96"/>
       <stop offset="50%" stop-color="#020814" stop-opacity="0.98"/>
       <stop offset="100%" stop-color="#02040a" stop-opacity="1"/>
     </radialGradient>
-
-    <!-- Translucent Holographic Glass Background -->
     <linearGradient id="holoGlass" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#04142a" stop-opacity="0.9"/>
-      <stop offset="100%" stop-color="#020914" stop-opacity="0.95"/>
+      <stop offset="0%" stop-color="#04142a" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#020914" stop-opacity="0.96"/>
     </linearGradient>
-
-    <!-- Cyan Line Gradients -->
     <linearGradient id="cyanLine" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#00f0ff" stop-opacity="0"/>
-      <stop offset="25%" stop-color="#00f0ff" stop-opacity="0.8"/>
-      <stop offset="75%" stop-color="#00f0ff" stop-opacity="0.8"/>
+      <stop offset="25%" stop-color="#00f0ff" stop-opacity="0.85"/>
+      <stop offset="75%" stop-color="#00f0ff" stop-opacity="0.85"/>
       <stop offset="100%" stop-color="#00f0ff" stop-opacity="0"/>
     </linearGradient>
-
     <linearGradient id="xpBarGrad" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#0088ff"/>
+      <stop offset="0%" stop-color="#7c3aed"/>
       <stop offset="100%" stop-color="#00f0ff"/>
     </linearGradient>
-
     <linearGradient id="scanBeam" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#00f0ff" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#00f0ff" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#00f0ff" stop-opacity="0.20"/>
       <stop offset="100%" stop-color="#00f0ff" stop-opacity="0"/>
     </linearGradient>
-
-    <!-- Glow Filter -->
     <filter id="cyanGlow" x="-20%" y="-20%" width="140%" height="140%">
       <feGaussianBlur stdDeviation="3" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
-
     <filter id="violetGlow" x="-20%" y="-20%" width="140%" height="140%">
       <feGaussianBlur stdDeviation="3.5" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
-
     <style>
-      text { font-family: 'Orbitron', 'Share Tech Mono', 'Rajdhani', -apple-system, sans-serif; }
-      .mono { font-family: 'Share Tech Mono', 'Courier New', monospace; }
-      .sans { font-family: 'Rajdhani', -apple-system, sans-serif; }
-      .header-tag { font-size: 12px; fill: #00f0ff; letter-spacing: 4px; }
-      .header-title { font-size: 26px; font-weight: 800; fill: #ffffff; letter-spacing: 5px; }
-      .label { font-size: 12px; fill: #6393b4; letter-spacing: 2px; }
-      .sep { font-size: 13px; fill: #00f0ff; }
-      .val-text { font-size: 18px; font-weight: 700; fill: #ffffff; letter-spacing: 1.5px; }
-      .val-class { font-size: 15px; font-weight: 800; fill: #c084fc; letter-spacing: 2px; }
-      .val-cyan { font-size: 15px; font-weight: 800; fill: #00f0ff; letter-spacing: 2px; }
-      .attr-title { font-size: 12px; font-weight: 700; fill: #00f0ff; letter-spacing: 2.5px; }
-      .attr-lbl { font-size: 13px; fill: #6393b4; letter-spacing: 2px; }
-      .attr-num { font-size: 15px; font-weight: 700; fill: #00f0ff; }
-      .xp-lbl { font-size: 12px; font-weight: 700; fill: #00f0ff; letter-spacing: 2.5px; }
-      .xp-pct { font-size: 12px; fill: #6393b4; letter-spacing: 1px; }
-      .xp-foot { font-size: 11px; fill: #6393b4; letter-spacing: 1.5px; }
-      .msg-tag { font-size: 11px; fill: #00f0ff; letter-spacing: 2px; font-weight: 700; }
-      .msg-title { font-size: 14px; font-weight: 800; fill: #ffffff; letter-spacing: 2.5px; }
-      .msg-body { font-size: 12px; fill: #6393b4; letter-spacing: 1.8px; }
-      .msg-dir { font-size: 12px; font-weight: 800; fill: #c084fc; letter-spacing: 3px; }
-      .cross { font-size: 13px; fill: #00f0ff; opacity: 0.7; }
+      .mono { font-family: 'Consolas', 'Share Tech Mono', 'Courier New', monospace; }
+      .sans { font-family: 'Segoe UI', Arial, sans-serif; }
+      .header-tag { font-size: 13px; fill: #00f0ff; letter-spacing: 3.5px; font-weight: 700; }
+      .header-title { font-size: 28px; font-weight: 800; fill: #ffffff; letter-spacing: 4px; }
+      .label { font-size: 14px; fill: #7aa7cc; letter-spacing: 1.4px; font-weight: 700; }
+      .sep { font-size: 15px; fill: #00f0ff; font-weight: 700; }
+      .val-id { font-size: 21px; font-weight: 800; fill: #00f0ff; letter-spacing: 2px; }
+      .val-text { font-size: 21px; font-weight: 800; fill: #ffffff; letter-spacing: 1px; }
+      .val-class { font-size: 17px; font-weight: 800; fill: #c084fc; letter-spacing: 1.6px; }
+      .val-cyan { font-size: 16px; font-weight: 800; fill: #34d399; letter-spacing: 1.4px; }
+      .attr-title { font-size: 14px; font-weight: 700; fill: #00f0ff; letter-spacing: 2px; }
+      .attr-lbl { font-size: 14.5px; fill: #a5c4df; letter-spacing: 1.4px; font-weight: 700; }
+      .attr-num { font-size: 15px; font-weight: 800; fill: #00f0ff; }
     </style>
   </defs>
 
-  <!-- Deep Void Background -->
   <rect width="680" height="850" fill="url(#voidBg)"/>
-
-  <!-- Subtle Ambient Glow -->
   <circle cx="340" cy="425" r="280" fill="#0088ff" opacity="0.06"/>
 
-  <!-- THE SYSTEM WINDOW -->
   <g id="systemWindow">
-    <!-- Window Outer Glass -->
-    <rect x="40" y="30" width="600" height="780" rx="3" fill="url(#holoGlass)" stroke="#00f0ff" stroke-width="1.2" stroke-opacity="0.45"/>
-    <rect x="42" y="32" width="596" height="776" rx="2" fill="none" stroke="#0088ff" stroke-width="0.8" stroke-opacity="0.25"/>
+    <rect x="34" y="26" width="612" height="792" rx="4" fill="url(#holoGlass)" stroke="#00f0ff" stroke-width="1.4" stroke-opacity="0.52"/>
+    <rect x="38" y="30" width="604" height="784" rx="2" fill="none" stroke="#0088ff" stroke-width="0.8" stroke-opacity="0.25"/>
 
-    <!-- Animated Holographic Scanline -->
-    <g opacity="0.72">
-      <rect x="42" y="32" width="596" height="72" fill="url(#scanBeam)">
-        <animate attributeName="y" values="30;736;30" dur="3.8s" repeatCount="indefinite"/>
+    <g opacity="0.65">
+      <rect x="38" y="30" width="604" height="68" fill="url(#scanBeam)">
+        <animate attributeName="y" values="30;748;30" dur="4s" repeatCount="indefinite"/>
       </rect>
-      <rect x="42" y="66" width="596" height="2" fill="#00f0ff" opacity="0.45" filter="url(#cyanGlow)">
-        <animate attributeName="y" values="64;770;64" dur="3.8s" repeatCount="indefinite"/>
+      <rect x="38" y="64" width="604" height="2" fill="#00f0ff" opacity="0.45" filter="url(#cyanGlow)">
+        <animate attributeName="y" values="64;782;64" dur="4s" repeatCount="indefinite"/>
       </rect>
     </g>
 
-    <!-- Corner Brackets -->
     <g filter="url(#cyanGlow)">
-      <path d="M 38 52 V 28 H 62" fill="none" stroke="#00f0ff" stroke-width="2.5"/>
-      <path d="M 618 28 H 642 V 52" fill="none" stroke="#00f0ff" stroke-width="2.5"/>
-      <path d="M 38 788 V 812 H 62" fill="none" stroke="#00f0ff" stroke-width="2.5"/>
-      <path d="M 618 812 H 642 V 788" fill="none" stroke="#00f0ff" stroke-width="2.5"/>
-      <animate attributeName="opacity" values="0.55;1;0.55" dur="2.4s" repeatCount="indefinite"/>
+      <path d="M 32 50 V 24 H 58" fill="none" stroke="#00f0ff" stroke-width="2.6"/>
+      <path d="M 622 24 H 648 V 50" fill="none" stroke="#00f0ff" stroke-width="2.6"/>
+      <path d="M 32 794 V 820 H 58" fill="none" stroke="#00f0ff" stroke-width="2.6"/>
+      <path d="M 622 820 H 648 V 794" fill="none" stroke="#00f0ff" stroke-width="2.6"/>
+      <animate attributeName="opacity" values="0.6;1;0.6" dur="2.4s" repeatCount="indefinite"/>
     </g>
 
-    <!-- Corner Reticle Crosses -->
-    <text x="52" y="47" class="cross mono">+</text>
-    <text x="622" y="47" class="cross mono" text-anchor="end">+</text>
-    <text x="52" y="799" class="cross mono">+</text>
-    <text x="622" y="799" class="cross mono" text-anchor="end">+</text>
+    <text x="50" y="47" class="mono" font-size="14" fill="#00f0ff" opacity="0.75">+</text>
+    <text x="630" y="47" class="mono" font-size="14" fill="#00f0ff" opacity="0.75" text-anchor="end">+</text>
+    <text x="50" y="806" class="mono" font-size="14" fill="#00f0ff" opacity="0.75">+</text>
+    <text x="630" y="806" class="mono" font-size="14" fill="#00f0ff" opacity="0.75" text-anchor="end">+</text>
 
-    <!-- A. SYSTEM HEADER -->
-    <text x="340" y="74" text-anchor="middle" class="header-tag mono" filter="url(#cyanGlow)">[ SYSTEM NOTIFICATION ]</text>
-    <text x="340" y="112" text-anchor="middle" class="header-title" filter="url(#cyanGlow)">PLAYER STATUS</text>
-    <line x1="120" y1="130" x2="560" y2="130" stroke="url(#cyanLine)" stroke-width="1.2"/>
-    <rect x="320" y="128.5" width="40" height="3" fill="#00f0ff" filter="url(#cyanGlow)"/>
+    <!-- HEADER -->
+    <text x="340" y="70" text-anchor="middle" class="header-tag mono" filter="url(#cyanGlow)">[ SYSTEM HUNTER DOSSIER ]</text>
+    <text x="340" y="108" text-anchor="middle" class="header-title sans" filter="url(#cyanGlow)">ID · PR-0536</text>
+    <line x1="100" y1="126" x2="580" y2="126" stroke="url(#cyanLine)" stroke-width="1.3"/>
+    <rect x="315" y="124.5" width="50" height="3" fill="#00f0ff" filter="url(#cyanGlow)"/>
 
-    <!-- B. PLAYER IDENTIFICATION -->
-    <!-- Row 1: Name -->
-    <text x="70" y="168" class="label mono">PLAYER NAME</text>
-    <text x="215" y="168" class="sep mono">:</text>
-    <text x="235" y="169" class="val-text sans">Pankaj Rana</text>
+    <!-- IDENTIFICATION -->
+    <text x="66" y="166" class="label mono">HUNTER ID</text>
+    <text x="208" y="166" class="sep mono">:</text>
+    <text x="228" y="167" class="val-id mono" filter="url(#cyanGlow)">PR-0536</text>
 
-    <!-- Row 2: Class -->
-    <text x="70" y="202" class="label mono">PLAYER CLASS</text>
-    <text x="215" y="202" class="sep mono">:</text>
-    <text x="235" y="202" class="val-class" filter="url(#violetGlow)">SHADOW MONARCH</text>
+    <text x="66" y="202" class="label mono">PLAYER NAME</text>
+    <text x="208" y="202" class="sep mono">:</text>
+    <text x="228" y="203" class="val-text sans">Pankaj Rana</text>
 
-    <!-- Row 3: Rank -->
-    <text x="70" y="236" class="label mono">HUNTER RANK</text>
-    <text x="215" y="236" class="sep mono">:</text>
-    <text x="235" y="236" class="val-cyan" filter="url(#cyanGlow)">EVOLVING</text>
+    <text x="66" y="238" class="label mono">CLASS</text>
+    <text x="208" y="238" class="sep mono">:</text>
+    <text x="228" y="238" class="val-class mono" filter="url(#violetGlow)">SHADOW DEVELOPER</text>
 
-    <!-- Row 4: Level -->
-    <text x="70" y="270" class="label mono">PLAYER LEVEL</text>
-    <text x="215" y="270" class="sep mono">:</text>
-    <text x="235" y="270" class="val-cyan mono">IN PROGRESS</text>
+    <text x="66" y="274" class="label mono">QUEST STATE</text>
+    <text x="208" y="274" class="sep mono">:</text>
+    <text x="228" y="274" class="val-cyan mono">365-DAY PROTOCOL ACTIVE</text>
 
-    <line x1="70" y1="292" x2="610" y2="292" stroke="#00f0ff" stroke-width="1" stroke-dasharray="4 4" stroke-opacity="0.3"/>
+    <line x1="66" y1="298" x2="614" y2="298" stroke="#00f0ff" stroke-width="1" stroke-dasharray="4 4" stroke-opacity="0.35"/>
 
-    <!-- C. STATUS ATTRIBUTES -->
-    <text x="70" y="324" class="attr-title mono">[ PLAYER ATTRIBUTES ]</text>
+    <!-- ATTRIBUTES -->
+    <text x="66" y="332" class="attr-title mono">[ COMBAT &amp; ENGINEERING STATS ]</text>
 
-    <!-- Attribute: Strength -->
-    <text x="70" y="358" class="attr-lbl mono">STRENGTH</text>
-    <line x1="175" y1="354" x2="480" y2="354" stroke="#00f0ff" stroke-width="1" stroke-dasharray="2 5" stroke-opacity="0.3"/>
-    <text x="500" y="358" class="attr-num mono" text-anchor="end">—</text>
-    <!-- Mini Meter Track -->
-    <rect x="525" y="348" width="85" height="6" fill="#142c44" stroke="#00f0ff" stroke-width="0.8" stroke-opacity="0.4"/>
-    <rect x="527" y="350" width="35" height="2" fill="#00f0ff" opacity="0.9">
-      <animate attributeName="width" values="28;52;28" dur="2.8s" begin="0s" repeatCount="indefinite"/>
+    <text x="66" y="368" class="attr-lbl mono">ARCHITECTURE</text>
+    <rect x="230" y="357" width="278" height="10" rx="2" fill="#0e2238" stroke="#00f0ff" stroke-width="0.8" stroke-opacity="0.45"/>
+    <rect x="232" y="359" width="256" height="6" rx="1" fill="#00f0ff"/>
+    <text x="612" y="368" class="attr-num mono" text-anchor="end">S · 94</text>
+
+    <text x="66" y="404" class="attr-lbl mono">BACKEND / API</text>
+    <rect x="230" y="393" width="278" height="10" rx="2" fill="#0e2238" stroke="#00f0ff" stroke-width="0.8" stroke-opacity="0.45"/>
+    <rect x="232" y="395" width="246" height="6" rx="1" fill="#38bdf8"/>
+    <text x="612" y="404" class="attr-num mono" text-anchor="end">A+ · 91</text>
+
+    <text x="66" y="440" class="attr-lbl mono">AI &amp; VISION</text>
+    <rect x="230" y="429" width="278" height="10" rx="2" fill="#0e2238" stroke="#a855f7" stroke-width="0.8" stroke-opacity="0.5"/>
+    <rect x="232" y="431" width="240" height="6" rx="1" fill="#c084fc"/>
+    <text x="612" y="440" class="attr-num mono" fill="#d8b4fe" text-anchor="end">A+ · 89</text>
+
+    <text x="66" y="476" class="attr-lbl mono">FRONTEND UX</text>
+    <rect x="230" y="465" width="278" height="10" rx="2" fill="#0e2238" stroke="#00f0ff" stroke-width="0.8" stroke-opacity="0.45"/>
+    <rect x="232" y="467" width="234" height="6" rx="1" fill="#38bdf8"/>
+    <text x="612" y="476" class="attr-num mono" text-anchor="end">A · 88</text>
+
+    <text x="66" y="512" class="attr-lbl mono">FIRST PRIN.</text>
+    <rect x="230" y="501" width="278" height="10" rx="2" fill="#0e2238" stroke="#10b981" stroke-width="0.8" stroke-opacity="0.5"/>
+    <rect x="232" y="503" width="262" height="6" rx="1" fill="#34d399"/>
+    <text x="612" y="512" class="attr-num mono" fill="#6ee7b7" text-anchor="end">S · 96</text>
+
+    <!-- DUNGEON PROGRESS BAR -->
+    <rect x="66" y="542" width="548" height="92" rx="4" fill="#020a16" fill-opacity="0.82" stroke="#00f0ff" stroke-width="0.9" stroke-opacity="0.4"/>
+    <text x="86" y="570" class="mono" font-size="13" font-weight="700" fill="#00f0ff" letter-spacing="1.8" filter="url(#cyanGlow)">CHALLENGE CLEARANCE XP</text>
+    <text x="594" y="570" class="mono" font-size="14" font-weight="700" fill="#e0f7ff" text-anchor="end">5 / 8 GATES CLEARED</text>
+
+    <rect x="86" y="582" width="508" height="10" rx="2" fill="#0a2036" stroke="#00f0ff" stroke-width="0.8" stroke-opacity="0.4"/>
+    <rect x="88" y="584" width="318" height="6" rx="1" fill="url(#xpBarGrad)">
+      <animate attributeName="opacity" values="0.72;1;0.72" dur="2s" repeatCount="indefinite"/>
     </rect>
+    <text x="86" y="616" class="mono" font-size="12.5" fill="#94a3b8">ACTIVE RAID : <tspan fill="#ffffff" font-weight="700">MY-SYSTEM 365D &amp; SANAIRO</tspan></text>
 
-    <!-- Attribute: Agility -->
-    <text x="70" y="392" class="attr-lbl mono">AGILITY</text>
-    <line x1="175" y1="388" x2="480" y2="388" stroke="#00f0ff" stroke-width="1" stroke-dasharray="2 5" stroke-opacity="0.3"/>
-    <text x="500" y="392" class="attr-num mono" text-anchor="end">—</text>
-    <rect x="525" y="382" width="85" height="6" fill="#142c44" stroke="#00f0ff" stroke-width="0.8" stroke-opacity="0.4"/>
-    <rect x="527" y="384" width="35" height="2" fill="#00f0ff" opacity="0.9">
-      <animate attributeName="width" values="28;56;28" dur="2.8s" begin="0.35s" repeatCount="indefinite"/>
-    </rect>
+    <!-- SYSTEM NOTIFICATION PANEL -->
+    <rect x="66" y="652" width="548" height="126" rx="4" fill="#040e1e" fill-opacity="0.92" stroke="#00f0ff" stroke-width="0.9" stroke-opacity="0.4"/>
+    <rect x="66" y="652" width="5" height="126" fill="#00f0ff" filter="url(#cyanGlow)"/>
 
-    <!-- Attribute: Stamina -->
-    <text x="70" y="426" class="attr-lbl mono">STAMINA</text>
-    <line x1="175" y1="422" x2="480" y2="422" stroke="#00f0ff" stroke-width="1" stroke-dasharray="2 5" stroke-opacity="0.3"/>
-    <text x="500" y="426" class="attr-num mono" text-anchor="end">—</text>
-    <rect x="525" y="416" width="85" height="6" fill="#142c44" stroke="#00f0ff" stroke-width="0.8" stroke-opacity="0.4"/>
-    <rect x="527" y="418" width="35" height="2" fill="#00f0ff" opacity="0.9">
-      <animate attributeName="width" values="28;48;28" dur="2.8s" begin="0.7s" repeatCount="indefinite"/>
-    </rect>
-
-    <!-- Attribute: Intelligence -->
-    <text x="70" y="460" class="attr-lbl mono">INTELLIGENCE</text>
-    <line x1="175" y1="456" x2="480" y2="456" stroke="#00f0ff" stroke-width="1" stroke-dasharray="2 5" stroke-opacity="0.3"/>
-    <text x="500" y="460" class="attr-num mono" text-anchor="end">—</text>
-    <rect x="525" y="450" width="85" height="6" fill="#142c44" stroke="#00f0ff" stroke-width="0.8" stroke-opacity="0.4"/>
-    <rect x="527" y="452" width="35" height="2" fill="#00f0ff" opacity="0.9">
-      <animate attributeName="width" values="28;62;28" dur="2.8s" begin="1.05s" repeatCount="indefinite"/>
-    </rect>
-
-    <!-- Attribute: Sense -->
-    <text x="70" y="494" class="attr-lbl mono">SENSE</text>
-    <line x1="175" y1="490" x2="480" y2="490" stroke="#00f0ff" stroke-width="1" stroke-dasharray="2 5" stroke-opacity="0.3"/>
-    <text x="500" y="494" class="attr-num mono" text-anchor="end">—</text>
-    <rect x="525" y="484" width="85" height="6" fill="#142c44" stroke="#00f0ff" stroke-width="0.8" stroke-opacity="0.4"/>
-    <rect x="527" y="486" width="35" height="2" fill="#00f0ff" opacity="0.9">
-      <animate attributeName="width" values="28;50;28" dur="2.8s" begin="1.4s" repeatCount="indefinite"/>
-    </rect>
-
-    <!-- D. EXPERIENCE SECTION -->
-    <rect x="70" y="525" width="540" height="92" fill="#020a16" fill-opacity="0.75" stroke="#00f0ff" stroke-width="0.8" stroke-opacity="0.35"/>
-    <text x="90" y="552" class="xp-lbl mono" filter="url(#cyanGlow)">EXPERIENCE</text>
-    <text x="590" y="552" class="xp-pct mono" text-anchor="end">35%</text>
-
-    <!-- XP Bar Track -->
-    <rect x="90" y="563" width="500" height="8" fill="#0a2036" stroke="#00f0ff" stroke-width="0.8" stroke-opacity="0.4"/>
-    <rect x="91" y="564" width="175" height="6" fill="url(#xpBarGrad)">
-      <animate attributeName="opacity" values="0.65;1;0.65" dur="2s" repeatCount="indefinite"/>
-    </rect>
-
-    <text x="90" y="598" class="xp-foot mono">NEXT LEVEL</text>
-    <text x="180" y="598" class="xp-foot mono" fill="#ffffff">: IN PROGRESS</text>
-
-    <!-- E. SYSTEM NOTIFICATION PANEL -->
-    <rect x="70" y="635" width="540" height="120" fill="#040e1e" fill-opacity="0.9" stroke="#00f0ff" stroke-width="0.8" stroke-opacity="0.35"/>
-    <!-- Left Accent Bar -->
-    <rect x="70" y="635" width="4" height="120" fill="#00f0ff" filter="url(#cyanGlow)"/>
-
-    <text x="90" y="662" class="msg-tag mono" filter="url(#cyanGlow)">[ SYSTEM MESSAGE ]
+    <text x="88" y="680" class="mono" font-size="12.5" font-weight="700" fill="#00f0ff" letter-spacing="1.8">[ ID VERIFIED · PR-0536 ]
       <animate attributeName="opacity" values="0.75;1;0.75" dur="2s" repeatCount="indefinite"/>
     </text>
-    <text x="90" y="688" class="msg-title">WELCOME, PLAYER.</text>
-    <text x="90" y="711" class="msg-body mono">YOUR JOURNEY HAS BEGUN.</text>
-    <line x1="90" y1="724" x2="590" y2="724" stroke="#c084fc" stroke-width="0.8" stroke-dasharray="3 3" stroke-opacity="0.35"/>
-    <text x="590" y="744" class="msg-dir mono" text-anchor="end" filter="url(#violetGlow)">[ SYSTEM DIRECTIVE: ARISE. ]</text>
+    <text x="88" y="708" class="sans" font-size="18" font-weight="800" fill="#ffffff" letter-spacing="1.2">WELCOME, SHADOW DEVELOPER.</text>
+    <text x="88" y="732" class="mono" font-size="13" fill="#94a3b8">CONQUER EVERY DUNGEON BUILD FROM FIRST PRINCIPLES.</text>
+    <line x1="88" y1="746" x2="594" y2="746" stroke="#c084fc" stroke-width="0.8" stroke-dasharray="3 3" stroke-opacity="0.35"/>
+    <text x="594" y="766" class="mono" font-size="13.5" font-weight="800" fill="#c084fc" letter-spacing="2" text-anchor="end" filter="url(#violetGlow)">[ DIRECTIVE: ARISE. ]</text>
   </g>
 
-  <!-- System Sub-tag -->
-  <text x="340" y="834" text-anchor="middle" font-family="'Share Tech Mono', monospace" font-size="10" fill="#6393b4" opacity="0.6" letter-spacing="2">THE SYSTEM · MONARCH INTERFACE</text>
+  <text x="340" y="838" text-anchor="middle" class="mono" font-size="11" fill="#6393b4" opacity="0.7" letter-spacing="2">SYSTEM IDENTITY · HUNTER ID PR-0536</text>
 </svg>
