@@ -3,16 +3,31 @@
 <!-- ========================================================================= -->
 <div align="center">
 
-<!-- SECTION 01: ANIMATED ANIME SHADOW MONARCH HERO & SYSTEM INTERFACE -->
+<!-- SECTION 01: SHADOW MONARCH HERO SHOWCASE -->
 <p align="center">
-  <img src="assets/hero/hero-shadow-developer.gif" width="900" alt="Animated Shadow Monarch — Pankaj Rana (First-Principles Builder &amp; Physics Mentor)"/>
+  <img src="svgs/hero-interface.svg" width="900" alt="Pankaj Rana — Shadow Developer (ID: PR-0536)"/>
 </p>
 
-<p align="center">
-  <img src="svgs/hero-interface.svg" width="900" alt="System Interface — Shadow Developer (Pankaj Rana)"/>
-</p>
+<table width="100%">
+<tr>
+<td width="63%" align="center" valign="middle">
+  <a href="https://my-system.pankajrana-heypankaj.workers.dev/" target="_blank">
+    <img src="assets/hero/hero-shadow-developer.gif" width="100%" alt="Animated Shadow Monarch Awakening &amp; Shadow Commanders — Pankaj Rana"/>
+  </a>
+</td>
+<td width="37%" align="center" valign="middle">
+  <a href="https://github.com/Hey-Pankaj/My-System" target="_blank">
+    <img src="assets/hero/hero-monarch-crest.jpg" width="100%" alt="Shadow Monarch Sovereign Crest — Enter MY-SYSTEM"/>
+  </a>
+</td>
+</tr>
+</table>
 
 <p align="center">
+  <a href="https://github.com/Hey-Pankaj/My-System" target="_blank">
+    <img src="svgs/pill-mysystem-os.svg" height="32" alt="System — MY-SYSTEM OS"/>
+  </a>
+  &nbsp;
   <a href="https://github.com/Hey-Pankaj" target="_blank">
     <img src="svgs/pill-github.svg" height="32" alt="GitHub — Hey-Pankaj"/>
   </a>
@@ -27,12 +42,6 @@
   &nbsp;
   <a href="https://my-system.pankajrana-heypankaj.workers.dev/" target="_blank">
     <img src="svgs/pill-mysystem-live.svg" height="32" alt="MY-SYSTEM Live"/>
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Hey-Pankaj/My-System" target="_blank">
-    <img src="svgs/btn-my-system.svg" width="900" alt="Enter MY-SYSTEM — Personal Developer Progression OS"/>
   </a>
 </p>
 
