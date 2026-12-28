@@ -76,7 +76,7 @@
   <text x="71" y="277" text-anchor="middle" font-family="'Consolas', monospace" font-size="9" font-weight="700" fill="#FFFFFF">B-RANK</text>
   <text x="108" y="277" font-family="'Consolas', monospace" font-size="9.5" font-weight="700" fill="#BAE6FD">CHALLENGE-04 · VISION DUNGEON</text>
   <text x="402" y="277" text-anchor="end" font-family="'Consolas', monospace" font-size="9" font-weight="700" fill="#10B981">[ CLEARED +XP ]</text>
-  <text x="42" y="295" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5"><tspan font-weight="800" fill="#FFFFFF">SAMS (AttedDEL)</tspan><tspan font-size="10.5" fill="#CBD5E1"> — FastAPI + InsightFace CV</tspan></text>
+  <text x="42" y="295" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5"><tspan font-weight="800" fill="#FFFFFF">SAMS (SAMS-MY)</tspan><tspan font-size="10.5" fill="#CBD5E1"> — FastAPI + InsightFace CV</tspan></text>
   <text x="42" y="308" font-family="'Consolas', monospace" font-size="9" fill="#64748B">CLEAR: Multi-face recognition + schedule lock (w/ Joyson01)</text>
 
   <!-- Gate 05: VajraSense & Labs -->

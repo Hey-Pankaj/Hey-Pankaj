@@ -31,8 +31,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Hey-Pankaj/My-System" target="_blank">
-    <img src="svgs/btn-my-system.svg" width="900" alt="Enter MY-SYSTEM — Personal Developer Progression OS"/>
+  <a href="https://my-system.pankajrana-heypankaj.workers.dev/" target="_blank">
+    <img src="svgs/btn-my-system.svg" width="900" alt="Launch MY-SYSTEM — Personal Developer Progression OS"/>
   </a>
 </p>
 
@@ -50,16 +50,16 @@
 <table align="center" width="100%">
 <tr>
 <td width="55%" align="center" valign="middle">
-  <a href="https://github.com/Hey-Pankaj/My-System" target="_blank">
+  <a href="https://my-system.pankajrana-heypankaj.workers.dev/" target="_blank">
     <img src="assets/hunter-system/developer-id-card.jpg" width="100%" alt="Shadow Developer ID Card — ID: PR-0536 (Pankaj Rana)"/>
   </a>
   <br/><br/>
-  <a href="https://github.com/Hey-Pankaj/My-System" target="_blank">
+  <a href="https://my-system.pankajrana-heypankaj.workers.dev/" target="_blank">
     <img src="svgs/shadow-id-shown.svg" width="100%" alt="Shadow Developer ID PR-0536 — Active"/>
   </a>
 </td>
 <td width="45%" align="center" valign="middle">
-  <a href="https://github.com/Hey-Pankaj/My-System" target="_blank">
+  <a href="https://my-system.pankajrana-heypankaj.workers.dev/" target="_blank">
     <img src="svgs/hunter-status.svg" width="100%" alt="System Hunter Dossier — ID PR-0536 (Pankaj Rana)"/>
   </a>
 </td>
@@ -75,11 +75,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Hey-Pankaj/My-System" target="_blank"><img src="svgs/pill-tag-mysystem.svg" height="30" alt="MY-SYSTEM"/></a>
+  <a href="https://my-system.pankajrana-heypankaj.workers.dev/" target="_blank"><img src="svgs/pill-tag-mysystem.svg" height="30" alt="MY-SYSTEM Live"/></a>
   &nbsp;
   <a href="https://sanairo.com" target="_blank"><img src="svgs/pill-tag-sanairo.svg" height="30" alt="SANAIRO Live"/></a>
   &nbsp;
-  <a href="https://github.com/Hey-Pankaj/sams-PL" target="_blank"><img src="svgs/pill-tag-sams.svg" height="30" alt="SAMS Vision AI"/></a>
+  <a href="https://github.com/Hey-Pankaj/SAMS-MY" target="_blank"><img src="svgs/pill-tag-sams.svg" height="30" alt="SAMS-MY Vision AI"/></a>
   &nbsp;
   <a href="https://parkbay-brown.vercel.app" target="_blank"><img src="svgs/pill-tag-parkbay.svg" height="30" alt="ParkBay Live"/></a>
   &nbsp;
@@ -118,7 +118,7 @@
 <table align="center" width="100%">
 <tr>
 <td width="50%" align="center" valign="middle">
-  <a href="https://github.com/Hey-Pankaj/My-System" target="_blank">
+  <a href="https://my-system.pankajrana-heypankaj.workers.dev/" target="_blank">
     <img src="svgs/mysystem-showcase.svg" width="100%" alt="MY-SYSTEM 365-Day Engineering Workspace"/>
   </a>
 </td>
@@ -137,12 +137,8 @@
 **Dungeon Trial:** Ship &amp; run a 365-day AI Systems Engineering OS with automatic `00:00 IST` daily switching, skill tree, project tracker, and Neon PostgreSQL persistence.
 
 <p align="left">
-  <a href="https://github.com/Hey-Pankaj/My-System" target="_blank">
-    <img src="svgs/btn-gate-mysystem.svg" width="196" alt="Inspect Repo — My-System"/>
-  </a>
-  &nbsp;
   <a href="https://my-system.pankajrana-heypankaj.workers.dev/" target="_blank">
-    <img src="svgs/btn-gate-mysystem-live.svg" width="196" alt="Live App — my-system.pankajrana-heypankaj.workers.dev"/>
+    <img src="svgs/btn-gate-mysystem-live.svg" width="216" alt="Live App — my-system.pankajrana-heypankaj.workers.dev"/>
   </a>
 </p>
 
@@ -156,7 +152,7 @@
 
 <p align="left">
   <a href="https://sanairo.com" target="_blank">
-    <img src="svgs/btn-gate-sanairo.svg" width="210" alt="Live — sanairo.com"/>
+    <img src="svgs/btn-gate-sanairo.svg" width="216" alt="Live — sanairo.com"/>
   </a>
 </p>
 
@@ -175,7 +171,7 @@
   </a>
 </td>
 <td width="50%" align="center" valign="middle">
-  <a href="https://github.com/Hey-Pankaj/sams-PL" target="_blank">
+  <a href="https://github.com/Hey-Pankaj/SAMS-MY" target="_blank">
     <img src="assets/projects/quest-sams.jpg" width="100%" alt="SAMS Computer Vision Attendance Workspace"/>
   </a>
 </td>
@@ -190,11 +186,11 @@
 
 <p align="left">
   <a href="https://github.com/Hey-Pankaj/parkbay" target="_blank">
-    <img src="svgs/btn-gate-parkbay.svg" width="196" alt="Inspect Repo — parkbay"/>
+    <img src="svgs/btn-gate-parkbay.svg" width="184" alt="Inspect Repo — parkbay"/>
   </a>
   &nbsp;
   <a href="https://parkbay-brown.vercel.app" target="_blank">
-    <img src="svgs/btn-gate-parkbay-live.svg" width="196" alt="Live Demo — ParkBay"/>
+    <img src="svgs/btn-gate-parkbay-live.svg" width="184" alt="Live Demo — ParkBay"/>
   </a>
 </p>
 
@@ -207,8 +203,12 @@
 **Gate Cleared:** Biometric faculty attendance engine combining class schedules, OpenCV + `InsightFace` (SCRFD + ArcFace) recognition, and `FastAPI` (`joyson` branch, co-built with `Joyson01`).
 
 <p align="left">
-  <a href="https://github.com/Hey-Pankaj/sams-PL" target="_blank">
-    <img src="svgs/btn-gate-sams.svg" width="210" alt="Inspect Repo — sams-PL"/>
+  <a href="https://github.com/Hey-Pankaj/SAMS-MY" target="_blank">
+    <img src="svgs/btn-gate-sams.svg" width="184" alt="Inspect Repo — SAMS-MY"/>
+  </a>
+  &nbsp;
+  <a href="https://github.com/Joyson01/SAMS/tree/joyson" target="_blank">
+    <img src="svgs/btn-gate-sams-joyson.svg" width="196" alt="Co-Build Branch — Joyson01/SAMS"/>
   </a>
 </p>
 
@@ -235,11 +235,11 @@
 
 <p align="left">
   <a href="https://github.com/Hey-Pankaj/SEMV-Capstone" target="_blank">
-    <img src="svgs/btn-gate-vajrasense.svg" width="196" alt="Inspect Repo — SEMV-Capstone"/>
+    <img src="svgs/btn-gate-vajrasense.svg" width="184" alt="Inspect Repo — SEMV-Capstone"/>
   </a>
   &nbsp;
   <a href="https://vajrasense-five.vercel.app/" target="_blank">
-    <img src="svgs/btn-gate-vajrasense-live.svg" width="196" alt="Live Demo — VajraSense"/>
+    <img src="svgs/btn-gate-vajrasense-live.svg" width="184" alt="Live Demo — VajraSense"/>
   </a>
 </p>
 
@@ -436,8 +436,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Hey-Pankaj/My-System" target="_blank">
-    <img src="svgs/pill-connect-mysystem.svg" height="32" alt="Enter MY-SYSTEM OS"/>
+  <a href="https://my-system.pankajrana-heypankaj.workers.dev/" target="_blank">
+    <img src="svgs/pill-connect-mysystem.svg" height="32" alt="Launch MY-SYSTEM Live"/>
   </a>
   &nbsp;
   <a href="https://linkedin.com/in/pankajrana-heypankaj" target="_blank">

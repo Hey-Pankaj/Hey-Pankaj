@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="248" height="38" viewBox="0 0 248 38" role="img" aria-label="SAMS joyson branch — Joyson01/SAMS">
+  <defs>
+    <linearGradient id="bgG" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#13092a"/>
+      <stop offset="100%" stop-color="#091228"/>
+    </linearGradient>
+    <clipPath id="bClip"><polygon points="11,2 246,2 246,27 237,36 2,36 2,11"/></clipPath>
+  </defs>
+  <polygon points="11,2 246,2 246,27 237,36 2,36 2,11" fill="url(#bgG)" stroke="#C084FC" stroke-width="1.35" stroke-opacity="0.88"/>
+  <polygon points="2,11 11,2 33,2 23,36 2,36" fill="#1e103c"/>
+  <line x1="33" y1="2" x2="23" y2="36" stroke="#C084FC" stroke-opacity="0.45" stroke-width="1.2"/>
+  <g clip-path="url(#bClip)">
+    <rect x="-70" y="0" width="56" height="38" fill="#C084FC" fill-opacity="0.14" transform="skewX(-20)">
+      <animate attributeName="x" values="-70;288" dur="3.8s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <polygon points="18,19 24,14 30,19 24,24" fill="#C084FC"/>
+  <text x="44" y="23" font-family="'Consolas', 'Courier New', monospace" font-size="11.2" font-weight="700" fill="#F3E8FF" letter-spacing="0.8">CO-BUILD: joyson Branch</text>
+  <text x="234" y="23.5" text-anchor="end" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="800" fill="#C084FC">»</text>
+</svg>

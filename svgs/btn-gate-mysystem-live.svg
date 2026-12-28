@@ -1,9 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="36" viewBox="0 0 256 36" role="img" aria-label="Live App my-system on Cloudflare Workers">
-  <rect width="256" height="36" fill="#080808"/>
-  <rect x="2" y="2" width="252" height="32" fill="#0b0820" stroke="#A855F7" stroke-width="1.2"/>
-  <path d="M 2 10 V 2 H 12 M 244 2 H 254 V 10 M 2 26 V 34 H 12 M 244 34 H 254 V 26" fill="none" stroke="#38BDF8" stroke-width="2"/>
-  <circle cx="22" cy="18" r="4" fill="#10B981">
-    <animate attributeName="opacity" values="0.4;1;0.4" dur="1.8s" repeatCount="indefinite"/>
-  </circle>
-  <text x="38" y="22" font-family="'Consolas', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#E9D5FF" letter-spacing="1">LIVE APP: MY-SYSTEM</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="244" height="38" viewBox="0 0 244 38" role="img" aria-label="Live App — my-system.pankajrana-heypankaj.workers.dev">
+  <defs>
+    <linearGradient id="bgG" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06241f"/>
+      <stop offset="100%" stop-color="#091228"/>
+    </linearGradient>
+    <clipPath id="bClip"><polygon points="11,2 242,2 242,27 233,36 2,36 2,11"/></clipPath>
+  </defs>
+  <polygon points="11,2 242,2 242,27 233,36 2,36 2,11" fill="url(#bgG)" stroke="#10B981" stroke-width="1.35" stroke-opacity="0.88"/>
+  <polygon points="2,11 11,2 33,2 23,36 2,36" fill="#053328"/>
+  <line x1="33" y1="2" x2="23" y2="36" stroke="#10B981" stroke-opacity="0.45" stroke-width="1.2"/>
+  <g clip-path="url(#bClip)">
+    <rect x="-70" y="0" width="56" height="38" fill="#10B981" fill-opacity="0.14" transform="skewX(-20)">
+      <animate attributeName="x" values="-70;284" dur="3.8s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <circle cx="24" cy="19" r="4.2" fill="#10B981"><animate attributeName="opacity" values="0.45;1;0.45" dur="1.7s" repeatCount="indefinite"/></circle>
+  <text x="44" y="23" font-family="'Consolas', 'Courier New', monospace" font-size="11.2" font-weight="700" fill="#A7F3D0" letter-spacing="0.8">LAUNCH: MY-SYSTEM OS</text>
+  <text x="230" y="23.5" text-anchor="end" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="800" fill="#10B981">»</text>
 </svg>
