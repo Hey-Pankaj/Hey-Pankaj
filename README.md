@@ -49,7 +49,7 @@
 
 <table align="center" width="100%">
 <tr>
-<td width="55%" align="center" valign="middle">
+<td width="56%" align="center" valign="middle">
   <a href="https://my-system.pankajrana-heypankaj.workers.dev/" target="_blank">
     <img src="assets/hunter-system/developer-id-card.jpg" width="100%" alt="Shadow Developer ID Card — ID: PR-0536 (Pankaj Rana)"/>
   </a>
@@ -58,7 +58,7 @@
     <img src="svgs/shadow-id-shown.svg" width="100%" alt="Shadow Developer ID PR-0536 — Active"/>
   </a>
 </td>
-<td width="45%" align="center" valign="middle">
+<td width="44%" align="center" valign="middle">
   <a href="https://my-system.pankajrana-heypankaj.workers.dev/" target="_blank">
     <img src="svgs/hunter-status.svg" width="100%" alt="System Hunter Dossier — ID PR-0536 (Pankaj Rana)"/>
   </a>
@@ -132,9 +132,9 @@
 <td width="50%" valign="top">
 
 #### `CHALLENGE 01` • MY-SYSTEM
-<img src="svgs/rank-badge-a-active.svg" width="240" alt="Active Raid Challenge"/>
+<p align="left"><img src="svgs/rank-badge-a-active.svg" width="240" alt="Active Raid Challenge"/></p>
 
-**Dungeon Trial:** Ship &amp; run a 365-day AI Systems Engineering OS with automatic `00:00 IST` daily switching, skill tree, project tracker, and Neon PostgreSQL persistence.
+<p><b>Dungeon Trial:</b> Ship &amp; run a 365-day AI Systems Engineering OS with automatic <code>00:00 IST</code> daily switching, skill tree, project tracker, and Neon PostgreSQL persistence.</p>
 
 <p align="left">
   <a href="https://my-system.pankajrana-heypankaj.workers.dev/" target="_blank">
@@ -146,9 +146,9 @@
 <td width="50%" valign="top">
 
 #### `CHALLENGE 02` • SANAIRO
-<img src="svgs/rank-badge-a-active.svg" width="240" alt="Active Raid Challenge"/>
+<p align="left"><img src="svgs/rank-badge-a-active.svg" width="240" alt="Active Raid Challenge"/></p>
 
-**Dungeon Trial:** Engineer a zero-doomscroll social learning platform replacing mindless scrolling with high-signal feeds, conceptual breakdowns, and peer collaboration.
+<p><b>Dungeon Trial:</b> Engineer a zero-doomscroll social learning platform replacing mindless scrolling with high-signal feeds, conceptual breakdowns, and peer collaboration.</p>
 
 <p align="left">
   <a href="https://sanairo.com" target="_blank">
@@ -180,9 +180,9 @@
 <td width="50%" valign="top">
 
 #### `CHALLENGE 03` • ParkBay
-<img src="svgs/rank-badge-b-cleared.svg" width="210" alt="Dungeon Gate Cleared +XP"/>
+<p align="left"><img src="svgs/rank-badge-b-cleared.svg" width="210" alt="Dungeon Gate Cleared +XP"/></p>
 
-**Gate Cleared:** Smart urban parking &amp; reservation platform featuring live bay maps, timed bookings, automated billing, and ANPR workflows (`Flask · MySQL · React`).
+<p><b>Gate Cleared:</b> Smart urban parking &amp; reservation platform featuring live bay maps, timed bookings, automated billing, and ANPR workflows (<code>Flask · MySQL · React</code>).</p>
 
 <p align="left">
   <a href="https://github.com/Hey-Pankaj/parkbay" target="_blank">
@@ -198,9 +198,9 @@
 <td width="50%" valign="top">
 
 #### `CHALLENGE 04` • SAMS (`AttedDEL`)
-<img src="svgs/rank-badge-b-cleared.svg" width="210" alt="Dungeon Gate Cleared +XP"/>
+<p align="left"><img src="svgs/rank-badge-b-cleared.svg" width="210" alt="Dungeon Gate Cleared +XP"/></p>
 
-**Gate Cleared:** Biometric faculty attendance engine combining class schedules, OpenCV + `InsightFace` (SCRFD + ArcFace) recognition, and `FastAPI` (`joyson` branch, co-built with `Joyson01`).
+<p><b>Gate Cleared:</b> Biometric faculty attendance engine combining class schedules, OpenCV + <code>InsightFace</code> (SCRFD + ArcFace) recognition, and <code>FastAPI</code> (<code>joyson</code> branch, co-built with <code>Joyson01</code>).</p>
 
 <p align="left">
   <a href="https://github.com/Hey-Pankaj/SAMS-MY" target="_blank">
@@ -229,9 +229,9 @@
 <td width="48%" valign="top">
 
 #### `CHALLENGE 05` • वज्रSense (`VajraSense`)
-<img src="svgs/rank-badge-b-cleared.svg" width="210" alt="Dungeon Gate Cleared +XP"/>
+<p align="left"><img src="svgs/rank-badge-b-cleared.svg" width="210" alt="Dungeon Gate Cleared +XP"/></p>
 
-**Gate Cleared:** Meteorological nowcasting pipeline predicting thunderstorm &amp; lightning risk for Mumbai using `ERA5 + GFS` atmospheric feeds, `Random Forest`, `HistGradientBoosting`, and `Docker`.
+<p><b>Gate Cleared:</b> Meteorological nowcasting pipeline predicting thunderstorm &amp; lightning risk for Mumbai using <code>ERA5 + GFS</code> atmospheric feeds, <code>Random Forest</code>, <code>HistGradientBoosting</code>, and <code>Docker</code>.</p>
 
 <p align="left">
   <a href="https://github.com/Hey-Pankaj/SEMV-Capstone" target="_blank">
@@ -377,7 +377,7 @@
 </td>
 <td width="33%" align="center" valign="top">
   <b>KAISEL • Cloud &amp; Delivery</b><br/>
-  <sub><code>Cloudflare</code> · <code>Vercel</code> · <code>Neon</code> · Production Releases</sub>
+  <sub><code>Cloudflare</code> · <code>Vercel</code> · <code>Neon</code> · Releases</sub>
 </td>
 </tr>
 </table>
@@ -415,6 +415,8 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/Hey-Pankaj/Hey-Pankaj/output/github-snake-solo.svg" width="900" alt="Solo Leveling Shadow Snake Contribution Graph"/>
 </p>
+
+<br/>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Hey-Pankaj/Hey-Pankaj/output/pacman-solo.svg" width="900" alt="Solo Leveling Shadow Pacman Contribution Graph"/>
